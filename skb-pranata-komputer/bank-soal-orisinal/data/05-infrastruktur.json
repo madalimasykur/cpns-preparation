@@ -1,0 +1,546 @@
+[
+  {
+    "topic": "Host IPv4",
+    "difficulty": "Dasar",
+    "question": "Pada subnet IPv4 konvensional `/26`, dengan alamat network dan broadcast tidak digunakan host, jumlah host yang tersedia adalah …",
+    "options": [
+      "62.",
+      "64.",
+      "126.",
+      "30.",
+      "254."
+    ],
+    "answer": "A",
+    "explanation": "Bit host `32 − 26 = 6`, sehingga `2^6 = 64` alamat. Dikurangi network dan broadcast menjadi 62 host. Aturan tersebut memakai asumsi subnet konvensional soal, bukan semua jenis subnet/cloud. **Pelajari:** IPv4 CIDR.",
+    "references": "L21",
+    "origin": "Orisinal diagnostik lama nomor 33"
+  },
+  {
+    "topic": "Gateway subnet",
+    "difficulty": "Menengah",
+    "question": "Sebuah klien memakai `192.168.10.70/26`. Gateway harus berada dalam subnet yang sama. Pilihan yang memenuhi adalah …",
+    "options": [
+      "192.168.10.1.",
+      "192.168.10.63.",
+      "192.168.10.127.",
+      "192.168.10.129.",
+      "192.168.10.65."
+    ],
+    "answer": "E",
+    "explanation": "Blok `/26` berukuran 64. Alamat .70 berada pada .64–.127: .64 network, .127 broadcast, host .65–.126. Maka .65 memenuhi. .1 dan .129 ada di subnet lain. **Pelajari:** subnet dan gateway.",
+    "references": "L21",
+    "origin": "Orisinal diagnostik lama nomor 34"
+  },
+  {
+    "topic": "Diagnosis DNS",
+    "difficulty": "Dasar",
+    "question": "Akses HTTPS melalui nama layanan gagal. Pengujian koneksi ke IP tujuan pada port layanan berhasil, tetapi query DNS klien tidak menghasilkan alamat. Komponen pertama yang diperiksa adalah …",
+    "options": [
+      "Query agregasi laporan.",
+      "Format gambar pada situs.",
+      "Resolver dan record DNS terkait.",
+      "Normalisasi tabel pengguna.",
+      "Jumlah CPU database."
+    ],
+    "answer": "C",
+    "explanation": "Kegagalan resolusi merupakan bukti untuk memeriksa resolver/record DNS. Port ke IP yang berhasil tidak membuktikan seluruh HTTPS atau fungsi bisnis sehat, tetapi mengarahkan hipotesis awal. **Pelajari:** diagnosis berlapis.",
+    "references": "L21",
+    "origin": "Orisinal diagnostik lama nomor 35"
+  },
+  {
+    "topic": "Permission Linux",
+    "difficulty": "Dasar",
+    "question": "File Linux memiliki mode `640`. Interpretasi izin yang tepat adalah …",
+    "options": [
+      "Semua orang dapat membaca dan menulis.",
+      "Pemilik baca/tulis, grup baca, pengguna lain tanpa izin.",
+      "Pemilik eksekusi saja, grup tulis saja.",
+      "Pemilik baca, grup baca/tulis, lainnya eksekusi.",
+      "Semua orang memiliki izin eksekusi."
+    ],
+    "answer": "B",
+    "explanation": "Baca=4, tulis=2, eksekusi=1. Pemilik 6=4+2; grup 4=baca; lainnya 0. Tidak ada bit eksekusi. **Pelajari:** permission Linux; hasil akses juga dapat dipengaruhi ACL dan konteks sistem.",
+    "references": "L21",
+    "origin": "Orisinal diagnostik lama nomor 36"
+  },
+  {
+    "topic": "Inter VLAN",
+    "difficulty": "Dasar",
+    "question": "Sebuah switch yang sudah mendukung Layer 3 akan dipakai menghubungkan dua VLAN yang berbeda. Fungsi yang perlu dikonfigurasi adalah …",
+    "options": [
+      "Penggantian DNS menjadi alamat broadcast.",
+      "Penggabungan semua alamat menjadi IP yang sama.",
+      "Menonaktifkan seluruh access control.",
+      "Inter-VLAN routing beserta aturan akses yang diperlukan.",
+      "Mengubah seluruh kabel menjadi USB."
+    ],
+    "answer": "D",
+    "explanation": "Komunikasi antar-VLAN berbeda membutuhkan routing. Perangkat pada soal sudah mendukung Layer 3 sehingga fungsi itu dapat dikonfigurasi, dengan kebijakan akses tetap diterapkan. Menonaktifkan kontrol bukan syarat routing. **Rujukan:** T10; pelajari inter-VLAN routing.",
+    "references": "L21",
+    "origin": "Orisinal diagnostik lama nomor 37"
+  },
+  {
+    "topic": "Firewall",
+    "difficulty": "Dasar",
+    "question": "Setelah perubahan firewall, aplikasi tidak dapat menghubungi database. Pemeriksaan yang paling terarah adalah …",
+    "options": [
+      "Memeriksa konektivitas dari sumber aplikasi ke host/port database dan log aturan firewall.",
+      "Membuka semua port untuk seluruh internet secara permanen.",
+      "Menghapus tabel database.",
+      "Mengganti framework aplikasi tanpa bukti.",
+      "Mengubah password semua pengguna akhir."
+    ],
+    "answer": "A",
+    "explanation": "Uji jalur sumber aplikasi ke tujuan/port sebenarnya dan periksa bukti aturan firewall. Ini menguji hipotesis perubahan aturan. Membuka semua port memperluas akses tanpa memperjelas sebab. **Pelajari:** troubleshooting berbasis bukti.",
+    "references": "L21",
+    "origin": "Orisinal diagnostik lama nomor 38"
+  },
+  {
+    "topic": "Kapasitas IO",
+    "difficulty": "Dasar",
+    "question": "Waktu respons database meningkat. CPU rendah, antrean I/O dan latensi disk meningkat, serta ruang bebas menipis. Langkah paling relevan adalah …",
+    "options": [
+      "Mengganti layar administrator.",
+      "Menambah jumlah worker tanpa pengukuran.",
+      "Menyimpulkan DNS rusak.",
+      "Menurunkan pengamanan akses.",
+      "Menelaah kapasitas penyimpanan, pola I/O, dan query penyebab beban sebelum memilih perbaikan."
+    ],
+    "answer": "E",
+    "explanation": "Bukti menunjuk penyimpanan atau beban I/O. Tinjau kapasitas, pola I/O, dan query sebelum memilih optimasi/perangkat. CPU rendah bukan alasan menambah worker; cloud atau NVMe juga harus sesuai kebutuhan. **Pelajari:** capacity management.",
+    "references": "L21",
+    "origin": "Orisinal diagnostik lama nomor 39"
+  },
+  {
+    "topic": "Failure domain",
+    "difficulty": "Dasar",
+    "question": "Dua virtual machine untuk aplikasi cadangan ditempatkan pada satu host fisik. Risiko kegagalan bersama yang tetap ada adalah …",
+    "options": [
+      "Setiap VM selalu memakai sistem operasi berbeda.",
+      "Kedua VM tidak dapat berkomunikasi lewat jaringan.",
+      "Kegagalan host fisik dapat menghentikan kedua VM.",
+      "Virtualisasi meniadakan seluruh kebutuhan backup.",
+      "Redundansi aplikasi otomatis menjamin lokasi cadangan."
+    ],
+    "answer": "C",
+    "explanation": "Kedua VM berbagi failure domain host. Kegagalan host dapat menghentikan keduanya. Redundansi aplikasi tidak otomatis memberi redundansi fisik/lokasi ataupun menggantikan backup. **Pelajari:** high availability dan kegagalan bersama.",
+    "references": "L21",
+    "origin": "Orisinal diagnostik lama nomor 40"
+  },
+  {
+    "topic": "VLSM kebutuhan host",
+    "difficulty": "Menengah",
+    "question": "Satu subnet IPv4 konvensional harus menampung sekurangnya 50 host. Prefix terkecil kapasitasnya yang memenuhi adalah …",
+    "options": [
+      "/26",
+      "/28",
+      "/29",
+      "/27",
+      "/30"
+    ],
+    "answer": "A",
+    "explanation": "/26 memberi 64 alamat dengan 62 host konvensional; /27 hanya 30 host. Pilih blok terkecil yang memenuhi kebutuhan, tanpa menerapkan rumus itu ke pengecualian /31 atau aturan cloud khusus.",
+    "references": "T11, N10",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Broadcast IPv4",
+    "difficulty": "Menengah",
+    "question": "Alamat broadcast subnet 10.20.30.128/27 adalah …",
+    "options": [
+      "10.20.30.160",
+      "10.20.30.255",
+      "10.20.30.159",
+      "10.20.30.191",
+      "10.20.30.127"
+    ],
+    "answer": "C",
+    "explanation": "Blok /27 berisi 32 alamat. Mulai .128 hingga .159, sehingga .159 broadcast dan rentang host .129–.158. .160 merupakan awal blok berikutnya.",
+    "references": "T11, N10",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Pembagian subnet",
+    "difficulty": "Menengah",
+    "question": "Jaringan /24 dibagi menjadi subnet /27 berukuran sama. Jumlah subnet yang terbentuk adalah …",
+    "options": [
+      "8",
+      "16",
+      "4",
+      "32",
+      "2"
+    ],
+    "answer": "A",
+    "explanation": "Tambahan tiga bit prefix menghasilkan 2^3=8 subnet. Jangan tertukar dengan jumlah alamat tiap subnet, yang bernilai 32 sebelum reservasi host konvensional.",
+    "references": "T11, N10",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Alamat privat",
+    "difficulty": "Dasar",
+    "question": "Alamat yang berada pada blok IPv4 privat RFC 1918 adalah …",
+    "options": [
+      "8.8.8.8",
+      "172.32.5.7",
+      "1.1.1.1",
+      "11.0.0.1",
+      "172.20.5.7"
+    ],
+    "answer": "E",
+    "explanation": "Blok privat 172.16.0.0/12 mencakup 172.16 sampai 172.31. Alamat 172.32 di luar rentang tersebut; status privat tidak otomatis berarti jaringan sudah aman.",
+    "references": "N11",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Route terpanjang",
+    "difficulty": "Analitis",
+    "question": "Tabel routing memiliki rute 10.0.0.0/8, 10.2.0.0/16, dan default. Paket ke 10.2.3.4 memilih rute mana menurut longest prefix match?",
+    "options": [
+      "Rute dengan teks paling pendek",
+      "Default selalu",
+      "10.2.0.0/16",
+      "Semua rute dikirim bersamaan",
+      "10.0.0.0/8"
+    ],
+    "answer": "C",
+    "explanation": "Prefix /16 paling spesifik di antara rute cocok yang diberikan. Default digunakan bila tidak ada rute lebih spesifik; panjang teks bukan dasar pemilihan.",
+    "references": "T11",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "DNS TTL",
+    "difficulty": "Menengah",
+    "question": "Record DNS diubah, tetapi sebagian klien masih memakai jawaban lama dari cache. Faktor yang perlu diperiksa adalah …",
+    "options": [
+      "Ukuran font situs",
+      "Warna terminal server",
+      "TTL dan perilaku cache resolver/klien",
+      "Jumlah baris HTML",
+      "Normalisasi database"
+    ],
+    "answer": "C",
+    "explanation": "Cache dapat menyimpan jawaban selama masa berlakunya. Periksa record otoritatif dan jalur resolver; perubahan DNS tidak selalu langsung terlihat pada semua klien.",
+    "references": "N12",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "DHCP",
+    "difficulty": "Menengah",
+    "question": "Komputer mendapat alamat otomatis tetapi gateway yang diberikan salah. Komponen konfigurasi yang paling langsung diperiksa adalah …",
+    "options": [
+      "Waktu kompilasi aplikasi",
+      "Opsi gateway pada scope DHCP yang melayani klien",
+      "Metadata tabel laporan",
+      "Ukuran file gambar",
+      "Primary key database"
+    ],
+    "answer": "B",
+    "explanation": "DHCP dapat mendistribusikan konfigurasi jaringan selain alamat IP. Scope dan opsi yang salah dapat memberi gateway keliru meskipun pemberian alamat berhasil.",
+    "references": "L21, N10",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "ARP",
+    "difficulty": "Dasar",
+    "question": "Pada jaringan IPv4 Ethernet lokal, ARP terutama digunakan untuk …",
+    "options": [
+      "Mengenkripsi seluruh HTTP",
+      "Menyediakan kapasitas disk virtual",
+      "Memetakan alamat IPv4 tetangga ke alamat link layer untuk pengiriman lokal",
+      "Menyusun indeks database",
+      "Memetakan nama domain publik ke URL"
+    ],
+    "answer": "C",
+    "explanation": "ARP membantu resolusi tujuan link lokal, termasuk gateway ketika tujuan IP berada di luar subnet. DNS memetakan nama; ARP bukan mekanisme enkripsi atau routing antarsubnet.",
+    "references": "L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "TCP UDP",
+    "difficulty": "Dasar",
+    "question": "Aplikasi memerlukan stream byte berurutan dengan mekanisme retransmisi pada lapisan transport. Pilihan yang sesuai adalah …",
+    "options": [
+      "ARP",
+      "TCP",
+      "ICMP saja",
+      "DNS sebagai transport",
+      "UDP tanpa protokol tambahan"
+    ],
+    "answer": "B",
+    "explanation": "TCP menyediakan stream andal dan berurutan. UDP dapat dipakai protokol aplikasi yang menambahkan mekanisme sendiri, tetapi kondisi soal meminta fasilitas transport tersebut secara langsung.",
+    "references": "N13",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Port dan proses",
+    "difficulty": "Menengah",
+    "question": "Host merespons ping tetapi koneksi TCP port aplikasi ditolak. Hipotesis yang paling langsung diuji adalah …",
+    "options": [
+      "Seluruh jaringan pasti putus",
+      "Semua tabel database pasti hilang",
+      "Nama domain pasti salah",
+      "CPU pasti terlalu panas",
+      "Apakah service listening pada alamat/port yang benar atau ada penolakan aktif"
+    ],
+    "answer": "E",
+    "explanation": "Ping hanya menunjukkan respons ICMP. Connection refused mengarahkan pemeriksaan listener atau penolakan aktif; jangan menyimpulkan kesehatan aplikasi dari ICMP saja.",
+    "references": "L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "TLS sertifikat",
+    "difficulty": "Menengah",
+    "question": "Browser menolak koneksi karena nama host tidak cocok dengan sertifikat. Perbaikan tepat adalah …",
+    "options": [
+      "Menghapus DNS seluruh instansi",
+      "Mengganti HTTP status menjadi 200",
+      "Memasang sertifikat dan konfigurasi endpoint yang cocok dengan nama layanan",
+      "Menyuruh semua pengguna mematikan verifikasi permanen",
+      "Menaikkan ukuran cache gambar"
+    ],
+    "answer": "C",
+    "explanation": "Verifikasi nama membantu memastikan endpoint yang dimaksud. Atasi sertifikat atau konfigurasi penyajian, bukan meniadakan verifikasi yang diperlukan untuk autentikasi endpoint.",
+    "references": "L22, N14",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "NAT",
+    "difficulty": "Dasar",
+    "question": "Fungsi utama NAT pada skenario IPv4 yang umum adalah …",
+    "options": [
+      "Menerjemahkan alamat dan bila diperlukan port antara domain alamat",
+      "Mengganti seluruh fungsi DNS",
+      "Mengenkripsi isi semua paket",
+      "Menjamin aplikasi bebas kerentanan",
+      "Membuktikan identitas setiap pengguna"
+    ],
+    "answer": "A",
+    "explanation": "NAT berkaitan translasi alamat, bukan otomatis kontrol identitas atau enkripsi. Pengamanan tetap memerlukan kebijakan akses dan kontrol lain sesuai kebutuhan.",
+    "references": "L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "VLAN versus subnet",
+    "difficulty": "Menengah",
+    "question": "VLAN paling langsung memisahkan …",
+    "options": [
+      "Semua lokasi geografis menjadi satu",
+      "Seluruh aplikasi menjadi container",
+      "Domain broadcast Layer 2",
+      "Semua risiko keamanan tanpa aturan tambahan",
+      "Setiap proses database secara otomatis"
+    ],
+    "answer": "C",
+    "explanation": "VLAN membagi segmen Layer 2; komunikasi antarsemen memerlukan desain routing dan kebijakan. Segmentasi tidak otomatis menegakkan semua batas otorisasi aplikasi.",
+    "references": "T10",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "MTU",
+    "difficulty": "Analitis",
+    "question": "Koneksi kecil berhasil, tetapi paket besar gagal pada jalur tunnel dengan MTU lebih kecil. Area diagnosis yang relevan adalah …",
+    "options": [
+      "Versi spreadsheet pengguna",
+      "Warna kabel patch",
+      "Judul halaman web",
+      "MTU jalur dan mekanisme penanganan paket terlalu besar",
+      "Foreign key database"
+    ],
+    "answer": "D",
+    "explanation": "Tunnel menambah overhead dan dapat mengurangi ukuran paket efektif. Masalah ukuran memerlukan pemeriksaan MTU dan umpan balik jalur, bukan mengasumsikan bandwidth saja kurang.",
+    "references": "L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Bandwidth dan latency",
+    "difficulty": "Menengah",
+    "question": "Jalur berbandwidth besar tetap memiliki round trip latency tinggi. Implikasi yang tepat adalah …",
+    "options": [
+      "Menambah ukuran file selalu menurunkan RTT",
+      "Transaksi dengan banyak pertukaran berurutan tetap dapat lambat",
+      "Latensi dan bandwidth selalu identik",
+      "Bandwidth besar menjamin semua transaksi cepat",
+      "Latensi hanya memengaruhi gambar"
+    ],
+    "answer": "B",
+    "explanation": "Bandwidth mengukur laju kapasitas, latency waktu perjalanan. Banyak langkah bolak-balik dapat memperbesar waktu total meskipun transfer bulk cukup cepat.",
+    "references": "L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Load balancer health",
+    "difficulty": "Menengah",
+    "question": "Health check hanya memeriksa port terbuka, padahal aplikasi tidak dapat menjalankan fungsi kritis. Perbaikan paling tepat adalah …",
+    "options": [
+      "Menganggap port terbuka membuktikan semua fungsi",
+      "Memeriksa ukuran logo saja",
+      "Selalu memanggil operasi tulis produksi dari health check",
+      "Menghapus pemeriksaan sepenuhnya",
+      "Merancang pemeriksaan readiness yang mewakili kemampuan melayani tanpa membebani berlebihan"
+    ],
+    "answer": "E",
+    "explanation": "Readiness perlu cukup representatif tetapi aman dan murah. Menguji semua operasi berat terus-menerus juga dapat memperburuk beban atau menimbulkan efek samping.",
+    "references": "L21, N07",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Proses dan service",
+    "difficulty": "Menengah",
+    "question": "Proses aplikasi berhenti sesudah operator logout karena dijalankan langsung di terminal. Pendekatan operasi yang sesuai adalah …",
+    "options": [
+      "Membiarkan terminal admin terbuka selamanya",
+      "Menjalankannya melalui pengelola service dengan konfigurasi lifecycle dan log",
+      "Memberikan akses root ke semua pengguna",
+      "Menghapus seluruh file log",
+      "Memulai ulang seluruh host setiap menit"
+    ],
+    "answer": "B",
+    "explanation": "Pengelola service membantu lifecycle terpisah dari sesi interaktif, restart sesuai kebijakan, dan pencatatan. Pengguna akhir tidak perlu hak berlebih untuk menjaga aplikasi tetap berjalan.",
+    "references": "L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Filesystem penuh",
+    "difficulty": "Analitis",
+    "question": "Filesystem penuh walaupun file log besar sudah dihapus. Salah satu kemungkinan yang perlu diperiksa adalah …",
+    "options": [
+      "DNS menyimpan file terhapus",
+      "Primary key otomatis memakai seluruh RAM",
+      "File dihapus selalu langsung melepaskan ruang dalam semua kondisi",
+      "Proses masih membuka file yang sudah dihapus sehingga ruang belum dilepas",
+      "Semua inode pasti tersedia tanpa perlu diperiksa"
+    ],
+    "answer": "D",
+    "explanation": "Pada sistem Unix, file terbuka dapat tetap memakai ruang sampai referensi terakhir dilepas. Periksa penggunaan, file terbuka, dan inode; jangan langsung menghapus data lain tanpa diagnosis.",
+    "references": "L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Inode",
+    "difficulty": "Menengah",
+    "question": "Disk masih punya ruang byte tetapi pembuatan file kecil baru gagal karena inode habis. Penyebab paling mungkin adalah …",
+    "options": [
+      "DNS memiliki TTL tinggi",
+      "TLS telah kedaluwarsa",
+      "Semua file pasti terlalu besar",
+      "Sangat banyak file kecil menggunakan entri inode yang tersedia",
+      "CPU terlalu banyak core"
+    ],
+    "answer": "D",
+    "explanation": "Kapasitas filesystem tidak hanya jumlah byte. Banyak file kecil dapat menghabiskan inode sehingga ruang data tersisa tidak cukup untuk membuat objek baru.",
+    "references": "L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "RAID dan backup",
+    "difficulty": "Menengah",
+    "question": "RAID menjaga layanan saat satu disk gagal pada konfigurasi tertentu. Pernyataan yang tepat adalah …",
+    "options": [
+      "RAID menjamin pemulihan seluruh versi data",
+      "RAID tidak menggantikan backup terhadap penghapusan logis atau korupsi yang ikut tersalin",
+      "RAID berarti tidak perlu uji restore",
+      "RAID melindungi dari semua ransomware",
+      "RAID selalu menyimpan salinan di lokasi berbeda"
+    ],
+    "answer": "B",
+    "explanation": "Redundansi disk menangani kelas kegagalan tertentu. Kesalahan logis dapat berlaku pada seluruh array; backup dan uji pemulihan melayani kebutuhan berbeda.",
+    "references": "L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Container resource",
+    "difficulty": "Menengah",
+    "question": "Container dibatasi memori 512 MiB tetapi alokasi aplikasi melampaui batas. Dampak yang mungkin adalah …",
+    "options": [
+      "Container pasti memperbesar disk",
+      "Proses dapat dihentikan karena batas memori sesuai mekanisme runtime/kernel",
+      "Semua request otomatis dialihkan ke database",
+      "DNS mengubah alamat container",
+      "Host otomatis menyediakan memori tak terbatas"
+    ],
+    "answer": "B",
+    "explanation": "Batas resource bukan janji alokasi tanpa batas. Konfigurasi aplikasi, beban, dan pemantauan harus selaras; detail terminasi bergantung platform dan pengaturannya.",
+    "references": "L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Immutable image",
+    "difficulty": "Menengah",
+    "question": "Praktik yang membantu deployment dapat direproduksi adalah …",
+    "options": [
+      "Mengandalkan cache laptop operator saja",
+      "Memakai image versi/digest tertentu dan konfigurasi terkelola",
+      "Mengedit file produksi manual tanpa catatan",
+      "Membangun dari dependensi bebas versi setiap restart",
+      "Memakai tag mutable tanpa mencatat artefak aktual"
+    ],
+    "answer": "B",
+    "explanation": "Artefak yang dapat diidentifikasi membantu penelusuran dan rollback. Versi saja perlu tata kelola; perubahan manual atau tag yang berubah mempersulit pembuktian apa yang dijalankan.",
+    "references": "L20, L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Waktu sistem",
+    "difficulty": "Menengah",
+    "question": "Log antarlayanan sulit dikorelasikan karena jam host berbeda beberapa menit. Kontrol yang paling membantu adalah …",
+    "options": [
+      "Menghapus timestamp dari semua log",
+      "Sinkronisasi waktu dan pencatatan zona waktu yang konsisten",
+      "Menaikkan resolusi monitor",
+      "Mengubah nama file tiap detik",
+      "Mematikan seluruh pengumpulan log"
+    ],
+    "answer": "B",
+    "explanation": "Waktu yang selaras membantu menyusun urutan kejadian lintas sistem. Zona waktu dan sumber waktu perlu jelas; menghilangkan timestamp mengurangi nilai diagnosis.",
+    "references": "L21, N06",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Active passive",
+    "difficulty": "Analitis",
+    "question": "Cluster memakai satu node aktif dan satu standby. Sebelum failover, hal penting untuk mencegah dua penulis bersamaan adalah …",
+    "options": [
+      "Menyamakan nama host kedua node",
+      "Membiarkan kedua node menulis tanpa koordinasi",
+      "Menghapus semua lock secara manual setiap menit",
+      "Menurunkan TTL gambar",
+      "Mekanisme kepemilikan aktif dan fencing yang sesuai desain"
+    ],
+    "answer": "E",
+    "explanation": "Failover perlu menjaga single writer bila modelnya mensyaratkan demikian. Tanpa koordinasi/fencing, partisi jaringan dapat memicu split brain dan konflik data.",
+    "references": "L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Pemilihan penyimpanan",
+    "difficulty": "Menengah",
+    "question": "Beban laporan dominan sequential read besar; usulan NVMe mahal diajukan tanpa pengukuran. Langkah evaluasi yang tepat adalah …",
+    "options": [
+      "Menambah jumlah VLAN sebagai perbaikan IO",
+      "Selalu memilih media dengan harga tertinggi",
+      "Mengukur pola IO, throughput, latency, kapasitas, dan biaya sebelum memilih media",
+      "Menganggap semua SSD memenuhi semua kebutuhan",
+      "Menghapus database agar query cepat"
+    ],
+    "answer": "C",
+    "explanation": "Pilihan media mengikuti bottleneck dan sasaran layanan. Throughput, latency, keandalan, serta biaya harus dinilai bersama; teknologi cepat tidak otomatis memberi manfaat sebanding.",
+    "references": "L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Backup bandwidth",
+    "difficulty": "Analitis",
+    "question": "Backup 90 GB harus ditransfer dalam 1 jam. Dengan satuan desimal dan tanpa overhead, bandwidth rata-rata minimum adalah …",
+    "options": [
+      "2 Mbps",
+      "720 Mbps",
+      "20 Mbps",
+      "25 Mbps",
+      "200 Mbps"
+    ],
+    "answer": "E",
+    "explanation": "90 × 10^9 byte × 8 / 3.600 detik = 200 × 10^6 bit/detik. Angka operasional perlu cadangan overhead dan variasi throughput; soal sengaja mengabaikannya.",
+    "references": "L21",
+    "origin": "Orisinal tambahan"
+  }
+]

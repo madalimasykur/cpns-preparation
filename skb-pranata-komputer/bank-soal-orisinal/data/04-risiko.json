@@ -1,0 +1,546 @@
+[
+  {
+    "topic": "Least privilege",
+    "difficulty": "Dasar",
+    "question": "Petugas hanya perlu membaca laporan agregat, tetapi diberi hak menghapus seluruh data produksi. Prinsip yang dilanggar adalah …",
+    "options": [
+      "Data compression.",
+      "Load balancing.",
+      "Least privilege.",
+      "Normalisasi ketiga.",
+      "Caching."
+    ],
+    "answer": "C",
+    "explanation": "Hak akses melampaui kebutuhan tugas. Peran baca agregat tidak memerlukan hak hapus produksi. Kontrol performa atau normalisasi bukan pengganti pembatasan kewenangan. **Rujukan:** T4; pelajari least privilege.",
+    "references": "L17",
+    "origin": "Orisinal diagnostik lama nomor 25"
+  },
+  {
+    "topic": "Otorisasi objek",
+    "difficulty": "Dasar",
+    "question": "Pengguna telah login, tetapi dapat membuka dokumen pengguna lain dengan mengganti ID pada URL. Kontrol utama yang hilang adalah …",
+    "options": [
+      "Kompresi respons.",
+      "Pemeriksaan otorisasi atas objek pada server untuk setiap permintaan.",
+      "Penggantian warna tombol.",
+      "DNS cadangan.",
+      "Penambahan durasi sesi."
+    ],
+    "answer": "B",
+    "explanation": "Login membuktikan identitas, bukan hak atas seluruh objek. Server harus memeriksa pengguna, objek, dan tindakan yang diizinkan. ID sulit ditebak atau tombol tersembunyi tidak menggantikan pemeriksaan itu. **Rujukan:** T4.",
+    "references": "L17",
+    "origin": "Orisinal diagnostik lama nomor 26"
+  },
+  {
+    "topic": "Ancaman dan kerentanan",
+    "difficulty": "Dasar",
+    "question": "Pasangan ancaman dan kerentanan yang tepat adalah …",
+    "options": [
+      "Kerentanan = banjir; ancaman = ketiadaan rencana pemulihan.",
+      "Ancaman = aset; kerentanan = pemilik aset.",
+      "Ancaman = nilai dampak; kerentanan = manfaat.",
+      "Ancaman = upaya penyalahgunaan akun; kerentanan = kata sandi lemah tanpa kontrol tambahan.",
+      "Ancaman dan kerentanan selalu berarti kejadian yang sama."
+    ],
+    "answer": "D",
+    "explanation": "Upaya penyalahgunaan adalah ancaman; kelemahan kredensial/kontrol adalah kerentanan yang bisa dimanfaatkan. Dampak dan pemilik aset merupakan unsur berbeda dalam analisis. **Pelajari:** threat, vulnerability, impact.",
+    "references": "L17",
+    "origin": "Orisinal diagnostik lama nomor 27"
+  },
+  {
+    "topic": "Risiko residual",
+    "difficulty": "Dasar",
+    "question": "Setelah kontrol backup terpisah dan uji restore diterapkan, risiko kehilangan data yang masih tersisa disebut …",
+    "options": [
+      "Risiko residual.",
+      "Risiko inheren sebelum kontrol.",
+      "Kepastian kegagalan.",
+      "SLA.",
+      "Biaya modal."
+    ],
+    "answer": "A",
+    "explanation": "Residual adalah risiko setelah memperhitungkan kontrol yang dianalisis. Backup tidak membuat risiko otomatis nol, misalnya jika restore gagal. Risiko inheren pada soal adalah penilaian sebelum kontrol tersebut. **Pelajari:** inheren versus residual.",
+    "references": "L17",
+    "origin": "Orisinal diagnostik lama nomor 28"
+  },
+  {
+    "topic": "Skor risiko",
+    "difficulty": "Menengah",
+    "question": "Metode latihan menetapkan skor risiko = kemungkinan × dampak, masing-masing 1–5. Risiko X bernilai 4 × 3 dan Y bernilai 2 × 5. Berdasarkan skor itu saja, urutan prioritas lebih tinggi adalah …",
+    "options": [
+      "Y karena dampaknya saja lebih tinggi.",
+      "Sama karena keduanya memiliki kemungkinan di atas 1.",
+      "Tidak dapat dihitung dengan data tersebut.",
+      "Y karena skornya 25.",
+      "X karena 12 lebih besar dari 10."
+    ],
+    "answer": "E",
+    "explanation": "X=`4 × 3 = 12`; Y=`2 × 5 = 10`. Berdasarkan metode soal, X lebih tinggi. Dalam praktik, batas toleransi dan aturan eskalasi dapat menambah pertimbangan; matriks ini bukan standar universal. **Pelajari:** asumsi metode penilaian risiko.",
+    "references": "L17",
+    "origin": "Orisinal diagnostik lama nomor 29"
+  },
+  {
+    "topic": "Insiden akun",
+    "difficulty": "Dasar",
+    "question": "Log menunjukkan dugaan pengambilalihan akun admin. Respons awal terbaik sesuai prosedur insiden adalah …",
+    "options": [
+      "Menghapus semua log untuk menghentikan serangan.",
+      "Memublikasikan token yang dicurigai agar diperiksa masyarakat.",
+      "Membatasi akses terdampak, menjaga bukti, dan mengeskalasi ke tim berwenang.",
+      "Menunggu akhir bulan karena belum ada kerugian terukur.",
+      "Menutup laporan tanpa verifikasi karena login berhasil."
+    ],
+    "answer": "C",
+    "explanation": "Batasi dampak melalui tindakan yang berwenang, pertahankan bukti, dan eskalasi. Menghapus log atau membagikan token justru memperburuk situasi. Login sukses tidak membuktikan pemakai sah. **Pelajari:** respons insiden dan akuntabilitas.",
+    "references": "L17",
+    "origin": "Orisinal diagnostik lama nomor 30"
+  },
+  {
+    "topic": "Penerimaan risiko",
+    "difficulty": "Dasar",
+    "question": "Risiko tersisa dinilai dapat diterima, tetapi akan memengaruhi layanan lintas unit. Persetujuan penerimaannya seharusnya berasal dari …",
+    "options": [
+      "Teknisi yang pertama membaca log, tanpa mandat.",
+      "Pemilik risiko atau pejabat berwenang menurut tata kelola instansi.",
+      "Semua pengguna anonim internet.",
+      "Vendor tanpa penugasan instansi.",
+      "Sistem pemantauan otomatis saja."
+    ],
+    "answer": "B",
+    "explanation": "Penerimaan risiko mengikuti pemilik risiko dan kewenangan yang ditetapkan. Teknisi memberi analisis/rekomendasi; kemampuan teknis tidak otomatis memberi mandat menerima konsekuensi lintas unit. **Pelajari:** risk ownership.",
+    "references": "L17",
+    "origin": "Orisinal diagnostik lama nomor 31"
+  },
+  {
+    "topic": "Bukti kontrol",
+    "difficulty": "Dasar",
+    "question": "Sebuah kebijakan mewajibkan review akses triwulanan. Bukti paling kuat bahwa kontrol benar-benar dijalankan adalah …",
+    "options": [
+      "Draf kebijakan tanpa pengesahan.",
+      "Pernyataan lisan bahwa review seharusnya rutin.",
+      "Slide sosialisasi tiga tahun lalu saja.",
+      "Catatan review periode terkait, keputusan peninjau, dan bukti pencabutan akses yang tidak sesuai.",
+      "Jumlah halaman dokumen kebijakan."
+    ],
+    "answer": "D",
+    "explanation": "Catatan pelaksanaan, keputusan, dan tindak lanjut menunjukkan kontrol dijalankan pada periode yang dinilai. Kebijakan dan sosialisasi membuktikan rancangan/komunikasi, bukan seluruh pelaksanaan. **Pelajari:** desain kontrol versus efektivitas operasional.",
+    "references": "L17",
+    "origin": "Orisinal diagnostik lama nomor 32"
+  },
+  {
+    "topic": "CIA kerahasiaan",
+    "difficulty": "Dasar",
+    "question": "Lampiran pribadi terbaca pihak yang tidak berhak, tetapi isinya tidak diubah dan layanan tetap aktif. Aspek CIA yang paling langsung terdampak adalah …",
+    "options": [
+      "Scalability",
+      "Availability saja",
+      "Confidentiality",
+      "Compression",
+      "Integrity saja"
+    ],
+    "answer": "C",
+    "explanation": "Kerahasiaan membatasi pembacaan atau pengungkapan oleh pihak tidak berwenang. Keutuhan berkaitan perubahan dan availability keterpakaian; satu insiden dapat memengaruhi lebih dari satu aspek bila bukti berkembang.",
+    "references": "L17, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "CIA integritas",
+    "difficulty": "Dasar",
+    "question": "Nilai persetujuan di database diubah tanpa izin. Aspek yang paling langsung terdampak adalah …",
+    "options": [
+      "Availability saja",
+      "Kompresi",
+      "Latensi",
+      "Integrity",
+      "Kapasitas"
+    ],
+    "answer": "D",
+    "explanation": "Perubahan tidak sah merusak keutuhan dan keandalan data. Layanan tetap menyala tidak berarti data terpercaya; verifikasi perlu membandingkan perubahan dan otorisasinya.",
+    "references": "L17, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "CIA ketersediaan",
+    "difficulty": "Dasar",
+    "question": "Serangan membuat portal tidak dapat digunakan pengguna sah. Aspek yang paling langsung terdampak adalah …",
+    "options": [
+      "Normalisasi",
+      "Keunikan data",
+      "Interoperabilitas semantik",
+      "Confidentiality saja",
+      "Availability"
+    ],
+    "answer": "E",
+    "explanation": "Ketersediaan membahas akses dan penggunaan oleh pihak berwenang saat dibutuhkan. Pemeriksaan lanjutan tetap diperlukan untuk mengetahui apakah kerahasiaan atau integritas juga terganggu.",
+    "references": "L17, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Risk statement",
+    "difficulty": "Menengah",
+    "question": "Pernyataan risiko paling operasional untuk register adalah …",
+    "options": [
+      "Server perlu bagus",
+      "Keamanan harus ditingkatkan",
+      "Kegagalan media backup yang tidak diuji dapat membuat pemulihan layanan melewati RTO",
+      "Semua sistem bisa rusak",
+      "Risiko TI tinggi"
+    ],
+    "answer": "C",
+    "explanation": "Pernyataan yang jelas menghubungkan kejadian, penyebab, dan dampak pada sasaran layanan. Kalimat umum tidak cukup membantu penetapan kontrol atau pemilik tindakan.",
+    "references": "L17, T12",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Avoidance",
+    "difficulty": "Menengah",
+    "question": "Instansi membatalkan fitur pengumpulan data yang tidak dibutuhkan sehingga paparan risikonya tidak jadi dibuat. Perlakuan risiko itu terutama …",
+    "options": [
+      "Avoidance atau menghindari aktivitas sumber risiko",
+      "Acceptance tanpa perubahan",
+      "Audit tanpa tindakan",
+      "Transfer melalui asuransi",
+      "Pemulihan setelah bencana"
+    ],
+    "answer": "A",
+    "explanation": "Menghindari berarti memilih tidak menjalankan aktivitas yang menimbulkan risiko tersebut. Ini berbeda dari mengurangi kemungkinan sambil tetap menjalankan aktivitas atau membagi konsekuensi melalui kontrak.",
+    "references": "L17",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Risk transfer",
+    "difficulty": "Menengah",
+    "question": "Asuransi kerugian siber telah dibeli. Pernyataan yang benar adalah …",
+    "options": [
+      "Semua serangan otomatis berhenti",
+      "Instansi boleh menghapus seluruh kontrol",
+      "Semua kerugian pasti ditanggung tanpa pengecualian",
+      "Sebagian konsekuensi dapat dialihkan sesuai polis, tetapi risiko operasional dan kewajiban lain tetap perlu dikelola",
+      "Pemilik risiko tidak diperlukan lagi"
+    ],
+    "answer": "D",
+    "explanation": "Pembagian konsekuensi mengikuti syarat kontrak dan tidak menghapus semua dampak. Pencegahan, respons, serta kewajiban institusional tetap memerlukan pengelolaan.",
+    "references": "L17",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Kontrol preventif",
+    "difficulty": "Menengah",
+    "question": "Kontrol yang terutama mencegah akses tidak sah sebelum operasi dijalankan adalah …",
+    "options": [
+      "Pemeriksaan izin server sebelum mengembalikan objek",
+      "Audit laporan setelah kejadian saja",
+      "Rekonstruksi transaksi yang hilang",
+      "Review pascainsiden saja",
+      "Restore backup setelah korupsi"
+    ],
+    "answer": "A",
+    "explanation": "Pemeriksaan sebelum operasi merupakan pencegahan. Audit/log dapat mendeteksi dan restore memulihkan; ketiganya saling melengkapi tanpa harus identik.",
+    "references": "L17, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Kontrol detektif",
+    "difficulty": "Menengah",
+    "question": "Contoh kontrol yang terutama mendeteksi perilaku mencurigakan adalah …",
+    "options": [
+      "Membeli server cadangan",
+      "Menambahkan kapasitas disk",
+      "Alarm atas pola kegagalan login yang memenuhi ambang teruji",
+      "Mengembalikan database dari backup",
+      "Menonaktifkan akun sebelum pegawai mulai bekerja"
+    ],
+    "answer": "C",
+    "explanation": "Alarm mendeteksi indikasi untuk ditindaklanjuti, bukan otomatis membuktikan serangan. Pengaturan ambang dan konteks diperlukan agar respons tidak didominasi false positive.",
+    "references": "L22, N06",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Segregation of duties",
+    "difficulty": "Menengah",
+    "question": "Orang yang mengajukan pembayaran juga dapat menyetujui dan menghapus auditnya sendiri. Kontrol utama yang perlu diperbaiki adalah …",
+    "options": [
+      "Memindahkan semua file ke folder baru",
+      "Memberi hak yang sama ke semua pegawai",
+      "Memperbesar ukuran log saja",
+      "Mengganti warna tombol persetujuan",
+      "Pemisahan kewenangan yang bertentangan dan review independen yang sesuai"
+    ],
+    "answer": "E",
+    "explanation": "Kombinasi kewenangan memungkinkan penyalahgunaan tanpa pengawasan. Pemisahan dan proteksi bukti mengurangi konflik, sedangkan perubahan tampilan tidak membatasi tindakan.",
+    "references": "L15, L17",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Akses sementara",
+    "difficulty": "Menengah",
+    "question": "Vendor perlu akses produksi selama dua jam untuk diagnosis yang disetujui. Pendekatan tepat adalah …",
+    "options": [
+      "Akses terbatas waktu dan lingkup, tercatat, diawasi, lalu dicabut",
+      "Mengirim password lewat forum publik",
+      "Memberikan akses seluruh jaringan selamanya",
+      "Akun admin bersama tanpa kedaluwarsa",
+      "Menonaktifkan log vendor"
+    ],
+    "answer": "A",
+    "explanation": "Akses perlu sesuai tujuan dan durasi. Identitas individual serta pencabutan terverifikasi membantu akuntabilitas; kebutuhan mendesak tidak otomatis membenarkan akses permanen.",
+    "references": "L17, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Offboarding",
+    "difficulty": "Menengah",
+    "question": "Pegawai pindah unit dan hak lama masih aktif. Langkah pengendalian terbaik adalah …",
+    "options": [
+      "Menghapus seluruh audit agar hemat ruang",
+      "Meninjau perubahan tugas dan mencabut hak yang tidak lagi diperlukan",
+      "Mengganti nama pengguna tanpa mengubah hak",
+      "Membiarkan hak sampai akun berhenti dipakai",
+      "Menambah hak baru tanpa review hak lama"
+    ],
+    "answer": "B",
+    "explanation": "Hak akses mengikuti tugas yang berlaku, bukan akumulasi seluruh jabatan lama. Proses perubahan peran harus mencakup peninjauan dan bukti pencabutan.",
+    "references": "L17, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "MFA",
+    "difficulty": "Menengah",
+    "question": "Kata sandi dan PIN rahasia yang sama-sama diketahui pengguna digunakan sebagai dua langkah login. Pernyataan yang tepat adalah …",
+    "options": [
+      "Menggantikan seluruh otorisasi objek",
+      "Pasti lebih kuat daripada semua metode lain",
+      "Dua langkah berbasis pengetahuan belum tentu dua faktor berbeda",
+      "Otomatis MFA karena jumlah layar dua",
+      "Membuat akun kebal phishing"
+    ],
+    "answer": "C",
+    "explanation": "Faktor dibedakan menurut jenis bukti, bukan jumlah layar. Dua rahasia sama-sama sesuatu yang diketahui; autentikasi kuat pun tidak menggantikan pemeriksaan hak terhadap objek.",
+    "references": "L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Password storage",
+    "difficulty": "Menengah",
+    "question": "Kebutuhan menyimpan verifikator password pengguna paling tepat dipenuhi dengan …",
+    "options": [
+      "Password plaintext dalam database terenkripsi transport saja",
+      "Enkripsi reversibel dengan kunci di tabel yang sama",
+      "Encoding Base64",
+      "Hash cepat tanpa salt sebagai pilihan utama",
+      "Hash password adaptif ber-salt menggunakan skema yang sesuai"
+    ],
+    "answer": "E",
+    "explanation": "Verifikasi password tidak memerlukan penyimpanan plaintext yang dapat dibalik. Skema password hashing menambah biaya penebakan; salt membantu membedakan hash antarpassword sama. Base64 bukan proteksi kriptografis.",
+    "references": "N05",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Kunci enkripsi",
+    "difficulty": "Menengah",
+    "question": "Database dienkripsi, tetapi kunci disimpan bersama backup tanpa pembatasan. Risiko utama adalah …",
+    "options": [
+      "Pihak yang mengambil backup dan kunci dapat kehilangan hambatan perlindungan yang diharapkan",
+      "Ketersediaan pasti menjadi nol",
+      "Semua password pengguna pasti berubah",
+      "Backup pasti tidak bisa direstore",
+      "Enkripsi otomatis tidak berfungsi secara matematis"
+    ],
+    "answer": "A",
+    "explanation": "Perlindungan enkripsi bergantung pada pengelolaan kunci dan akses. Menaruh keduanya dalam satu lingkup yang mudah diambil dapat melemahkan tujuan kerahasiaan tanpa merusak algoritmanya.",
+    "references": "L18, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Hash dan enkripsi",
+    "difficulty": "Menengah",
+    "question": "Manakah pernyataan yang paling tepat?",
+    "options": [
+      "Hash menjamin identitas pengirim tanpa mekanisme lain",
+      "Enkripsi menjamin data asal pasti benar",
+      "Enkripsi dengan kunci dapat dibalik untuk pemulihan plaintext; hash dirancang satu arah",
+      "Hash dan Base64 selalu sama",
+      "Semua enkripsi tidak menggunakan kunci"
+    ],
+    "answer": "C",
+    "explanation": "Fungsi hash sendiri tidak membuktikan siapa pengirimnya. Pilih mekanisme menurut kebutuhan kerahasiaan, pemeriksaan keutuhan, atau autentisitas; istilah kriptografi tidak dapat dipertukarkan.",
+    "references": "L18, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Log sensitif",
+    "difficulty": "Menengah",
+    "question": "Aplikasi mencatat token akses penuh dalam setiap error. Perbaikan paling tepat adalah …",
+    "options": [
+      "Menaikkan retensi token dalam log",
+      "Membagikan log utuh ke semua pengguna",
+      "Menghapus atau meredaksi rahasia dari log sambil menjaga informasi diagnosis yang perlu",
+      "Mengenkripsi koneksi saja tanpa mengubah isi log",
+      "Menghapus seluruh logging permanen"
+    ],
+    "answer": "C",
+    "explanation": "Log dapat menjadi sumber kebocoran kredensial. Redaksi dan pembatasan akses mempertahankan kegunaan diagnosis tanpa menyimpan rahasia yang tidak dibutuhkan.",
+    "references": "N06",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Audit trail",
+    "difficulty": "Menengah",
+    "question": "Audit perubahan status permohonan sebaiknya memungkinkan penelusuran …",
+    "options": [
+      "Identitas pelaku, waktu, objek, tindakan, dan hasil dengan proteksi yang sesuai",
+      "Warna layar pelaku saja",
+      "Password pelaku dalam plaintext",
+      "Seluruh isi dokumen pribadi tanpa kebutuhan",
+      "Jumlah klik tanpa objek atau waktu"
+    ],
+    "answer": "A",
+    "explanation": "Konteks dasar menghubungkan kejadian dengan tindakan yang dipertanggungjawabkan. Kelengkapan tetap proporsional terhadap tujuan serta pelindungan data; lebih banyak data sensitif tidak otomatis lebih baik.",
+    "references": "N06",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Evidence integrity",
+    "difficulty": "Menengah",
+    "question": "Log insiden akan dianalisis beberapa petugas. Langkah yang paling menjaga nilai bukti adalah …",
+    "options": [
+      "Mengirim bukti melalui kanal publik",
+      "Mengedit log asli agar lebih mudah dibaca tanpa menyimpan versi",
+      "Menyatukan semua file tanpa asal",
+      "Menjaga salinan asli, mencatat akses/transfer, dan memeriksa integritas salinan",
+      "Menghapus waktu kejadian yang membingungkan"
+    ],
+    "answer": "D",
+    "explanation": "Integritas dan jejak penanganan membantu membedakan bukti asli dari hasil olahan. Analisis dapat memakai salinan, tetapi perubahan tidak boleh menghilangkan asal dan konteks.",
+    "references": "L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Vulnerability versus risk",
+    "difficulty": "Menengah",
+    "question": "Pemindai memberi skor kerentanan tinggi pada sistem yang terisolasi. Keputusan penanganan sebaiknya mempertimbangkan …",
+    "options": [
+      "Jumlah halaman laporan saja",
+      "Warna ikon sistem",
+      "Mengabaikan semua temuan karena ada isolasi",
+      "Eksploitabilitas, paparan, dampak layanan, kontrol, serta kewajiban selain skor alat",
+      "Skor alat sebagai satu-satunya informasi tanpa konteks"
+    ],
+    "answer": "D",
+    "explanation": "Skor teknis merupakan masukan penting, bukan keseluruhan risiko. Isolasi dapat mengurangi paparan tetapi harus dibuktikan dan tidak otomatis menghapus kewajiban perbaikan.",
+    "references": "L17, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "False positive",
+    "difficulty": "Dasar",
+    "question": "Alarm menyatakan akses berbahaya, tetapi investigasi membuktikan aktivitas sah. Istilah hasil deteksi itu adalah …",
+    "options": [
+      "False positive",
+      "True positive",
+      "False negative",
+      "Risk acceptance",
+      "True negative"
+    ],
+    "answer": "A",
+    "explanation": "False positive adalah deteksi positif terhadap keadaan yang ternyata tidak sesuai ancaman yang dicari. False negative berarti ancaman ada tetapi tidak terdeteksi.",
+    "references": "L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Uji keamanan berwenang",
+    "difficulty": "Menengah",
+    "question": "Pegawai ingin memindai kerentanan aplikasi instansi. Langkah sebelum pengujian adalah …",
+    "options": [
+      "Menerbitkan eksploit tanpa koordinasi",
+      "Menonaktifkan backup sebelum uji",
+      "Memperoleh otorisasi dan menetapkan lingkup, waktu, batas, serta penanganan temuan",
+      "Menggunakan akun orang lain tanpa izin",
+      "Memindai seluruh internet untuk mencari sistem mirip"
+    ],
+    "answer": "C",
+    "explanation": "Pengujian perlu mandat dan aturan untuk mencegah gangguan serta salah lingkup. Tujuan meningkatkan keamanan tidak otomatis memberi izin menguji semua aset.",
+    "references": "L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Pemulihan ransomware",
+    "difficulty": "Menengah",
+    "question": "Salinan backup selalu tersambung dengan hak tulis yang sama seperti server utama. Kelemahan utama adalah …",
+    "options": [
+      "Replikasi menjamin malware tidak tersalin",
+      "Semua backup otomatis immutable",
+      "RTO pasti selalu nol",
+      "Satu kompromi dapat menjangkau data utama dan salinan pemulihan",
+      "Backup tidak pernah bisa dibaca sama sekali"
+    ],
+    "answer": "D",
+    "explanation": "Salinan yang dapat dimodifikasi oleh akun terkompromi berbagi risiko. Pembatasan, pemisahan, atau immutability dapat membantu sesuai desain, tetapi harus dibuktikan melalui uji.",
+    "references": "L21, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Kontrol kompensasi",
+    "difficulty": "Menengah",
+    "question": "Patch belum kompatibel dengan layanan kritis. Keputusan sementara yang tepat adalah …",
+    "options": [
+      "Mengabaikan temuan selamanya",
+      "Menyatakan kerentanan sudah hilang",
+      "Menilai risiko, menerapkan kontrol kompensasi, menetapkan pemilik dan batas waktu perbaikan",
+      "Memalsukan status patch",
+      "Menghapus inventaris versi"
+    ],
+    "answer": "C",
+    "explanation": "Kontrol kompensasi mengurangi paparan sementara, bukan mengubah versi menjadi aman secara otomatis. Ada kebutuhan review dan penyelesaian karena efektivitas kontrol dapat berubah.",
+    "references": "L17, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Minimisasi data",
+    "difficulty": "Menengah",
+    "question": "Formulir meminta data keluarga lengkap padahal layanan hanya memerlukan verifikasi usia. Tinjauan paling tepat adalah …",
+    "options": [
+      "Menganggap persetujuan menghapus seluruh risiko",
+      "Menambah kolom sebanyak mungkin untuk masa depan",
+      "Memublikasikan data agar transparan",
+      "Menyimpan semua data selamanya",
+      "Memeriksa kebutuhan dan dasar pemrosesan lalu membatasi data sesuai tujuan"
+    ],
+    "answer": "E",
+    "explanation": "Pengumpulan perlu berhubungan dengan tujuan dan dasar yang berlaku. Potensi kebutuhan hipotetis bukan alasan otomatis memperluas data pribadi; verifikasi bisa dirancang lebih proporsional.",
+    "references": "L18, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Risk appetite",
+    "difficulty": "Menengah",
+    "question": "Organisasi menetapkan batas risiko layanan yang dapat diterima. Fungsi batas itu adalah …",
+    "options": [
+      "Menghapus kebutuhan mengukur risiko",
+      "Menjamin semua insiden mustahil",
+      "Mengubah semua risiko tinggi menjadi rendah",
+      "Membuat teknisi bebas menyetujui semua pengecualian",
+      "Mengarahkan keputusan prioritas dan eskalasi risiko"
+    ],
+    "answer": "E",
+    "explanation": "Batas toleransi membantu menilai apakah risiko memerlukan perlakuan atau persetujuan lebih lanjut. Ia bukan mekanisme yang menghilangkan kejadian atau menggantikan kewenangan.",
+    "references": "L17",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Review risiko",
+    "difficulty": "Menengah",
+    "question": "Sistem awalnya hanya internal lalu dibuka ke publik. Penanganan register risiko yang tepat adalah …",
+    "options": [
+      "Menganggap TLS menyelesaikan semua risiko",
+      "Menghapus semua risiko lama tanpa analisis",
+      "Memakai skor lama selamanya",
+      "Menilai ulang konteks, ancaman, paparan, kontrol, dan pemilik keputusan",
+      "Menilai hanya tampilan halaman"
+    ],
+    "answer": "D",
+    "explanation": "Perubahan paparan mengubah konteks dan kemungkinan kejadian. Review perlu mempertimbangkan jalur akses baru serta bukti kontrol; satu kontrol transport tidak melindungi seluruh lapisan.",
+    "references": "L17, L22",
+    "origin": "Orisinal tambahan"
+  }
+]

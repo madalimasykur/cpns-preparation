@@ -1,0 +1,546 @@
+[
+  {
+    "topic": "Pemetaan layanan",
+    "difficulty": "Dasar",
+    "question": "Tiga unit mengusulkan aplikasi pengaduan baru dengan fungsi serupa. Belum ada pemetaan proses dan sistem yang dipakai. Tindakan awal paling tepat adalah …",
+    "options": [
+      "Menggabungkan semua database langsung.",
+      "Membeli satu platform dengan fitur terbanyak.",
+      "Memetakan kebutuhan, proses, aplikasi yang ada, serta pemilik layanan.",
+      "Menetapkan satu bahasa pemrograman untuk semua unit.",
+      "Menghentikan semua layanan lama sebelum analisis."
+    ],
+    "answer": "C",
+    "explanation": "Pemetaan memperjelas apakah kebutuhan dapat dipenuhi melalui sistem yang ada, integrasi, atau pengembangan. Menggabungkan database langsung berisiko mengabaikan definisi dan kepemilikan. Pembelian platform dan penetapan bahasa belum menjawab masalah layanan. **Pelajari:** kebutuhan, proses, pemilik layanan, dan arsitektur kondisi saat ini; bidang R1/R2.",
+    "references": "L13",
+    "origin": "Orisinal diagnostik lama nomor 1"
+  },
+  {
+    "topic": "Tata kelola",
+    "difficulty": "Dasar",
+    "question": "Manakah contoh keputusan tata kelola TI?",
+    "options": [
+      "Menetapkan prioritas investasi dan pihak yang bertanggung jawab atas manfaatnya.",
+      "Menjalankan backup malam sesuai jadwal.",
+      "Memasang patch yang telah disetujui.",
+      "Mengganti kabel pada perangkat pengguna.",
+      "Memulai ulang service mengikuti runbook."
+    ],
+    "answer": "A",
+    "explanation": "Prioritas investasi dan akuntabilitas manfaat merupakan keputusan arah dan pengawasan. Backup, patch, kabel, serta restart pada opsi lain adalah pelaksanaan operasional. Keduanya saling berhubungan, tetapi tugas operasional tidak sama dengan penentuan arah. **Pelajari:** tata kelola versus manajemen.",
+    "references": "L13",
+    "origin": "Orisinal diagnostik lama nomor 2"
+  },
+  {
+    "topic": "Analisis kesenjangan",
+    "difficulty": "Dasar",
+    "question": "Instansi telah menggambarkan kondisi arsitektur saat ini dan kondisi target. Keluaran yang paling membantu menentukan perubahan yang diperlukan adalah …",
+    "options": [
+      "Daftar merek laptop pengguna.",
+      "Rekap seluruh baris kode aplikasi.",
+      "Daftar sertifikasi seluruh vendor.",
+      "Analisis kesenjangan serta peta jalan berdasarkan dependensi.",
+      "Jadwal pembelian tanpa hubungan dengan target."
+    ],
+    "answer": "D",
+    "explanation": "Analisis kesenjangan membandingkan kondisi saat ini dengan target. Peta jalan mengurutkan perubahan berdasarkan manfaat, dependensi, kemampuan, dan risiko. Daftar perangkat/kode dapat menjadi masukan, tetapi belum menjelaskan transisi. **Pelajari:** baseline, target, gap, roadmap.",
+    "references": "L13",
+    "origin": "Orisinal diagnostik lama nomor 3"
+  },
+  {
+    "topic": "Manfaat layanan",
+    "difficulty": "Dasar",
+    "question": "Indikator paling langsung untuk menilai manfaat digitalisasi proses perizinan adalah …",
+    "options": [
+      "Jumlah bahasa pemrograman yang digunakan.",
+      "Penurunan waktu penyelesaian permohonan valid pada periode yang sebanding.",
+      "Jumlah server yang dibeli.",
+      "Ukuran repository aplikasi.",
+      "Banyaknya rapat proyek."
+    ],
+    "answer": "B",
+    "explanation": "Waktu penyelesaian berhubungan langsung dengan mutu layanan. Pastikan periode, cakupan, serta definisi permohonan sebanding. Jumlah server, rapat, atau baris kode adalah input/aktivitas dan tidak membuktikan manfaat dengan sendirinya. **Pelajari:** outcome versus output.",
+    "references": "L13",
+    "origin": "Orisinal diagnostik lama nomor 4"
+  },
+  {
+    "topic": "Biaya kepemilikan",
+    "difficulty": "Dasar",
+    "question": "Dua solusi memiliki harga pembelian sama. Untuk membandingkan total cost of ownership selama lima tahun, komponen tambahan paling relevan adalah …",
+    "options": [
+      "Warna tampilan aplikasi.",
+      "Jumlah slide promosi vendor.",
+      "Popularitas teknologi di media sosial.",
+      "Banyaknya istilah teknis dalam proposal.",
+      "Biaya operasi, lisensi lanjutan, dukungan, migrasi, dan penghentian layanan."
+    ],
+    "answer": "E",
+    "explanation": "Harga awal hanya satu komponen biaya. Evaluasi lima tahun mencakup operasi, lisensi, dukungan, migrasi, dan biaya keluar. Promosi dan popularitas bukan ukuran biaya sepanjang masa pakai. **Pelajari:** total cost of ownership dan exit plan.",
+    "references": "L13",
+    "origin": "Orisinal diagnostik lama nomor 5"
+  },
+  {
+    "topic": "Interoperabilitas semantik",
+    "difficulty": "Dasar",
+    "question": "Unit A dan B bertukar JSON melalui API, tetapi kode status yang sama memiliki arti berbeda. Permasalahan utama yang belum diselesaikan adalah …",
+    "options": [
+      "Kecepatan kabel LAN.",
+      "Banyaknya instance aplikasi.",
+      "Kesepakatan semantik dan pemetaan definisi data.",
+      "Pemilihan editor kode.",
+      "Resolusi monitor petugas."
+    ],
+    "answer": "C",
+    "explanation": "Pertukaran JSON dapat sukses secara teknis tetapi keliru secara makna. Kode perlu definisi bersama dan pemetaan terkelola. Menambah instance atau mengganti kabel tidak menyamakan makna status. **Pelajari:** interoperabilitas semantik.",
+    "references": "L13",
+    "origin": "Orisinal diagnostik lama nomor 6"
+  },
+  {
+    "topic": "Ketergantungan vendor",
+    "difficulty": "Dasar",
+    "question": "Vendor menawarkan aplikasi yang hanya dapat dioperasikan olehnya, tanpa mekanisme ekspor data atau dokumentasi antarmuka. Risiko yang paling perlu dinilai adalah …",
+    "options": [
+      "Ukuran ikon aplikasi.",
+      "Jumlah staf administrasi vendor.",
+      "Perbedaan merek perangkat pengguna.",
+      "Ketergantungan vendor dan kesulitan perpindahan layanan/data.",
+      "Perbedaan zona waktu pada presentasi vendor."
+    ],
+    "answer": "D",
+    "explanation": "Ketiadaan ekspor dan dokumentasi dapat mempersulit perpindahan penyedia. Evaluasi portabilitas, hak akses institusional, dukungan, dan serah terima. Warna atau merek perangkat bukan inti risiko tersebut. **Pelajari:** vendor lock-in.",
+    "references": "L13",
+    "origin": "Orisinal diagnostik lama nomor 7"
+  },
+  {
+    "topic": "Akuntabilitas",
+    "difficulty": "Dasar",
+    "question": "Dalam matriks tanggung jawab suatu layanan, penetapan pihak accountable bertujuan untuk …",
+    "options": [
+      "Memperjelas penanggung jawab akhir atas hasil atau keputusan.",
+      "Menjadikan semua pihak berwenang menyetujui sendiri seluruh perubahan.",
+      "Menghilangkan kebutuhan pelaksana teknis.",
+      "Menjamin semua pekerjaan dilakukan vendor.",
+      "Menghapus kebutuhan eskalasi."
+    ],
+    "answer": "A",
+    "explanation": "Accountable berarti penanggung jawab akhir hasil/keputusan. Ia tidak otomatis mengerjakan semua kegiatan, dan penetapannya tidak menghilangkan eskalasi. Batas mandat tetap mengikuti tata kelola instansi. **Pelajari:** akuntabilitas dan pelaksana pekerjaan.",
+    "references": "L13",
+    "origin": "Orisinal diagnostik lama nomor 8"
+  },
+  {
+    "topic": "Peta kapabilitas",
+    "difficulty": "Menengah",
+    "question": "Instansi ingin memetakan kemampuan organisasi tanpa bergantung pada nama aplikasi. Bentuk entri paling sesuai adalah …",
+    "options": [
+      "Lisensi database merek tertentu",
+      "Aplikasi Java versi tertentu",
+      "Server produksi beralamat tertentu",
+      "Pengelolaan permohonan dan verifikasi kelayakan",
+      "Nama vendor kontrak berjalan"
+    ],
+    "answer": "D",
+    "explanation": "Kapabilitas menyatakan apa yang dapat dilakukan organisasi. Aplikasi, server, lisensi, dan vendor adalah sumber daya pendukung yang dapat berubah tanpa mengubah kemampuan bisnis yang diperlukan.",
+    "references": "L13",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Stakeholder",
+    "difficulty": "Menengah",
+    "question": "Rancangan portal disetujui tim TI, tetapi petugas pemeriksa menolak karena alur verifikasi hilang. Kekurangan proses desain paling langsung adalah …",
+    "options": [
+      "Pemangku kepentingan proses belum dilibatkan untuk memvalidasi kebutuhan",
+      "Database belum dipindahkan ke cloud",
+      "Jumlah diagram jaringan terlalu sedikit",
+      "Bahasa pemrograman tidak cukup populer",
+      "Semua antarmuka harus dibangun ulang"
+    ],
+    "answer": "A",
+    "explanation": "Persetujuan teknis tidak menggantikan validasi proses oleh pelaksana dan pemilik layanan. Libatkan mereka untuk menelusuri aturan verifikasi sebelum memutuskan bentuk perbaikan; cloud tidak menyelesaikan kebutuhan yang terlewat.",
+    "references": "L13, L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Prinsip arsitektur",
+    "difficulty": "Menengah",
+    "question": "Prinsip arsitektur menyatakan data referensi bersama digunakan lintas layanan. Implikasi yang paling tepat adalah …",
+    "options": [
+      "Melarang integrasi antarunit",
+      "Membiarkan semua unit mengubah referensi tanpa koordinasi",
+      "Memakai satu password database untuk semua aplikasi",
+      "Menetapkan sumber otoritatif, pengelola, dan mekanisme sinkronisasi",
+      "Menghapus seluruh salinan baca tanpa analisis"
+    ],
+    "answer": "D",
+    "explanation": "Prinsip perlu diterjemahkan menjadi keputusan yang dapat dijalankan. Sumber dan pengelola yang jelas mengurangi konflik; salinan baca tetap mungkin jika konsistensi dan pemutakhirannya dikelola.",
+    "references": "L13, L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Peta jalan dependensi",
+    "difficulty": "Menengah",
+    "question": "Proyek dashboard bergantung pada definisi indikator yang belum disepakati. Tindakan peta jalan paling rasional adalah …",
+    "options": [
+      "Menentukan angka berdasarkan tampilan terbaik",
+      "Membeli server tambahan sebelum membahas indikator",
+      "Menghentikan semua pekerjaan tanpa batas",
+      "Meluncurkan seluruh angka sebagai data final",
+      "Menyelesaikan definisi inti lebih dahulu sambil memisahkan pekerjaan dashboard yang tidak bergantung padanya"
+    ],
+    "answer": "E",
+    "explanation": "Urutan perubahan mengikuti dependensi. Pekerjaan bebas dependensi dapat berlanjut, tetapi angka final tidak layak dipublikasikan tanpa definisi; menambah infrastruktur tidak menyelesaikan kesenjangan semantik.",
+    "references": "L13, L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Kondisi target",
+    "difficulty": "Menengah",
+    "question": "Arsitektur target mencakup integrasi baru, tetapi tidak menetapkan pemilik operasi atau biaya dukungan. Kekurangan utama adalah …",
+    "options": [
+      "Harus memakai microservices agar valid",
+      "Diagram harus selalu berwarna merah",
+      "Kelayakan operasi dan akuntabilitas setelah implementasi belum dijelaskan",
+      "Seluruh perangkat harus satu merek",
+      "Target cukup dinilai dari jumlah endpoint"
+    ],
+    "answer": "C",
+    "explanation": "Target arsitektur harus dapat dioperasikan dan dipertanggungjawabkan. Bentuk teknis saja belum menunjukkan kesiapan biaya, dukungan, dan pemilik layanan; pola microservices bukan syarat universal.",
+    "references": "L13, L14",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Manfaat terukur",
+    "difficulty": "Analitis",
+    "question": "Proyek menargetkan waktu proses turun dari 10 menjadi 6 hari. Setelah rilis rata-rata turun menjadi 8 hari pada populasi sebanding. Penilaian yang tepat adalah …",
+    "options": [
+      "Waktu proses turun 60 persen",
+      "Ada perbaikan, tetapi target manfaat belum tercapai",
+      "Target tercapai karena aplikasi sudah dirilis",
+      "Proyek pasti gagal total dan harus dihapus",
+      "Tidak ada manfaat karena target belum tercapai"
+    ],
+    "answer": "B",
+    "explanation": "Penurunan dari 10 ke 8 hari adalah 20 persen, sedangkan targetnya 40 persen. Bedakan manfaat parsial dengan tercapainya target; keputusan tindak lanjut memerlukan sebab dan konteks tambahan.",
+    "references": "L13",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Business case",
+    "difficulty": "Menengah",
+    "question": "Business case dua alternatif memakai estimasi manfaat dengan asumsi volume pengguna berbeda. Agar perbandingan adil, analis sebaiknya …",
+    "options": [
+      "Menyamakan atau menjelaskan asumsi volume dan melakukan analisis sensitivitas",
+      "Menghapus seluruh biaya operasional",
+      "Membandingkan harga lisensi saja",
+      "Mengambil alternatif dengan angka manfaat terbesar saja",
+      "Menganggap semua asumsi pasti terjadi"
+    ],
+    "answer": "A",
+    "explanation": "Hasil perbandingan dapat berubah karena asumsi, bukan kualitas solusi. Gunakan baseline sebanding dan uji perubahan asumsi agar keputusan tidak bergantung pada satu perkiraan optimistis.",
+    "references": "L13",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Portfolio aplikasi",
+    "difficulty": "Menengah",
+    "question": "Dua aplikasi memiliki fungsi sama, tetapi satu melayani kebutuhan hukum khusus yang belum dipenuhi aplikasi lain. Keputusan paling tepat adalah …",
+    "options": [
+      "Menetapkan aplikasi paling baru sebagai pengganti otomatis",
+      "Menghapus aplikasi dengan pengguna lebih sedikit tanpa analisis",
+      "Memeriksa kebutuhan khusus dan biaya transisi sebelum menentukan konsolidasi",
+      "Menggabungkan data langsung karena nama tabel sama",
+      "Menganggap kesamaan nama membuktikan duplikasi sempurna"
+    ],
+    "answer": "C",
+    "explanation": "Kesamaan fungsi umum belum membuktikan seluruh kebutuhan dapat dipertukarkan. Konsolidasi perlu menjaga kebutuhan wajib, integritas data, dan keberlangsungan layanan.",
+    "references": "L13, L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Pengecualian arsitektur",
+    "difficulty": "Menengah",
+    "question": "Tim memerlukan teknologi di luar standar karena kebutuhan yang dapat dibuktikan. Mekanisme paling dapat dipertanggungjawabkan adalah …",
+    "options": [
+      "Menolak semua pengecualian tanpa menilai kebutuhan",
+      "Pengecualian tertulis dengan alasan, risiko, pemberi persetujuan, dan waktu review",
+      "Menyetujui tanpa batas waktu dan pemilik risiko",
+      "Menyembunyikan teknologi dari inventaris",
+      "Mengubah standar diam-diam setelah rilis"
+    ],
+    "answer": "B",
+    "explanation": "Standar membutuhkan pengelolaan pengecualian agar keputusan kontekstual tetap terlacak. Penilaian dan review mencegah pengecualian sementara berubah menjadi ketergantungan permanen tanpa pengawasan.",
+    "references": "L13, L17",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Decision record",
+    "difficulty": "Menengah",
+    "question": "Enam bulan setelah pemilihan database, tim baru ingin memahami alasan pemilihan. Dokumen paling membantu adalah …",
+    "options": [
+      "Jumlah commit mingguan",
+      "Catatan keputusan berisi konteks, opsi, alasan, konsekuensi, dan persetujuan",
+      "Screenshot logo produk",
+      "Salinan penawaran tanpa evaluasi",
+      "Daftar hadir rapat tanpa hasil"
+    ],
+    "answer": "B",
+    "explanation": "Catatan keputusan mempertahankan penalaran yang diperlukan untuk menilai ulang pilihan. Kehadiran atau penawaran dapat menjadi bukti tambahan tetapi tidak menjelaskan tradeoff yang disepakati.",
+    "references": "L13",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Pengadaan dan kebutuhan",
+    "difficulty": "Menengah",
+    "question": "Spesifikasi pengadaan menyebut produk tertentu tanpa kriteria hasil. Perbaikan analisis kebutuhan paling tepat adalah …",
+    "options": [
+      "Menghapus seluruh batas keamanan",
+      "Mengganti produk setiap bulan",
+      "Menambah sebanyak mungkin merek tanpa kriteria",
+      "Menilai hanya jumlah fitur promosi",
+      "Merumuskan kemampuan, kinerja, interoperabilitas, dukungan, dan penerimaan yang dapat diuji"
+    ],
+    "answer": "E",
+    "explanation": "Kriteria hasil membantu menguji kesesuaian solusi secara objektif. Keputusan pengadaan aktual tetap mengikuti ketentuan yang berlaku; popularitas atau daftar fitur belum membuktikan kebutuhan terpenuhi.",
+    "references": "L13, L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Source of truth",
+    "difficulty": "Menengah",
+    "question": "Dua unit sama-sama mengubah data referensi kode layanan dan menghasilkan konflik. Kontrol tata kelola terbaik adalah …",
+    "options": [
+      "Membolehkan aplikasi terakhir menimpa seluruh data",
+      "Membiarkan pengguna memilih arti kode masing-masing",
+      "Menetapkan kewenangan perubahan, versi, dan distribusi referensi bersama",
+      "Menghapus audit perubahan untuk mempercepat sinkronisasi",
+      "Mengurutkan kode berdasarkan warna"
+    ],
+    "answer": "C",
+    "explanation": "Konflik berasal dari kewenangan dan siklus perubahan yang tidak jelas. Sumber otoritatif memerlukan mekanisme persetujuan dan distribusi; last-write-wins tidak otomatis mempertahankan kebenaran bisnis.",
+    "references": "L13, L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Serah terima vendor",
+    "difficulty": "Menengah",
+    "question": "Sistem selesai dibangun dan akan dioperasikan pegawai instansi. Syarat serah terima yang paling penting adalah …",
+    "options": [
+      "Pernyataan bahwa aplikasi bisa dibuka di laptop vendor",
+      "Password hanya diketahui pegawai vendor",
+      "Video promosi terbaru saja",
+      "Dokumentasi, akses institusional, pelatihan, dukungan, dan verifikasi operasi sesuai kontrak",
+      "Seluruh akun menggunakan email pribadi pengembang"
+    ],
+    "answer": "D",
+    "explanation": "Keberhasilan demonstrasi belum menunjukkan instansi mampu mengoperasikan layanan. Serah terima harus membuktikan kemampuan dukungan dan kendali yang memang menjadi hak instansi sesuai kontrak.",
+    "references": "L13, L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Konsolidasi terukur",
+    "difficulty": "Menengah",
+    "question": "Sesudah konsolidasi portal, jumlah aplikasi turun tetapi keluhan akses meningkat. Evaluasi terbaik adalah …",
+    "options": [
+      "Menyatakan sukses karena aplikasi berkurang",
+      "Menghapus kanal keluhan",
+      "Menurunkan target layanan tanpa persetujuan",
+      "Menilai kembali perjalanan pengguna dan mutu layanan, bukan hanya jumlah aplikasi",
+      "Menambah halaman landing tanpa diagnosis"
+    ],
+    "answer": "D",
+    "explanation": "Pengurangan aplikasi adalah keluaran, bukan jaminan manfaat. Peningkatan keluhan perlu ditelusuri terhadap cakupan pengguna dan perubahan proses untuk menentukan tindakan korektif.",
+    "references": "L13, L14",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Analisis dampak perubahan",
+    "difficulty": "Menengah",
+    "question": "Layanan referensi tunggal akan dihentikan. Informasi paling penting sebelum keputusan pelaksanaan adalah …",
+    "options": [
+      "Lokasi kursi pengembang",
+      "Jumlah warna ikon",
+      "Jumlah komentar kode saja",
+      "Daftar konsumen, kontrak integrasi, pengganti, dan kesiapan transisinya",
+      "Popularitas framework pengganti"
+    ],
+    "answer": "D",
+    "explanation": "Penghentian dapat memutus layanan lain yang bergantung padanya. Inventaris konsumen dan kontrak membantu menentukan migrasi serta verifikasi; usia teknologi saja tidak cukup.",
+    "references": "L13, L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Siklus hidup aset",
+    "difficulty": "Menengah",
+    "question": "Perangkat masih berfungsi, tetapi pembaruan keamanan vendor telah berakhir. Penilaian yang tepat adalah …",
+    "options": [
+      "Evaluasi risiko dukungan dan rencana mitigasi atau penggantian menurut kritikalitas",
+      "Harus langsung dimusnahkan tanpa menjaga layanan",
+      "Tidak perlu dicatat karena belum rusak",
+      "Aman selamanya karena masih menyala",
+      "Cukup mengganti nama perangkat"
+    ],
+    "answer": "A",
+    "explanation": "Kondisi fungsional dan dukungan keamanan merupakan aspek berbeda. Pilihan penggantian atau kontrol sementara perlu mempertimbangkan risiko, ketergantungan, dan kesinambungan.",
+    "references": "L13, L17",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "RACI pelaksana",
+    "difficulty": "Dasar",
+    "question": "Dalam RACI, tim yang melakukan konfigurasi sesuai penugasan terutama menjalankan peran …",
+    "options": [
+      "Auditor independen otomatis",
+      "Informed tanpa pekerjaan pelaksanaan",
+      "Responsible",
+      "Consulted tanpa pekerjaan pelaksanaan",
+      "Accountable pada semua keputusan organisasi"
+    ],
+    "answer": "C",
+    "explanation": "Responsible menjalankan aktivitas. Accountable memberi pertanggungjawaban akhir sesuai ruang keputusan; pelaksana teknis tidak otomatis memiliki seluruh wewenang strategis.",
+    "references": "L13",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Kualitas dan kecepatan",
+    "difficulty": "Analitis",
+    "question": "Pimpinan meminta layanan segera diluncurkan, tetapi uji akses lintas unit belum lulus. Respons profesional adalah …",
+    "options": [
+      "Menganggap tenggat menghapus kebutuhan pengamanan",
+      "Menyembunyikan temuan sampai setelah rilis",
+      "Menandatangani hasil uji lulus tanpa bukti",
+      "Menjelaskan dampak dan opsi lingkup rilis yang terkendali kepada pihak berwenang",
+      "Membuka semua data agar keluhan berkurang"
+    ],
+    "answer": "D",
+    "explanation": "Tradeoff harus disampaikan secara terbuka dengan opsi yang konkret. Pemilik keputusan memerlukan bukti risiko; pemalsuan hasil atau penghilangan kontrol tidak menyelesaikan kebutuhan layanan.",
+    "references": "L13, L17, L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Migrasi bertahap",
+    "difficulty": "Menengah",
+    "question": "Sistem lama tidak dapat dihentikan sekaligus. Pendekatan transisi paling sesuai adalah …",
+    "options": [
+      "Menunda seluruh dokumentasi sampai layanan lama dimatikan",
+      "Memindahkan fungsi bertahap dengan kontrak integrasi dan rekonsiliasi yang jelas",
+      "Menghapus data lama sebelum data baru diverifikasi",
+      "Menjalankan dua sumber tulis tanpa aturan konsistensi",
+      "Membiarkan migrasi berlangsung tanpa pemilik"
+    ],
+    "answer": "B",
+    "explanation": "Tahapan mengurangi besarnya perubahan sekaligus, tetapi tetap membutuhkan batas sumber data dan verifikasi. Dua sistem aktif tanpa aturan dapat menimbulkan konflik yang sulit dipulihkan.",
+    "references": "L13, L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Kedaulatan keputusan",
+    "difficulty": "Menengah",
+    "question": "Vendor menyatakan semua risiko operasional sudah menjadi tanggung jawabnya. Sikap instansi yang tepat adalah …",
+    "options": [
+      "Memeriksa pembagian tanggung jawab kontraktual dan tetap mengawasi risiko layanan institusional",
+      "Menyatakan instansi tidak lagi punya pemilik layanan",
+      "Memberi vendor kewenangan mengubah tujuan layanan tanpa persetujuan",
+      "Menghentikan seluruh pemantauan layanan",
+      "Menghapus bukti pemeriksaan vendor"
+    ],
+    "answer": "A",
+    "explanation": "Kontrak dapat membagi kewajiban, tetapi instansi tetap perlu memahami dan mengawasi layanan yang menjadi tanggung jawabnya. Klaim vendor tidak menggantikan penilaian risiko dan bukti pemenuhan.",
+    "references": "L13, L17",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Prioritas portofolio",
+    "difficulty": "Menengah",
+    "question": "Anggaran hanya cukup untuk satu pekerjaan. Satu proyek menambah tema visual; satu menutup ketidakpatuhan akses pada layanan kritis. Informasi utama untuk prioritas adalah …",
+    "options": [
+      "Jumlah slide presentasi",
+      "Jumlah istilah asing dalam proposal",
+      "Pilihan warna favorit tim",
+      "Usia pengusul proyek",
+      "Dampak layanan, kewajiban, risiko, biaya, dan urgensi masing-masing pekerjaan"
+    ],
+    "answer": "E",
+    "explanation": "Prioritas memerlukan kriteria yang berkaitan dengan mandat dan risiko. Pada konteks soal, masalah akses kritis berpotensi mendesak, tetapi keputusan tetap memakai dampak dan kewajiban yang terdokumentasi.",
+    "references": "L13, L17",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Standar dan prosedur",
+    "difficulty": "Dasar",
+    "question": "Organisasi memiliki kebijakan pengendalian akses. Dokumen yang paling langsung menjelaskan urutan kerja pemberian akses adalah …",
+    "options": [
+      "Daftar merek perangkat",
+      "Poster keamanan tanpa alur",
+      "Prosedur pengajuan, persetujuan, implementasi, dan pencabutan akses",
+      "Peta lokasi gedung",
+      "Visi organisasi"
+    ],
+    "answer": "C",
+    "explanation": "Kebijakan menetapkan arah/kewajiban; prosedur menguraikan cara menjalankan pekerjaan dan kewenangannya. Poster atau visi tidak cukup menjadi petunjuk operasional lengkap.",
+    "references": "L13, L14",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Baseline manfaat",
+    "difficulty": "Menengah",
+    "question": "Evaluasi digitalisasi dilakukan tanpa data kondisi sebelum perubahan. Akibat paling langsung adalah …",
+    "options": [
+      "Seluruh transaksi pasti tidak sah",
+      "Semua manfaat pasti nol",
+      "Sulit mengatribusikan besarnya perbaikan terhadap baseline yang sebanding",
+      "Aplikasi tidak bisa dipakai",
+      "Biaya operasi pasti bertambah dua kali"
+    ],
+    "answer": "C",
+    "explanation": "Ketiadaan baseline mengurangi kekuatan perbandingan. Masih dapat dikumpulkan bukti lain, tetapi tidak tepat mengarang besarnya perbaikan atau menyimpulkan manfaat nol secara otomatis.",
+    "references": "L13",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Buy versus build",
+    "difficulty": "Menengah",
+    "question": "Solusi siap pakai memenuhi kebutuhan umum, sedangkan fitur khusus masih belum jelas. Langkah penilaian paling tepat adalah …",
+    "options": [
+      "Selalu membeli agar cepat",
+      "Mengabaikan kebutuhan khusus karena belum terdokumentasi",
+      "Melakukan fit-gap dan membandingkan biaya penyesuaian, dukungan, serta ketergantungan",
+      "Memilih berdasarkan bahasa pemrograman favorit",
+      "Selalu membangun sendiri agar unik"
+    ],
+    "answer": "C",
+    "explanation": "Fit-gap membantu menemukan bagian yang terpenuhi dan yang perlu diperjelas. Buy/build adalah keputusan kontekstual; kecepatan awal tidak sama dengan biaya atau risiko sepanjang masa pakai.",
+    "references": "L13, L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Prinsip proporsionalitas",
+    "difficulty": "Menengah",
+    "question": "Layanan kecil internal mengusulkan arsitektur terdistribusi rumit tanpa kebutuhan skala. Pertimbangan utama adalah …",
+    "options": [
+      "Kompleksitas tidak memengaruhi dukungan",
+      "Semakin banyak service pasti semakin baik",
+      "Kesesuaian kompleksitas dan biaya operasi dengan kebutuhan nyata serta kemampuan tim",
+      "Jumlah container adalah ukuran manfaat",
+      "Semua sistem harus monolit tanpa pengecualian"
+    ],
+    "answer": "C",
+    "explanation": "Arsitektur perlu cukup untuk kebutuhan, bukan mengejar pola tertentu. Kompleksitas menambah pekerjaan operasi dan diagnosis; baik monolit maupun distribusi memiliki konteks yang sesuai.",
+    "references": "L13, L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Review arsitektur",
+    "difficulty": "Menengah",
+    "question": "Pemilik layanan mengubah aturan bisnis sehingga integrasi lama tidak sesuai. Tindakan terbaik adalah …",
+    "options": [
+      "Mengubah database konsumen tanpa koordinasi",
+      "Mempertahankan dokumentasi lama seolah tidak berubah",
+      "Meninjau dampak terhadap arsitektur, kontrak, data, dan rencana transisi",
+      "Menganggap perubahan bisnis tidak terkait TI",
+      "Mengabaikan seluruh kebutuhan baru"
+    ],
+    "answer": "C",
+    "explanation": "Arsitektur mengikuti tujuan dan batas layanan. Perubahan aturan dapat memengaruhi beberapa komponen; review menjaga keselarasan dan mencegah perubahan lokal merusak konsumen.",
+    "references": "L13, L20",
+    "origin": "Orisinal tambahan"
+  }
+]

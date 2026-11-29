@@ -1,0 +1,8 @@
+.agents/
+.aws/
+.codex/
+
+.DS_Store
+*~
+*.swp
+*.swo

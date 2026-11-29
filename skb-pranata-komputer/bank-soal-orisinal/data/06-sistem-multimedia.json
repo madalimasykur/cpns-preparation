@@ -1,0 +1,546 @@
+[
+  {
+    "topic": "Kebutuhan nonfungsional",
+    "difficulty": "Dasar",
+    "question": "Manakah kriteria penerimaan nonfungsional yang dapat diukur?",
+    "options": [
+      "Aplikasi harus terasa modern.",
+      "Pada beban 100 pengguna bersamaan dan dataset uji yang ditetapkan, p95 respons endpoint pencarian maksimal 2 detik.",
+      "Sistem harus menggunakan teknologi terkenal.",
+      "Semua halaman harus menarik menurut vendor.",
+      "Aplikasi harus cukup cepat tanpa ukuran."
+    ],
+    "answer": "B",
+    "explanation": "Beban, dataset, endpoint, metrik persentil, dan ambang ditentukan sehingga dapat diuji. Cepat/modern tanpa ukuran bersifat subjektif. Kriteria mutu seperti performa adalah nonfungsional. **Pelajari:** acceptance criteria terukur.",
+    "references": "L20, L22",
+    "origin": "Orisinal diagnostik lama nomor 41"
+  },
+  {
+    "topic": "Idempotensi",
+    "difficulty": "Dasar",
+    "question": "Arti idempotensi dalam semantik HTTP adalah …",
+    "options": [
+      "Setiap permintaan pasti sukses.",
+      "Respons wajib selalu memiliki waktu dan isi identik.",
+      "Semua metode HTTP aman diulang otomatis tanpa pertimbangan.",
+      "Efek yang dimaksud di server dari beberapa permintaan identik sama dengan satu permintaan.",
+      "Server dilarang mencatat log permintaan berulang."
+    ],
+    "answer": "D",
+    "explanation": "Idempotensi menyangkut efek yang dimaksud di server. Respons dapat berbeda dan tiap permintaan tetap dapat dicatat. Tidak semua metode idempoten; retry juga mempertimbangkan kontrak aplikasi. **Rujukan:** T6 bagian 9.2.2.",
+    "references": "L20, L22",
+    "origin": "Orisinal diagnostik lama nomor 42"
+  },
+  {
+    "topic": "Kompleksitas linear",
+    "difficulty": "Dasar",
+    "question": "Pencarian linear memeriksa elemen satu per satu pada array tidak terurut berukuran n. Kompleksitas waktu kasus terburuk adalah …",
+    "options": [
+      "O(n).",
+      "O(1).",
+      "O(log n).",
+      "O(n log n).",
+      "O(n²)."
+    ],
+    "answer": "A",
+    "explanation": "Kasus terburuk memeriksa n elemen, misalnya target tidak ada. Waktu bertumbuh sebanding n. O(log n) memerlukan algoritma/kondisi berbeda, misalnya binary search pada data terurut dengan akses sesuai. **Pelajari:** kompleksitas algoritma.",
+    "references": "L20, L22",
+    "origin": "Orisinal diagnostik lama nomor 43"
+  },
+  {
+    "topic": "SQL injection",
+    "difficulty": "Dasar",
+    "question": "Kode menyusun query dengan menempelkan input nama dari pengguna ke string SQL. Perbaikan utama adalah …",
+    "options": [
+      "Menghapus semua spasi dari input saja.",
+      "Menyembunyikan tombol pencarian.",
+      "Menggunakan HTTPS tanpa mengubah query.",
+      "Mengganti nama tabel agar sulit ditebak.",
+      "Menggunakan prepared statement atau query terparameterisasi."
+    ],
+    "answer": "E",
+    "explanation": "Parameter memisahkan nilai masukan dari struktur perintah SQL. HTTPS melindungi transport, bukan memperbaiki penyusunan query. Validasi input tetap dibutuhkan sesuai aturan data. **Rujukan:** T5.",
+    "references": "L20, L22",
+    "origin": "Orisinal diagnostik lama nomor 44"
+  },
+  {
+    "topic": "Uji otorisasi",
+    "difficulty": "Dasar",
+    "question": "Kasus uji paling langsung untuk memeriksa otorisasi objek adalah …",
+    "options": [
+      "Memastikan tombol berwarna sesuai desain.",
+      "Menguji ukuran ikon pada layar kecil.",
+      "Mengakses objek pengguna B memakai kredensial pengguna A dan memastikan akses ditolak.",
+      "Mengulang login dengan akun yang sama saja.",
+      "Mengukur waktu startup editor kode."
+    ],
+    "answer": "C",
+    "explanation": "Identitas sah yang mencoba objek di luar haknya langsung menguji batas otorisasi. Pengujian login saja tidak mencakup akses lintas objek. **Rujukan:** T4; tambahkan kasus akses sah agar perbaikan tidak memblokir semua pengguna.",
+    "references": "L20, L22",
+    "origin": "Orisinal diagnostik lama nomor 45"
+  },
+  {
+    "topic": "Regresi",
+    "difficulty": "Dasar",
+    "question": "Setelah bug perhitungan biaya diperbaiki, jenis pengujian untuk memastikan fitur sebelumnya tetap berjalan adalah …",
+    "options": [
+      "Pengujian kecepatan mengetik pengembang.",
+      "Pengujian regresi atas perilaku terkait.",
+      "Penilaian merek laptop.",
+      "Pemeriksaan warna kabel.",
+      "Penghapusan seluruh kasus uji lama."
+    ],
+    "answer": "B",
+    "explanation": "Regresi memeriksa apakah perubahan merusak perilaku yang sebelumnya berjalan. Sertakan kasus bug dan cakupan terkait; jangan menghapus tes lama hanya agar hasil lulus. **Pelajari:** pengujian perilaku.",
+    "references": "L20, L22",
+    "origin": "Orisinal diagnostik lama nomor 46"
+  },
+  {
+    "topic": "Alternatif teks",
+    "difficulty": "Dasar",
+    "question": "Tombol hanya berisi ikon printer dan menjalankan pencetakan halaman. Alternatif teks yang paling berguna adalah …",
+    "options": [
+      "Ikon abu-abu berbentuk kotak.",
+      "Gambar berukuran 24 piksel.",
+      "Tidak memerlukan nama karena dapat dilihat.",
+      "Cetak halaman.",
+      "Logo alat elektronik."
+    ],
+    "answer": "D",
+    "explanation": "Alternatif teks gambar fungsional menjelaskan aksi. Bentuk, warna, dan ukuran ikon tidak menjelaskan kegunaannya. Implementasi harus memberi accessible name yang tepat tanpa pengulangan yang mengganggu. **Rujukan:** T7.",
+    "references": "L20, L22",
+    "origin": "Orisinal diagnostik lama nomor 47"
+  },
+  {
+    "topic": "CRS spasial",
+    "difficulty": "Dasar",
+    "question": "Dua layer peta tampak bergeser saat ditumpuk. Sistem referensi koordinatnya berbeda dan belum ditransformasikan. Langkah tepat adalah …",
+    "options": [
+      "Memeriksa definisi CRS dan melakukan transformasi yang sesuai ke sistem acuan bersama.",
+      "Menggeser gambar secara manual sampai tampak cocok saja.",
+      "Menghapus atribut koordinat.",
+      "Mengubah warna kedua layer.",
+      "Menganggap semua koordinat memiliki satuan derajat."
+    ],
+    "answer": "A",
+    "explanation": "Koordinat ditafsirkan menurut CRS sumber dan ditransformasikan bila perlu. Mengubah label CRS saja tidak mentransformasikan nilai. Pergeseran manual dapat menghasilkan peta menyesatkan. **Pelajari:** sistem referensi koordinat dan transformasi.",
+    "references": "L20, L22",
+    "origin": "Orisinal diagnostik lama nomor 48"
+  },
+  {
+    "topic": "Kebutuhan fungsional",
+    "difficulty": "Dasar",
+    "question": "Contoh kebutuhan fungsional adalah …",
+    "options": [
+      "Petugas dapat menyetujui permohonan yang berada dalam kewenangannya",
+      "p95 respons maksimal dua detik pada beban tertentu",
+      "Batas ukuran resource runtime",
+      "Pemulihan maksimal satu jam",
+      "Ketersediaan bulanan 99,9 persen"
+    ],
+    "answer": "A",
+    "explanation": "Fungsional menjelaskan perilaku atau kemampuan layanan. Performa, pemulihan, ketersediaan, dan resource merupakan batas mutu atau operasi, walaupun saling memengaruhi desain fungsi.",
+    "references": "L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Traceability",
+    "difficulty": "Menengah",
+    "question": "Tujuan menghubungkan kebutuhan, rancangan, kasus uji, dan hasil uji adalah …",
+    "options": [
+      "Menggantikan semua uji runtime dengan rapat",
+      "Menjamin kode tidak pernah berubah",
+      "Menambah jumlah dokumen tanpa tujuan",
+      "Menghapus kebutuhan review",
+      "Memastikan kebutuhan dapat ditelusuri sampai bukti verifikasinya"
+    ],
+    "answer": "E",
+    "explanation": "Traceability membantu menemukan kebutuhan yang belum diuji dan dampak perubahan. Hubungan dokumen tidak otomatis membuktikan perilaku benar; hasil uji tetap diperlukan.",
+    "references": "L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Boundary value",
+    "difficulty": "Menengah",
+    "question": "Kolom usia menerima bilangan bulat 18 sampai 35 inklusif. Set uji batas paling relevan adalah …",
+    "options": [
+      "35 saja",
+      "18 saja",
+      "17, 18, 35, 36",
+      "0, 1, 2, 3 saja",
+      "20, 21, 22, 23"
+    ],
+    "answer": "C",
+    "explanation": "Uji di sisi luar dan dalam kedua batas menemukan kesalahan inklusivitas. Kasus lain masih berguna, tetapi nilai tengah saja tidak memeriksa batas yang diminta.",
+    "references": "L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "State transition",
+    "difficulty": "Menengah",
+    "question": "Permohonan final tidak boleh kembali menjadi draft kecuali melalui prosedur pembukaan ulang. Kontrol paling tepat adalah …",
+    "options": [
+      "Memvalidasi transisi status pada server sesuai aturan dan kewenangan",
+      "Membiarkan klien memilih semua status",
+      "Mengandalkan pengguna mengingat aturan",
+      "Menghapus seluruh status final",
+      "Menyembunyikan tombol draft saja"
+    ],
+    "answer": "A",
+    "explanation": "State machine atau aturan transisi menjaga perilaku bisnis di jalur server. UI membantu pengguna tetapi dapat dilewati dan tidak cukup sebagai penegakan aturan.",
+    "references": "L20, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Optimistic concurrency",
+    "difficulty": "Analitis",
+    "question": "Dua petugas mengedit objek versi 7. Satu menyimpan menjadi versi 8. Cara mencegah petugas kedua menimpa diam-diam adalah …",
+    "options": [
+      "Memperbesar ikon simpan",
+      "Membandingkan versi yang diharapkan dan menolak konflik untuk ditangani",
+      "Meminta semua pengguna memakai akun sama",
+      "Menghapus field versi",
+      "Menerima semua penulisan terakhir tanpa pemeriksaan"
+    ],
+    "answer": "B",
+    "explanation": "Pemeriksaan versi mendeteksi bahwa data sudah berubah sejak dibaca. Pengguna dapat memuat ulang atau menyelesaikan konflik; penulisan terakhir tanpa peringatan dapat menghilangkan perubahan.",
+    "references": "L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "HTTP POST 201",
+    "difficulty": "Menengah",
+    "question": "API berhasil membuat resource baru secara sinkron. Respons HTTP yang paling sesuai dari pilihan ini adalah …",
+    "options": [
+      "204 No Content untuk menyatakan tidak ada resource dibuat",
+      "401 Unauthorized",
+      "201 Created",
+      "304 Not Modified",
+      "503 Service Unavailable"
+    ],
+    "answer": "C",
+    "explanation": "201 menyatakan resource berhasil dibuat; header Location dapat menunjuk resource utama. Kode lain memiliki makna berbeda dan tidak dipilih hanya berdasarkan kebiasaan semua respons 200.",
+    "references": "T6",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "HTTP 202",
+    "difficulty": "Menengah",
+    "question": "Server menerima pekerjaan laporan untuk diproses kemudian dan belum menyelesaikannya. Respons yang sesuai adalah …",
+    "options": [
+      "304 untuk semua pekerjaan baru",
+      "401 untuk semua pekerjaan antrean",
+      "202 Accepted dengan mekanisme status pekerjaan yang jelas",
+      "204 dengan klaim pemrosesan pasti sukses",
+      "201 Created untuk mengklaim laporan final selesai"
+    ],
+    "answer": "C",
+    "explanation": "202 menerima pemrosesan tanpa menjamin hasil akhir. Kontrak perlu cara memeriksa status atau memperoleh hasil agar klien tidak menganggap laporan sudah tersedia.",
+    "references": "T6",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "HTTP cache",
+    "difficulty": "Menengah",
+    "question": "Respons memakai Cache-Control: no-cache. Makna yang paling tepat adalah …",
+    "options": [
+      "Respons dapat disimpan tetapi perlu validasi sebelum digunakan kembali sesuai aturan cache",
+      "TLS otomatis dimatikan",
+      "Cache wajib menyimpan selamanya",
+      "Server wajib mengirim status 500",
+      "Respons dilarang disimpan oleh semua cache dalam semua kondisi"
+    ],
+    "answer": "A",
+    "explanation": "no-cache berbeda dari no-store. Ia mensyaratkan validasi sebelum pemakaian ulang, sehingga nama direktif tidak boleh ditafsirkan sebagai larangan penyimpanan total.",
+    "references": "N09",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "API compatibility",
+    "difficulty": "Menengah",
+    "question": "API publik mengganti tipe field ID dari string menjadi angka tanpa versi atau transisi. Risiko paling langsung adalah …",
+    "options": [
+      "Klien yang mengandalkan kontrak string dapat rusak",
+      "Semua klien otomatis menyesuaikan",
+      "Keamanan otomatis membaik",
+      "Tidak ada perubahan karena nama field sama",
+      "Performa pasti naik dua kali"
+    ],
+    "answer": "A",
+    "explanation": "Tipe data merupakan bagian kontrak. Perubahan perlu penilaian kompatibilitas dan strategi transisi; nama yang sama tidak menjamin makna dan representasi tetap sesuai.",
+    "references": "L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Retry backoff",
+    "difficulty": "Menengah",
+    "question": "Dependency gagal sementara. Strategi retry yang lebih terkendali adalah …",
+    "options": [
+      "Retry semua error termasuk input tidak valid",
+      "Batas percobaan dan waktu total, backoff dengan jitter, serta operasi yang aman diulang",
+      "Menganggap timeout membuktikan operasi belum terjadi",
+      "Menambah thread tanpa batas",
+      "Retry tanpa batas secepat mungkin"
+    ],
+    "answer": "B",
+    "explanation": "Retry agresif dapat memperbesar beban. Timeout tidak menjamin server belum memproses; keamanan pengulangan dan batas waktu perlu dirancang bersama.",
+    "references": "L20, L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Outbox",
+    "difficulty": "Analitis",
+    "question": "Perubahan database dan pengiriman event harus konsisten, tetapi broker terpisah. Pola yang membantu adalah …",
+    "options": [
+      "Mengirim event lalu mengabaikan error database",
+      "Menyimpan perubahan dan catatan outbox dalam satu transaksi lalu menerbitkannya secara terkontrol",
+      "Menyatakan dua sistem atomik hanya karena dipanggil berurutan",
+      "Membuat konsumen menerima semua duplikasi sebagai transaksi baru",
+      "Menghapus transaksi untuk mempercepat"
+    ],
+    "answer": "B",
+    "explanation": "Outbox mengikat perubahan lokal dan niat publikasi. Penerbitan dapat berulang, sehingga deduplikasi atau idempotensi konsumen tetap diperlukan; pola ini bukan jaminan exactly-once universal.",
+    "references": "L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "N plus one",
+    "difficulty": "Menengah",
+    "question": "Daftar 100 permohonan menjalankan satu query daftar dan satu query pemohon per baris. Perbaikan paling relevan adalah …",
+    "options": [
+      "Menghapus pagination",
+      "Mengganti font daftar",
+      "Memindahkan semua query ke browser tanpa kontrol",
+      "Batch atau join data yang diperlukan sambil mengendalikan ukuran hasil",
+      "Menaikkan jumlah query per baris"
+    ],
+    "answer": "D",
+    "explanation": "Pola N+1 menambah round trip sebanding banyak item. Batch/join dapat mengurangi query, tetapi perlu menjaga grain, field yang diperlukan, dan batas hasil.",
+    "references": "L16, L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Struktur data stack",
+    "difficulty": "Dasar",
+    "question": "Struktur data yang paling sesuai untuk undo sederhana dengan urutan terakhir masuk pertama keluar adalah …",
+    "options": [
+      "Graf berbobot selalu",
+      "Set tanpa urutan",
+      "Queue FIFO",
+      "Indeks spatial selalu",
+      "Stack"
+    ],
+    "answer": "E",
+    "explanation": "Stack menerapkan LIFO sehingga operasi terakhir dapat diambil lebih dahulu. Queue mengeluarkan item paling awal, sehingga melayani pola berbeda.",
+    "references": "N21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Queue",
+    "difficulty": "Dasar",
+    "question": "Antrean pekerjaan yang diproses berdasarkan urutan masuk menggunakan prinsip …",
+    "options": [
+      "Hash collision",
+      "LIFO",
+      "Depth first selalu",
+      "Binary search",
+      "FIFO"
+    ],
+    "answer": "E",
+    "explanation": "FIFO mengeluarkan item yang masuk lebih dahulu. Sistem nyata dapat menambah prioritas atau paralelisme, tetapi soal membatasi pada antrean berdasarkan urutan masuk.",
+    "references": "N21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Binary search",
+    "difficulty": "Menengah",
+    "question": "Binary search pada array terurut dengan akses indeks konstan memiliki kompleksitas kasus terburuk …",
+    "options": [
+      "O(n squared)",
+      "O(n factorial)",
+      "O(1) untuk semua pencarian",
+      "O(log n)",
+      "O(n) untuk semua ukuran sebagai batas paling ketat"
+    ],
+    "answer": "D",
+    "explanation": "Setiap langkah mengurangi ruang pencarian kira-kira separuh. Syarat data terurut dan akses yang sesuai penting; memakai algoritma itu pada data acak tidak menjamin jawaban benar.",
+    "references": "L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Dua loop",
+    "difficulty": "Menengah",
+    "question": "Dua loop bertingkat masing-masing menjalankan n iterasi dan badan loop berbiaya konstan. Kompleksitas waktunya adalah …",
+    "options": [
+      "O(n factorial)",
+      "O(n) sebagai batas paling ketat",
+      "O(log n)",
+      "O(n squared)",
+      "O(1)"
+    ],
+    "answer": "D",
+    "explanation": "Ada n × n eksekusi badan loop, sehingga pertumbuhan kuadratik. Dua loop yang berurutan berbeda: biayanya menjumlah, bukan mengalikan.",
+    "references": "L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Integration testing",
+    "difficulty": "Menengah",
+    "question": "Tes menjalankan handler dengan database uji nyata untuk memeriksa mapping dan query. Kategori paling sesuai adalah …",
+    "options": [
+      "Pengganti semua acceptance test",
+      "Hanya static analysis",
+      "Integration test",
+      "Unit test murni tanpa dependensi",
+      "Hanya pemeriksaan ejaan"
+    ],
+    "answer": "C",
+    "explanation": "Tes memeriksa kerja bersama komponen aplikasi dan database. Cakupan itu berbeda dari unit yang terisolasi dan belum otomatis membuktikan seluruh proses bisnis pengguna.",
+    "references": "L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Acceptance testing",
+    "difficulty": "Menengah",
+    "question": "Pemilik proses memverifikasi alur persetujuan memenuhi kriteria yang disepakati. Tujuan utamanya adalah …",
+    "options": [
+      "Menetapkan warna kabel jaringan",
+      "Menilai kesesuaian hasil dengan kebutuhan dan kriteria penerimaan",
+      "Mengukur jumlah commit",
+      "Membuktikan semua risiko nol",
+      "Menggantikan seluruh uji keamanan"
+    ],
+    "answer": "B",
+    "explanation": "Penerimaan berfokus pada kebutuhan yang disepakati. Ia tidak menghilangkan uji teknis lain dan harus memakai bukti, bukan sekadar persetujuan tanpa skenario.",
+    "references": "L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "XSS",
+    "difficulty": "Menengah",
+    "question": "Komentar pengguna ditampilkan sebagai HTML mentah dan dapat menjalankan script. Kontrol utama adalah …",
+    "options": [
+      "Mengganti database",
+      "Menghapus semua angka dari komentar saja",
+      "Memakai HTTPS saja",
+      "Menyembunyikan tombol komentar",
+      "Output encoding sesuai konteks atau sanitasi teruji bila HTML memang diizinkan"
+    ],
+    "answer": "E",
+    "explanation": "Input tidak tepercaya tidak boleh menjadi kode executable tanpa kontrol. Encoding bergantung konteks; jika rich HTML diizinkan, sanitasi perlu kebijakan yang tepat. TLS tidak mengubah HTML berbahaya menjadi aman.",
+    "references": "N15",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "SSRF",
+    "difficulty": "Menengah",
+    "question": "Fitur server mengambil URL yang diisi pengguna. Risiko yang perlu dikendalikan adalah …",
+    "options": [
+      "Browser hanya berubah warna",
+      "SQL selalu terhapus",
+      "Server dipakai mengakses tujuan internal atau metadata yang tidak semestinya",
+      "Semua URL otomatis aman karena HTTPS",
+      "Ukuran monitor berubah"
+    ],
+    "answer": "C",
+    "explanation": "Validasi tujuan, protokol, resolusi, dan batas jaringan diperlukan sesuai desain. Kendali redirect juga penting karena tujuan akhir dapat berbeda dari URL awal.",
+    "references": "N16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Upload file",
+    "difficulty": "Menengah",
+    "question": "Portal menerima dokumen pengguna. Rancangan yang lebih tepat adalah …",
+    "options": [
+      "Mempercayai ekstensi saja",
+      "Memakai nama path yang ditentukan pengguna tanpa pemeriksaan",
+      "Menjalankan semua file untuk mengecek isinya",
+      "Validasi jenis/ukuran, penyimpanan aman, kontrol akses, dan nama internal terkelola",
+      "Menyimpan langsung pada direktori executable publik"
+    ],
+    "answer": "D",
+    "explanation": "Upload merupakan input tidak tepercaya. Validasi berlapis dan pemisahan lokasi mengurangi risiko eksekusi, traversal, atau pengungkapan; ekstensi saja mudah dipalsukan.",
+    "references": "N17",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Form label",
+    "difficulty": "Menengah",
+    "question": "Formulir hanya memakai placeholder sebagai petunjuk input. Perbaikan aksesibilitas yang utama adalah …",
+    "options": [
+      "Label yang terhubung secara programatik dengan kontrol serta instruksi yang diperlukan",
+      "Menghapus nama semua input",
+      "Meminta pengguna mengingat placeholder setelah mengetik",
+      "Memperbesar gambar latar saja",
+      "Memakai warna merah tanpa teks"
+    ],
+    "answer": "A",
+    "explanation": "Label tetap membantu identifikasi kontrol dan teknologi bantu. Placeholder dapat hilang saat nilai diisi dan bukan pengganti label; instruksi/error perlu tetap dapat dipahami.",
+    "references": "N18",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Media vector",
+    "difficulty": "Menengah",
+    "question": "Logo harus tajam pada berbagai ukuran. Pilihan representasi yang umumnya sesuai adalah …",
+    "options": [
+      "Video terkompresi sebagai satu-satunya logo",
+      "Vektor untuk bentuk yang dapat direpresentasikan secara geometris",
+      "Screenshot logo yang diperbesar tanpa batas",
+      "Foto JPEG resolusi sangat kecil untuk semua ukuran",
+      "File audio tanpa gambar"
+    ],
+    "answer": "B",
+    "explanation": "Representasi vektor dapat dirender ulang pada skala berbeda untuk bentuk geometris. Foto kompleks memiliki kebutuhan lain; tidak semua visual harus vektor.",
+    "references": "N23",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Lossy compression",
+    "difficulty": "Menengah",
+    "question": "Kompresi lossy pada gambar terutama memiliki konsekuensi …",
+    "options": [
+      "Seluruh metadata hukum otomatis benar",
+      "Semua data selalu identik bit per bit",
+      "Resolusi selalu bertambah",
+      "Ukuran file pasti nol",
+      "Sebagian informasi dibuang sehingga hasil tidak selalu dapat mengembalikan data asli persis"
+    ],
+    "answer": "E",
+    "explanation": "Lossy menukar informasi dengan penghematan ukuran menurut algoritma dan pengaturan. Nilai kualitas perlu diuji terhadap tujuan visual; untuk kebutuhan preservasi tertentu lossless lebih sesuai.",
+    "references": "L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Storyboard",
+    "difficulty": "Menengah",
+    "question": "Sebelum produksi video tutorial layanan, storyboard paling membantu untuk …",
+    "options": [
+      "Merencanakan urutan adegan, pesan, interaksi, dan kebutuhan media",
+      "Menjamin semua izin penggunaan aset otomatis tersedia",
+      "Membuat semua gambar bebas hak cipta",
+      "Mengukur performa database",
+      "Menggantikan seluruh validasi isi oleh pemilik proses"
+    ],
+    "answer": "A",
+    "explanation": "Storyboard menyelaraskan pesan dan urutan sebelum produksi mahal dilakukan. Ia tidak menggantikan pemeriksaan akurasi, hak penggunaan aset, atau aksesibilitas.",
+    "references": "L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Raster spasial",
+    "difficulty": "Dasar",
+    "question": "Data citra berupa grid piksel dengan nilai pada tiap sel terutama menggunakan model …",
+    "options": [
+      "Stack LIFO",
+      "Graf urutan proses",
+      "Raster",
+      "Vektor titik saja",
+      "Relasi SQL tanpa geometri selalu"
+    ],
+    "answer": "C",
+    "explanation": "Raster merepresentasikan ruang sebagai sel/grid; vektor memakai geometri seperti titik, garis, dan poligon. Pilihan model bergantung fenomena, resolusi, serta operasi analisis.",
+    "references": "N22",
+    "origin": "Orisinal tambahan"
+  }
+]

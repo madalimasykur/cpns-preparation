@@ -1,0 +1,546 @@
+[
+  {
+    "topic": "Pemulihan insiden",
+    "difficulty": "Dasar",
+    "question": "Portal layanan berhenti beroperasi. Ada prosedur failover yang sudah diuji dan disetujui untuk kejadian ini. Prioritas incident management adalah …",
+    "options": [
+      "Menunggu akar penyebab lengkap sebelum mengambil tindakan.",
+      "Menutup seluruh catatan pemantauan.",
+      "Mengganti semua komponen tanpa diagnosis.",
+      "Menunda komunikasi sampai seluruh laporan audit selesai.",
+      "Memulihkan layanan melalui prosedur tersebut sambil mencatat dan mengomunikasikan insiden."
+    ],
+    "answer": "E",
+    "explanation": "Dalam soal, prosedur pemulihan sudah diuji dan disetujui. Jalankan sesuai kewenangan sambil mencatat serta mengomunikasikan insiden. Pencarian akar sebab dapat berlangsung paralel atau setelah pemulihan; menunggu laporan lengkap memperpanjang gangguan. **Pelajari:** pemulihan incident management.",
+    "references": "L14",
+    "origin": "Orisinal diagnostik lama nomor 9"
+  },
+  {
+    "topic": "Problem management",
+    "difficulty": "Dasar",
+    "question": "Layanan kembali normal setelah restart, tetapi gangguan serupa terjadi setiap pekan. Proses untuk menelusuri penyebab berulang dan pencegahan permanen adalah …",
+    "options": [
+      "Request fulfilment.",
+      "Problem management.",
+      "Penghapusan aset.",
+      "Rekrutmen staf.",
+      "Pengelolaan arsip fisik."
+    ],
+    "answer": "B",
+    "explanation": "Restart mungkin memulihkan sementara. Gangguan berulang memerlukan analisis sebab serta pencegahan melalui problem management. Request fulfilment menangani permintaan layanan, bukan nama proses investigasi tersebut. **Pelajari:** incident versus problem.",
+    "references": "L14",
+    "origin": "Orisinal diagnostik lama nomor 10"
+  },
+  {
+    "topic": "SLI SLO SLA",
+    "difficulty": "Dasar",
+    "question": "Pasangan yang paling tepat adalah …",
+    "options": [
+      "SLI = kontrak; SLO = hasil ukur; SLA = perangkat.",
+      "SLI = target; SLO = perangkat; SLA = log.",
+      "SLI = persentase permintaan sukses terukur; SLO = targetnya; SLA = kesepakatan layanan.",
+      "SLI = pemilik layanan; SLO = anggaran; SLA = jadwal patch.",
+      "Ketiganya selalu sinonim."
+    ],
+    "answer": "C",
+    "explanation": "SLI adalah pengukuran; SLO targetnya; SLA kesepakatan layanan. Persentase keberhasilan harus memiliki definisi periode dan sumber data. Opsi lain menukar makna atau menjadikannya perangkat. **Pelajari:** indikator, target, kesepakatan.",
+    "references": "L14",
+    "origin": "Orisinal diagnostik lama nomor 11"
+  },
+  {
+    "topic": "Availability",
+    "difficulty": "Menengah",
+    "question": "Target ketersediaan bulanan 99,9% selama tepat 30 hari, tanpa pengecualian waktu. Anggaran downtime maksimum adalah …",
+    "options": [
+      "4,32 menit.",
+      "30 menit.",
+      "432 menit.",
+      "43,2 menit.",
+      "72 menit."
+    ],
+    "answer": "D",
+    "explanation": "Total waktu `30 × 24 × 60 = 43.200 menit`. Porsi downtime `0,1% = 0,001`, sehingga `43.200 × 0,001 = 43,2 menit`. Kesalahan opsi lain muncul dari salah faktor persen atau konversi waktu. **Pelajari:** availability dengan periode/pengecualian jelas.",
+    "references": "L14",
+    "origin": "Orisinal diagnostik lama nomor 12"
+  },
+  {
+    "topic": "RTO RPO",
+    "difficulty": "Dasar",
+    "question": "Sebuah layanan memiliki RTO 2 jam dan RPO 15 menit. Interpretasi paling tepat adalah …",
+    "options": [
+      "Target pulih dalam 2 jam dan batas kehilangan data dalam waktu 15 menit.",
+      "Backup wajib hanya setiap 2 jam dan layanan boleh mati 15 menit.",
+      "Seluruh insiden pasti selesai dalam 15 menit.",
+      "Data boleh hilang 2 jam selama server menyala kembali 15 menit.",
+      "Target tersebut menjamin tidak ada kehilangan data."
+    ],
+    "answer": "A",
+    "explanation": "RTO membatasi target waktu pemulihan; RPO kehilangan data dalam satuan waktu. Target ini bukan jaminan dan bukan otomatis interval backup tertentu. Implementasi harus diuji. **Pelajari:** RTO/RPO; T8 sebagai pengayaan.",
+    "references": "L14",
+    "origin": "Orisinal diagnostik lama nomor 13"
+  },
+  {
+    "topic": "Perubahan skema",
+    "difficulty": "Dasar",
+    "question": "Perubahan skema database produksi berisiko mengganggu aplikasi lama. Persiapan terbaik sebelum pelaksanaan adalah …",
+    "options": [
+      "Menjalankan perubahan saat pengguna paling banyak agar cepat diketahui.",
+      "Mengandalkan backup tanpa memeriksa kemampuan restore.",
+      "Memberikan akses admin permanen kepada semua pengembang.",
+      "Mengabaikan kompatibilitas karena database milik tim berbeda.",
+      "Menguji kompatibilitas, menilai dampak, menyiapkan pemulihan, dan memperoleh persetujuan sesuai prosedur."
+    ],
+    "answer": "E",
+    "explanation": "Perubahan skema bisa memengaruhi beberapa versi aplikasi. Perlu uji, penilaian dampak, otorisasi, dan rencana pemulihan. Backup tanpa restore yang teruji belum membuktikan kesiapan. **Pelajari:** pengendalian perubahan dan kompatibilitas.",
+    "references": "L14",
+    "origin": "Orisinal diagnostik lama nomor 14"
+  },
+  {
+    "topic": "CMDB",
+    "difficulty": "Dasar",
+    "question": "CMDB yang berguna untuk analisis dampak perubahan sebaiknya memuat …",
+    "options": [
+      "Hanya harga beli perangkat.",
+      "Configuration item beserta relasi layanan dan dependensinya.",
+      "Hanya nama pegawai pemegang laptop.",
+      "Hanya alamat kantor vendor.",
+      "Semua kata sandi produksi dalam teks biasa."
+    ],
+    "answer": "B",
+    "explanation": "Relasi configuration item membantu menelusuri layanan terdampak oleh perubahan komponen. Inventaris harga/pemegang perangkat saja belum cukup. Password terbuka bukan isi CMDB yang aman. **Pelajari:** konfigurasi dan ketergantungan.",
+    "references": "L14",
+    "origin": "Orisinal diagnostik lama nomor 15"
+  },
+  {
+    "topic": "Uji restore",
+    "difficulty": "Dasar",
+    "question": "Job backup selalu berstatus sukses. Bukti paling kuat bahwa backup mendukung pemulihan adalah …",
+    "options": [
+      "Jumlah notifikasi sukses semakin banyak.",
+      "Nama file backup mengikuti tanggal.",
+      "Uji restore pada lingkungan terisolasi serta verifikasi integritas dan fungsi layanan.",
+      "Backup disimpan pada disk yang sama dengan database saja.",
+      "Ukuran file backup lebih besar dari minggu lalu."
+    ],
+    "answer": "C",
+    "explanation": "Restore dan validasi membuktikan backup dapat digunakan lebih kuat daripada status job. Uji juga memeriksa kelengkapan serta waktu pemulihan. Nama, ukuran, dan notifikasi bukan bukti integritas. **Pelajari:** recoverability; T8 sebagai pengayaan.",
+    "references": "L14",
+    "origin": "Orisinal diagnostik lama nomor 16"
+  },
+  {
+    "topic": "Katalog layanan",
+    "difficulty": "Menengah",
+    "question": "Entri katalog layanan akses VPN paling berguna bagi pengguna jika memuat …",
+    "options": [
+      "Daftar pembelian kabel",
+      "Seluruh password pengguna",
+      "Tujuan, kelayakan pengguna, cara meminta, persetujuan, waktu layanan, dan kanal dukungan",
+      "Diagram CPU tanpa alur permintaan",
+      "Nomor seri router saja"
+    ],
+    "answer": "C",
+    "explanation": "Katalog menjelaskan layanan yang ditawarkan dan cara memperolehnya. Inventaris perangkat mendukung operasi tetapi tidak menggantikan informasi kebutuhan pengguna.",
+    "references": "L14",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Prioritas insiden",
+    "difficulty": "Menengah",
+    "question": "Satu petugas kehilangan printer cadangan; seluruh loket tidak dapat mengirim permohonan menjelang batas layanan. Prioritas berdasarkan dampak dan urgensi adalah …",
+    "options": [
+      "Menganggap semua tiket harus sama prioritas",
+      "Selalu mendahulukan printer tanpa analisis",
+      "Mendahulukan tiket yang huruf namanya paling awal",
+      "Mendahulukan gangguan pengiriman seluruh loket sesuai matriks prioritas",
+      "Menunda semua tiket sampai jam kerja berikutnya"
+    ],
+    "answer": "D",
+    "explanation": "Jumlah pengguna terdampak, kritikalitas, dan batas waktu memberi dasar prioritas. Urutan masuk tetap berguna, tetapi tidak menggantikan impact/urgency pada layanan kritis.",
+    "references": "L14",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Service request",
+    "difficulty": "Dasar",
+    "question": "Permintaan pembuatan akun baru yang disetujui sesuai layanan standar terutama dikategorikan sebagai …",
+    "options": [
+      "Audit independen",
+      "Major incident karena akun belum ada",
+      "Disaster recovery",
+      "Problem karena pengguna baru",
+      "Service request"
+    ],
+    "answer": "E",
+    "explanation": "Permintaan layanan standar berbeda dari gangguan tak terencana. Klasifikasi membantu memilih alur persetujuan dan pemenuhan yang tepat tanpa menaikkan semua permintaan menjadi insiden.",
+    "references": "L14",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Event dan insiden",
+    "difficulty": "Menengah",
+    "question": "Pemantauan mencatat penggunaan disk melewati ambang peringatan, tetapi layanan masih memenuhi target. Pernyataan paling tepat adalah …",
+    "options": [
+      "Layanan pasti tidak tersedia",
+      "Event tidak boleh ditindaklanjuti sebelum ada kerusakan",
+      "Itu event yang perlu dinilai; belum otomatis menjadi insiden",
+      "Semua peringatan harus dihapus",
+      "Setiap event pasti outage total"
+    ],
+    "answer": "C",
+    "explanation": "Event menandai keadaan yang diamati. Tindak lanjut preventif dapat diperlukan, tetapi status insiden bergantung pada definisi gangguan dan konteks layanan.",
+    "references": "L14",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Known error",
+    "difficulty": "Menengah",
+    "question": "Investigasi menemukan kebocoran memori dengan workaround restart terjadwal yang disetujui. Catatan paling berguna untuk dukungan adalah …",
+    "options": [
+      "Daftar warna lampu indikator saja",
+      "Instruksi restart semua server tanpa kondisi",
+      "Penutupan permanen problem karena workaround tersedia",
+      "Hanya nama pegawai yang melakukan restart",
+      "Gejala, kondisi, akar sebab yang diketahui, workaround, risiko, dan rencana perbaikan"
+    ],
+    "answer": "E",
+    "explanation": "Workaround memulihkan sementara dan perlu batas penggunaan. Catatan yang dapat dicari membantu dukungan, tetapi tidak berarti akar sebab telah dihilangkan.",
+    "references": "L14",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Emergency change",
+    "difficulty": "Menengah",
+    "question": "Patch darurat dibutuhkan untuk kerentanan yang aktif dieksploitasi. Pengelolaan yang tepat adalah …",
+    "options": [
+      "Menunggu siklus tahunan tanpa menilai dampak",
+      "Menghapus seluruh persetujuan dan catatan",
+      "Memberi semua pengguna hak admin",
+      "Mengklaim perubahan tidak perlu diuji karena darurat",
+      "Otorisasi darurat sesuai prosedur, uji proporsional, rencana pemulihan, dan review setelahnya"
+    ],
+    "answer": "E",
+    "explanation": "Darurat dapat mengubah jalur dan kecepatan persetujuan, bukan menghapus akuntabilitas. Catat risiko dan hasil agar tindakan tetap dapat ditelusuri serta diperbaiki.",
+    "references": "L14, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Rollback trigger",
+    "difficulty": "Menengah",
+    "question": "Deployment direncanakan dengan aturan rollback jika error melebihi 2 persen selama 10 menit. Manfaat aturan itu adalah …",
+    "options": [
+      "Menghapus kebutuhan penanggung jawab",
+      "Memberi kriteria tindakan yang disepakati sebelum tekanan insiden",
+      "Menggantikan seluruh uji pra-rilis",
+      "Mewajibkan rollback setiap ada satu log warning",
+      "Menjamin tidak pernah ada error"
+    ],
+    "answer": "B",
+    "explanation": "Ambang yang jelas membantu keputusan konsisten berdasarkan dampak. Ia bukan jaminan bebas gangguan dan tetap memerlukan penanggung jawab serta verifikasi bahwa rollback layak.",
+    "references": "L14, L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Release dan deployment",
+    "difficulty": "Menengah",
+    "question": "Fitur sudah terpasang tetapi belum diaktifkan untuk pengguna melalui feature flag. Pernyataan paling tepat adalah …",
+    "options": [
+      "Deployment menghapus kebutuhan komunikasi pengguna",
+      "Feature flag menggantikan pengujian",
+      "Deployment selalu berarti semua pengguna sudah memakai fitur",
+      "Release hanya berarti menyalin file",
+      "Deployment dapat selesai sebelum fitur dirilis kepada pengguna"
+    ],
+    "answer": "E",
+    "explanation": "Pemasangan komponen dan ketersediaan fitur merupakan peristiwa berbeda. Pemisahan membantu pengendalian paparan, tetapi tidak menghilangkan verifikasi dan komunikasi rilis.",
+    "references": "L14, L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Peningkatan berkelanjutan",
+    "difficulty": "Menengah",
+    "question": "Tim mengusulkan perbaikan layanan tanpa ukuran keberhasilan. Tambahan paling penting adalah …",
+    "options": [
+      "Baseline, target, pemilik tindakan, dan cara menilai hasil",
+      "Penghapusan seluruh umpan balik",
+      "Daftar teknologi populer",
+      "Warna baru seragam tim",
+      "Jumlah halaman proposal"
+    ],
+    "answer": "A",
+    "explanation": "Perbaikan memerlukan bukti sebelum/sesudah untuk mengevaluasi hasil. Aktivitas yang banyak tidak cukup menunjukkan mutu layanan meningkat.",
+    "references": "L14",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Knowledge management",
+    "difficulty": "Menengah",
+    "question": "Artikel solusi masalah sering dipakai tetapi sudah tidak sesuai versi aplikasi. Tindakan terbaik adalah …",
+    "options": [
+      "Membiarkan artikel karena pernah benar",
+      "Mengganti judul tanpa mengecek langkah",
+      "Melarang petugas mencari pengetahuan",
+      "Menghapus semua dokumentasi teknis",
+      "Menetapkan pemilik review dan memperbarui atau menandai batas versi artikel"
+    ],
+    "answer": "E",
+    "explanation": "Pengetahuan operasional memiliki masa berlaku dan konteks. Review berbasis perubahan atau jadwal mencegah instruksi lama memicu gangguan baru.",
+    "references": "L14",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Availability gabungan",
+    "difficulty": "Analitis",
+    "question": "Dua komponen wajib beroperasi bersama dengan availability 99 persen masing-masing. Jika kegagalan independen, availability gabungan adalah …",
+    "options": [
+      "1,98 persen",
+      "99 persen",
+      "198 persen",
+      "100 persen",
+      "98,01 persen"
+    ],
+    "answer": "E",
+    "explanation": "Untuk komponen seri independen, kalikan 0,99 × 0,99 = 0,9801. Rata-rata tidak sesuai karena kedua komponen harus tersedia; asumsi independensi wajib disebutkan.",
+    "references": "L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Indikator keberhasilan",
+    "difficulty": "Menengah",
+    "question": "Dari 50.000 permintaan valid terdapat 125 kegagalan. Dengan definisi semua kegagalan itu masuk perhitungan, success rate adalah …",
+    "options": [
+      "95 persen",
+      "99,75 persen",
+      "99,975 persen",
+      "97,5 persen",
+      "0,25 persen"
+    ],
+    "answer": "B",
+    "explanation": "Permintaan sukses 49.875; 49.875/50.000 × 100 = 99,75 persen. 0,25 persen adalah failure rate, bukan success rate.",
+    "references": "L14, N08",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Error budget",
+    "difficulty": "Analitis",
+    "question": "SLO keberhasilan 99,5 persen untuk 200.000 permintaan. Anggaran kegagalan periode itu adalah …",
+    "options": [
+      "1.000 permintaan",
+      "100 permintaan",
+      "500.000 permintaan",
+      "10.000 permintaan",
+      "199.000 permintaan"
+    ],
+    "answer": "A",
+    "explanation": "Porsi yang tidak sukses boleh mencapai 0,5 persen menurut target latihan. 0,005 × 200.000 = 1.000; ini anggaran SLO, bukan izin mengabaikan insiden.",
+    "references": "N08",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Burn rate",
+    "difficulty": "Analitis",
+    "question": "Error budget 1.000 kegagalan selama 10 hari. Dalam satu hari terjadi 300 kegagalan. Dibanding laju rata-rata anggaran harian, burn rate hari itu adalah …",
+    "options": [
+      "0,3 kali",
+      "1 kali",
+      "3 kali",
+      "30 kali",
+      "100 kali"
+    ],
+    "answer": "C",
+    "explanation": "Anggaran rata-rata 1.000/10=100 per hari. Pemakaian 300/100=3 kali laju yang direncanakan; bukan berarti anggaran total otomatis sudah habis.",
+    "references": "N08",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Monitoring pengguna",
+    "difficulty": "Menengah",
+    "question": "Server dapat diping, tetapi formulir selalu gagal disimpan. Pengukuran paling mewakili mutu layanan adalah …",
+    "options": [
+      "Uptime proses saja",
+      "Keberhasilan alur kirim formulir dari batas pengguna yang disepakati",
+      "Jumlah core CPU saja",
+      "Jumlah file log",
+      "Waktu respons ICMP saja"
+    ],
+    "answer": "B",
+    "explanation": "Indikator layanan sebaiknya mencerminkan pengalaman pengguna. Ping menguji bagian jaringan, bukan seluruh transaksi aplikasi dan dependensinya.",
+    "references": "N07",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Golden signals",
+    "difficulty": "Dasar",
+    "question": "Kelompok metrik yang umum digunakan dalam pengamatan layanan menurut praktik SRE adalah …",
+    "options": [
+      "Warna, font, logo, slogan",
+      "Versi editor, tema terminal, ikon, wallpaper",
+      "Nama tim, jabatan, alamat, masa kerja",
+      "Jumlah rapat, email, kursi, printer",
+      "Latency, traffic, errors, saturation"
+    ],
+    "answer": "E",
+    "explanation": "Empat sinyal memberi gambaran waktu respons, beban, kegagalan, dan keterbatasan sumber daya. Metrik organisasi lain tidak langsung menggantikan pengamatan kesehatan layanan.",
+    "references": "N07",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Noise alert",
+    "difficulty": "Menengah",
+    "question": "Petugas menerima ratusan alarm sesaat tanpa dampak pengguna. Perbaikan pengelolaan alarm adalah …",
+    "options": [
+      "Menghapus log semua gangguan",
+      "Menaikkan semua alarm menjadi prioritas kritis",
+      "Menilai keterkaitan dampak, durasi, deduplikasi, dan tindakan yang dapat dilakukan",
+      "Mengirim alarm ke semua orang tanpa pemilik",
+      "Mematikan seluruh pemantauan permanen"
+    ],
+    "answer": "C",
+    "explanation": "Alarm perlu memberi sinyal yang dapat ditindaklanjuti. Penyaringan berbasis dampak dan durasi mengurangi noise tanpa meniadakan pengamatan; setiap alarm penting memerlukan rute respons.",
+    "references": "N07, N08",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Kapasitas",
+    "difficulty": "Menengah",
+    "question": "Layanan stabil hari biasa tetapi gagal saat pendaftaran serentak. Perencanaan terbaik adalah …",
+    "options": [
+      "Menggunakan rata-rata tahunan saja",
+      "Menghapus batas resource tanpa pengawasan",
+      "Menilai berdasarkan satu pengguna uji",
+      "Menambah worker tanpa memeriksa database",
+      "Mengukur beban puncak, bottleneck, dan batas kapasitas lalu menguji skenario representatif"
+    ],
+    "answer": "E",
+    "explanation": "Rata-rata menyembunyikan puncak. Uji beban representatif dan pemeriksaan dependensi membantu memilih perbaikan yang benar-benar mengurangi bottleneck.",
+    "references": "L14, L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Dukungan vendor",
+    "difficulty": "Menengah",
+    "question": "SLA instansi menjanjikan pemulihan 2 jam, tetapi dukungan vendor kritis hanya jam kerja tanpa eskalasi. Masalah utama adalah …",
+    "options": [
+      "Server pasti tidak cukup RAM",
+      "Kesepakatan pendukung belum selaras dengan komitmen layanan",
+      "SLA pengguna otomatis membatalkan kontrak vendor",
+      "Tidak ada masalah karena dua dokumen terpisah",
+      "Harus selalu menambah staf pemasaran"
+    ],
+    "answer": "B",
+    "explanation": "Janji layanan bergantung pada kemampuan tim dan pemasok. Selaraskan dukungan atau ubah rancangan yang disetujui; dokumen yang terpisah tetap berhubungan secara operasional.",
+    "references": "L14",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Komunikasi insiden",
+    "difficulty": "Menengah",
+    "question": "Penyebab gangguan belum pasti, tetapi pemulihan sedang berjalan. Pembaruan pengguna terbaik adalah …",
+    "options": [
+      "Membagikan kredensial agar pengguna memperbaiki sendiri",
+      "Menyampaikan dampak yang diketahui, tindakan, alternatif, dan jadwal pembaruan berikutnya",
+      "Tidak memberi informasi sampai sebab selesai dianalisis",
+      "Menyalahkan vendor tanpa bukti",
+      "Mengumumkan dugaan sebagai fakta pasti"
+    ],
+    "answer": "B",
+    "explanation": "Komunikasi perlu faktual dan berguna meskipun belum semua informasi diketahui. Nyatakan ketidakpastian dan waktu pembaruan; informasi teknis sensitif tidak diperlukan.",
+    "references": "L14, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Review pascainsiden",
+    "difficulty": "Menengah",
+    "question": "Review selesai dengan kalimat human error tanpa tindakan lanjutan. Perbaikan terpenting adalah …",
+    "options": [
+      "Menelusuri faktor sistem/proses serta menetapkan tindakan, pemilik, dan tenggat",
+      "Menganggap review tidak perlu bila layanan pulih",
+      "Menutup semua tiket terkait",
+      "Menambah hukuman tanpa analisis",
+      "Menghapus seluruh nama komponen"
+    ],
+    "answer": "A",
+    "explanation": "Label human error tidak menjelaskan mengapa kontrol memungkinkan kegagalan. Tindakan yang dimiliki dan dapat diuji lebih berguna untuk mencegah pengulangan.",
+    "references": "L14, L22",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Validasi pemulihan",
+    "difficulty": "Menengah",
+    "question": "Database berhasil direstore dan service menyala. Sebelum menyatakan layanan pulih, langkah penting berikutnya adalah …",
+    "options": [
+      "Menganggap koneksi TCP cukup untuk semua fungsi",
+      "Memverifikasi alur bisnis, konsistensi data, integrasi, dan target pemulihan",
+      "Menghapus backup agar ruang kosong",
+      "Mengubah target RPO agar cocok dengan hasil",
+      "Langsung menutup semua laporan"
+    ],
+    "answer": "B",
+    "explanation": "Pemulihan teknis belum membuktikan proses layanan dapat dipakai. Uji dependensi dan rekonsiliasi mengungkap kegagalan yang tidak terlihat pada status service.",
+    "references": "L21",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Penjadwalan perubahan",
+    "difficulty": "Menengah",
+    "question": "Dua perubahan pada komponen yang sama dijadwalkan bersamaan oleh tim berbeda. Risiko utama yang perlu ditangani adalah …",
+    "options": [
+      "Perubahan tidak perlu diotorisasi lagi",
+      "Semua perubahan pasti memperbaiki layanan",
+      "Interaksi perubahan dan kesulitan mengidentifikasi sumber gangguan",
+      "Kedua perubahan otomatis saling membatalkan",
+      "Tidak ada kebutuhan koordinasi karena tim berbeda"
+    ],
+    "answer": "C",
+    "explanation": "Perubahan paralel dapat mempersulit atribusi dan pemulihan. Koordinasikan dependensi, urutan, serta pengujian dan rencana rollback masing-masing.",
+    "references": "L14",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Eskalasi",
+    "difficulty": "Menengah",
+    "question": "Petugas service desk menemukan gangguan lintas unit di luar kewenangannya. Respons tepat adalah …",
+    "options": [
+      "Menutup tiket karena bukan tugasnya",
+      "Mencatat bukti dan dampak lalu mengeskalasi sesuai jalur sambil menjaga komunikasi",
+      "Mengubah database produksi tanpa mandat",
+      "Membagikan akun admin antarunit",
+      "Meminta pengguna berhenti melapor"
+    ],
+    "answer": "B",
+    "explanation": "Eskalasi memindahkan penanganan ke pihak berwenang tanpa melepaskan pencatatan dan komunikasi. Penutupan tanpa penyelesaian hanya memperbaiki statistik semu.",
+    "references": "L14",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Metrik tiket",
+    "difficulty": "Menengah",
+    "question": "Jumlah tiket tertutup naik karena tiket belum selesai ditutup otomatis. Penilaian terbaik adalah …",
+    "options": [
+      "Jumlah tiket selalu satu-satunya indikator",
+      "Mutu layanan pasti naik",
+      "Semua keluhan pengguna salah",
+      "Penutupan otomatis membuktikan akar masalah selesai",
+      "Metrik penutupan tidak lagi mewakili penyelesaian dan perlu dikaitkan dengan hasil pengguna"
+    ],
+    "answer": "E",
+    "explanation": "Ukuran mudah dimanipulasi bila tidak terhubung dengan hasil. Periksa pemulihan, pembukaan ulang, kepuasan, dan definisi closure; jangan menyamakan status administratif dengan masalah teratasi.",
+    "references": "L14",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Latihan bencana",
+    "difficulty": "Menengah",
+    "question": "Simulasi pemulihan memakai data produksi pribadi tanpa pembatasan akses. Perbaikan terpenting adalah …",
+    "options": [
+      "Menonaktifkan seluruh audit saat simulasi",
+      "Membagikan data ke seluruh peserta agar cepat",
+      "Menetapkan lingkungan, otorisasi, dan perlindungan data yang sesuai selama latihan",
+      "Mengunggah backup ke ruang publik",
+      "Menganggap simulasi selalu bebas risiko"
+    ],
+    "answer": "C",
+    "explanation": "Latihan tetap memproses data dan memiliki risiko akses atau pengiriman keluar. Gunakan data yang sesuai, pembatasan, dan pengujian integrasi yang aman tanpa merusak tujuan pemulihan.",
+    "references": "L21, L22",
+    "origin": "Orisinal tambahan"
+  }
+]

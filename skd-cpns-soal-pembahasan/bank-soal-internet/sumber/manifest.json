@@ -1,0 +1,254 @@
+{
+  "retrieved": "2026-11-30",
+  "repository": "https://github.com/RokiFauziErenJaegar/jalurasn",
+  "commit": "73b0d96e392402030b158bb1200ce1fc87c7c194",
+  "source_files": [
+    {
+      "file": "paket-01.json",
+      "sha256": "d2e3d5e49150fed4cfc0d60301f2efc671aa068c5f7cf3292ef61696dcb890a4",
+      "url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-01.json",
+      "count": 110
+    },
+    {
+      "file": "paket-02.json",
+      "sha256": "ac4e568a4dd9bb171a799e91e97fe08ae11b8bb8a935a3a5500a5f7c35fe9331",
+      "url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-02.json",
+      "count": 110
+    },
+    {
+      "file": "paket-03.json",
+      "sha256": "bfdba9704af6f7dd18e2d28ada843784b1975e811b1ea9d90229ea6ce8cde53d",
+      "url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-03.json",
+      "count": 110
+    },
+    {
+      "file": "paket-04.json",
+      "sha256": "b3ddc8097fc768b05d7afd1c44fe81270a2efec570fe05c3156535c2a6da4907",
+      "url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-04.json",
+      "count": 110
+    },
+    {
+      "file": "paket-05.json",
+      "sha256": "0929914af37bc5460a593e4b53343d3391d188f5af2fbba63522ef8ac607664b",
+      "url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-05.json",
+      "count": 110
+    }
+  ],
+  "selected": 500,
+  "category_counts": {
+    "TWK": 148,
+    "TIU": 127,
+    "TKP": 225
+  },
+  "excluded": [
+    {
+      "id": "P1-TWK-27",
+      "reason": "Kunci sumber memakai frasa para hadirin; persoalan kehematan dan kemungkinan tiadanya opsi yang sepenuhnya tepat."
+    },
+    {
+      "id": "P1-TIU-03",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P1-TIU-04",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P1-TIU-05",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P1-TIU-10",
+      "reason": "Tidak menghasilkan kesimpulan keberadaan yang pasti; pilihan kemungkinan kurang cocok sebagai latihan deduksi pasti."
+    },
+    {
+      "id": "P1-TIU-34",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P2-TIU-01",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P2-TIU-02",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P2-TIU-03",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P2-TIU-04",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P2-TIU-05",
+      "reason": "Premis menyamakan lulus SKD dengan hak mengikuti SKB sehingga berpotensi mengajarkan aturan seleksi yang tidak lengkap."
+    },
+    {
+      "id": "P2-TIU-09",
+      "reason": "Lebih dari satu opsi susunan memenuhi syarat di antara bila kedekatan tidak diwajibkan."
+    },
+    {
+      "id": "P2-TIU-32",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P1-TIU-33"
+    },
+    {
+      "id": "P2-TIU-34",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P1-TIU-34"
+    },
+    {
+      "id": "P2-TIU-35",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P1-TIU-35"
+    },
+    {
+      "id": "P3-TIU-32",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P3-TIU-35",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P1-TIU-33"
+    },
+    {
+      "id": "P4-TIU-01",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P4-TIU-02",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P4-TIU-03",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P4-TIU-04",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P4-TIU-05",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P4-TIU-06",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P4-TIU-07",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P4-TIU-08",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P4-TIU-09",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P4-TIU-12",
+      "reason": "Keberadaan sebagian peserta apel tidak dijamin oleh premis universal; kesimpulan kemungkinan memerlukan kehati-hatian."
+    },
+    {
+      "id": "P4-TIU-16",
+      "reason": "Menyangkal anteseden: bukan anggota tidak membuktikan tidak memiliki kewajiban dari sumber lain."
+    },
+    {
+      "id": "P4-TIU-19",
+      "reason": "Konfigurasi tempat duduk dan makna kanan/kiri/berhadapan kurang ditentukan."
+    },
+    {
+      "id": "P4-TIU-34",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P1-TIU-35"
+    },
+    {
+      "id": "P4-TIU-35",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P5-TWK-07",
+      "reason": "Klaim organisasi pertama memakai istilah Indonesia memerlukan batasan sejarah dan nomenklatur lebih cermat."
+    },
+    {
+      "id": "P5-TIU-01",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P1-TIU-33"
+    },
+    {
+      "id": "P5-TIU-02",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P2-TIU-33"
+    },
+    {
+      "id": "P5-TIU-03",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P1-TIU-33"
+    },
+    {
+      "id": "P5-TIU-05",
+      "reason": "Urutan isian kotak tidak menetapkan transformasi yang cukup kuat untuk memastikan kelanjutan."
+    },
+    {
+      "id": "P5-TIU-06",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P4-TIU-35"
+    },
+    {
+      "id": "P5-TIU-07",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P1-TIU-34"
+    },
+    {
+      "id": "P5-TIU-08",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P4-TIU-35"
+    },
+    {
+      "id": "P5-TIU-09",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P4-TIU-35"
+    },
+    {
+      "id": "P5-TIU-10",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P1-TIU-35"
+    },
+    {
+      "id": "P5-TIU-11",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P1-TIU-35"
+    },
+    {
+      "id": "P5-TIU-12",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P1-TIU-35"
+    },
+    {
+      "id": "P5-TIU-13",
+      "reason": "Pertanyaan sama setelah normalisasi spasi/huruf; pertama: P1-TIU-35"
+    },
+    {
+      "id": "P5-TIU-15",
+      "reason": "Rangkaian merah-biru-kuning dapat menempati 2–4 atau 3–5; posisi ujung kanan tidak tunggal."
+    },
+    {
+      "id": "P5-TIU-20",
+      "reason": "Rapat dapat pukul 13.00, sehingga sosialisasi bisa 08.00 atau 10.00; jawaban sumber tidak pasti."
+    },
+    {
+      "id": "P5-TIU-25",
+      "reason": "Opsi B dan D sama-sama mengikuti premis; terdapat lebih dari satu jawaban benar."
+    },
+    {
+      "id": "P5-TIU-26",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P5-TIU-27",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    },
+    {
+      "id": "P5-TIU-28",
+      "reason": "Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi."
+    }
+  ],
+  "editorially_changed_ids": [
+    "P1-TIU-11",
+    "P3-TIU-16",
+    "P3-TIU-30",
+    "P3-TWK-03",
+    "P4-TWK-19",
+    "P5-TWK-15",
+    "P1-TKP-02"
+  ]
+}

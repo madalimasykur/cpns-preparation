@@ -1,0 +1,546 @@
+[
+  {
+    "topic": "Foreign key",
+    "difficulty": "Dasar",
+    "question": "Satu pemohon dapat memiliki banyak permohonan. Setiap permohonan harus merujuk pemohon yang ada. Kontrol database yang paling tepat adalah …",
+    "options": [
+      "Indeks pada nama pemohon saja.",
+      "Menyimpan semua permohonan sebagai teks di kolom nama.",
+      "Menghapus primary key pemohon.",
+      "Foreign key permohonan.pemohon_id ke pemohon.id.",
+      "Mengandalkan warna baris spreadsheet."
+    ],
+    "answer": "D",
+    "explanation": "Foreign key menegakkan referensi ke pemohon yang ada. Indeks nama tidak menjamin referensi. Aturan penghapusan parent tetap perlu dirancang; jangan menganggap harus cascade. **Pelajari:** integritas referensial.",
+    "references": "L16",
+    "origin": "Orisinal diagnostik lama nomor 17"
+  },
+  {
+    "topic": "LEFT JOIN dan COUNT",
+    "difficulty": "Menengah",
+    "question": "Tabel unit memuat unit A dan B. Tabel permohonan memuat dua baris milik A dan tidak ada milik B. Query menggunakan LEFT JOIN dari unit ke permohonan, dikelompokkan per unit. Agar hitungan B menjadi 0, ekspresi yang tepat adalah …",
+    "options": [
+      "`COUNT(p.id)`, dengan p.id primary key permohonan.",
+      "`COUNT(*)`.",
+      "`COUNT(u.id)`.",
+      "`COUNT(1)`.",
+      "`SUM(1)`."
+    ],
+    "answer": "A",
+    "explanation": "Baris kiri tanpa pasangan menghasilkan kolom anak NULL. `COUNT(p.id)` mengabaikan NULL sehingga A=2, B=0. `COUNT(*)`, `COUNT(1)`, dan `COUNT(u.id)` menghitung baris hasil untuk B sehingga menjadi 1. **Rujukan:** T2; pelajari outer join dan agregasi.",
+    "references": "L16",
+    "origin": "Orisinal diagnostik lama nomor 18"
+  },
+  {
+    "topic": "Rollback",
+    "difficulty": "Dasar",
+    "question": "Dua perubahan saldo harus berhasil bersama. Di tengah transaksi eksplisit terjadi kesalahan dan perubahan belum di-COMMIT. Tindakan yang sesuai untuk membatalkan transaksi adalah …",
+    "options": [
+      "Mengirim respons sukses terlebih dahulu.",
+      "Menambah indeks di kedua tabel.",
+      "Menghapus log database.",
+      "Mengulang salah satu perubahan di luar transaksi.",
+      "Melakukan ROLLBACK dan menangani kegagalan secara eksplisit."
+    ],
+    "answer": "E",
+    "explanation": "ROLLBACK membatalkan perubahan transaksi yang belum dikomit. Mengulang satu perubahan di luar transaksi menghilangkan kesatuan perubahan. Aplikasi harus menangani kegagalan secara eksplisit. **Rujukan:** T1; pelajari atomicity.",
+    "references": "L16",
+    "origin": "Orisinal diagnostik lama nomor 19"
+  },
+  {
+    "topic": "Indeks",
+    "difficulty": "Dasar",
+    "question": "Mengapa semua kolom tabel tidak otomatis perlu diberi indeks?",
+    "options": [
+      "Indeks hanya berlaku pada tabel kosong.",
+      "Semua indeks selalu merusak konsistensi data.",
+      "Indeks menambah biaya penyimpanan dan pemeliharaan saat perubahan data.",
+      "Indeks tidak pernah membantu pencarian.",
+      "Indeks menggantikan kebutuhan transaksi."
+    ],
+    "answer": "C",
+    "explanation": "Indeks dapat membantu pencarian tetapi menambah ruang dan pemeliharaan saat penulisan. Pilih menurut pola query dan pengukuran, bukan otomatis semua kolom. Indeks tidak menggantikan transaksi. **Rujukan:** T3.",
+    "references": "L16",
+    "origin": "Orisinal diagnostik lama nomor 20"
+  },
+  {
+    "topic": "HAVING",
+    "difficulty": "Dasar",
+    "question": "Query ingin menampilkan unit yang memiliki lebih dari 10 permohonan. Penyaringan jumlah hasil agregasi dilakukan dengan …",
+    "options": [
+      "`WHERE COUNT(*) > 10` sebelum GROUP BY.",
+      "`HAVING COUNT(*) > 10` setelah GROUP BY.",
+      "`ORDER BY COUNT(*) > 10` saja.",
+      "`LIMIT 10` saja.",
+      "`DISTINCT 10`."
+    ],
+    "answer": "B",
+    "explanation": "HAVING menyaring kelompok setelah agregasi. WHERE menyaring baris masukan sehingga tidak digunakan seperti opsi A. LIMIT membatasi jumlah hasil, bukan memilih kelompok berdasarkan totalnya. **Pelajari:** urutan logis SQL.",
+    "references": "L16",
+    "origin": "Orisinal diagnostik lama nomor 21"
+  },
+  {
+    "topic": "NULL",
+    "difficulty": "Dasar",
+    "question": "Untuk mengambil baris yang belum memiliki tanggal selesai, kondisi SQL yang tepat adalah …",
+    "options": [
+      "`tanggal_selesai = NULL`.",
+      "`tanggal_selesai = 'NULL'`.",
+      "`tanggal_selesai != NULL`.",
+      "`tanggal_selesai IS NULL`.",
+      "`tanggal_selesai = 0` untuk semua tipe data."
+    ],
+    "answer": "D",
+    "explanation": "NULL diperiksa dengan `IS NULL`. Perbandingan `= NULL` tidak bernilai true; `'NULL'` adalah string. Angka 0 tidak secara umum berarti tanggal yang belum terisi. **Pelajari:** logika tiga nilai SQL.",
+    "references": "L16",
+    "origin": "Orisinal diagnostik lama nomor 22"
+  },
+  {
+    "topic": "Metadata indikator",
+    "difficulty": "Dasar",
+    "question": "Dua laporan memakai kolom jumlah_penduduk, tetapi satu menghitung penduduk terdaftar dan satu penduduk berdomisili pada periode berbeda. Langkah awal rekonsiliasi paling tepat adalah …",
+    "options": [
+      "Menyamakan definisi, cakupan, periode, serta metadata indikator.",
+      "Mengambil angka yang paling besar.",
+      "Mengganti semua format berkas ke PDF.",
+      "Menyamakan warna grafik.",
+      "Merata-ratakan kedua angka tanpa analisis."
+    ],
+    "answer": "A",
+    "explanation": "Populasi dan periode yang berbeda membuat total belum sebanding. Sepakati definisi dan metadata sebelum menilai perbedaan angka. Merata-ratakan atau menyamakan format berkas tidak memperbaiki makna. **Rujukan:** T9 untuk prinsip standar dan metadata; skenario adalah penjabaran.",
+    "references": "L16",
+    "origin": "Orisinal diagnostik lama nomor 23"
+  },
+  {
+    "topic": "Grain agregasi",
+    "difficulty": "Menengah",
+    "question": "Tabel permohonan memiliki tiga lampiran untuk satu permohonan. Setelah JOIN ke lampiran, `COUNT(*)` dianggap jumlah permohonan dan menjadi terlalu besar. Akar masalahnya adalah …",
+    "options": [
+      "Semua JOIN selalu salah.",
+      "Primary key pasti rusak.",
+      "Database memerlukan restart.",
+      "Format tanggal tidak sama.",
+      "Grain hasil JOIN menjadi per pasangan permohonan-lampiran, bukan per permohonan."
+    ],
+    "answer": "E",
+    "explanation": "Join satu-ke-banyak menghasilkan beberapa baris per permohonan. Agregasikan pada grain yang dimaksud; misalnya agregasi anak dahulu atau `COUNT(DISTINCT permohonan.id)` jika sesuai. Restart tidak memperbaiki kesalahan agregasi. **Rujukan:** T2 untuk join; penerapan oleh penyusun.",
+    "references": "L16",
+    "origin": "Orisinal diagnostik lama nomor 24"
+  },
+  {
+    "topic": "Normalisasi",
+    "difficulty": "Menengah",
+    "question": "Tabel detail permohonan mengulang nama unit pada ribuan baris; perubahan nama menyebabkan ketidakkonsistenan. Perbaikan model yang tepat adalah …",
+    "options": [
+      "Menambah variasi penulisan nama unit",
+      "Menyimpan seluruh data dalam satu kolom teks",
+      "Menyalin tabel setiap hari sebagai solusi model",
+      "Memisahkan entitas unit dan mereferensikannya dengan kunci",
+      "Menghapus semua identitas unit"
+    ],
+    "answer": "D",
+    "explanation": "Pemisahan mengurangi anomali pembaruan karena atribut unit dikelola pada entitas yang tepat. Backup dan penyalinan tidak memperbaiki dependensi data yang keliru.",
+    "references": "L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Kardinalitas",
+    "difficulty": "Menengah",
+    "question": "Satu permohonan dapat memiliki banyak reviewer dan satu reviewer menangani banyak permohonan. Model relasional paling sesuai adalah …",
+    "options": [
+      "Membatasi reviewer menjadi satu tanpa kebutuhan bisnis",
+      "Menghapus primary key pada kedua entitas",
+      "Tabel penghubung penugasan yang mereferensikan permohonan dan reviewer",
+      "Menyalin semua kolom permohonan ke tabel reviewer",
+      "Satu kolom reviewer berisi daftar dipisah koma"
+    ],
+    "answer": "C",
+    "explanation": "Relasi banyak-ke-banyak dimodelkan melalui tabel asosiasi. Constraint pasangan dapat mencegah penugasan duplikat jika memang sesuai aturan; daftar dalam satu kolom menyulitkan integritas referensial.",
+    "references": "L16, N01",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Constraint nilai",
+    "difficulty": "Analitis",
+    "question": "Kolom jumlah harus terisi dan bernilai lebih dari nol. Pada SQL, kombinasi constraint paling tepat adalah …",
+    "options": [
+      "DEFAULT 1 saja menjamin semua input valid",
+      "PRIMARY KEY pada nama kolom lain saja",
+      "NOT NULL dan CHECK (jumlah > 0)",
+      "UNIQUE saja",
+      "CHECK (jumlah > 0) saja selalu menolak NULL"
+    ],
+    "answer": "C",
+    "explanation": "CHECK dapat menerima hasil unknown akibat NULL, sehingga bukan pengganti NOT NULL. Default hanya memasok nilai bila tidak diberikan dan tidak menolak input negatif yang eksplisit.",
+    "references": "N01",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Unique dan primary key",
+    "difficulty": "Dasar",
+    "question": "Setiap transaksi perlu identitas yang unik dan tidak NULL. Constraint paling langsung adalah …",
+    "options": [
+      "PRIMARY KEY pada identitas transaksi",
+      "ORDER BY identitas",
+      "Indeks biasa nonunik",
+      "DEFAULT NULL",
+      "CHECK panjang nama operator"
+    ],
+    "answer": "A",
+    "explanation": "Primary key memberi identitas unik sekaligus non-NULL. Indeks biasa membantu akses tetapi tidak menegakkan kedua aturan tersebut; pengurutan bukan constraint.",
+    "references": "N01",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "DISTINCT",
+    "difficulty": "Dasar",
+    "question": "Hasil query memuat nilai status: proses, proses, selesai, batal. Banyak baris dari SELECT DISTINCT status adalah …",
+    "options": [
+      "4",
+      "1",
+      "3",
+      "0",
+      "2"
+    ],
+    "answer": "C",
+    "explanation": "DISTINCT membuang duplikasi pada nilai yang dipilih. Tiga nilai berbeda tersisa; ini bukan agregasi jumlah seluruh transaksi.",
+    "references": "L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Agregasi NULL",
+    "difficulty": "Analitis",
+    "question": "Kolom nilai berisi 10, NULL, dan 20. Hasil COUNT(*), COUNT(nilai), dan AVG(nilai) berturut-turut adalah …",
+    "options": [
+      "3, 2, 10",
+      "3, 3, 10",
+      "2, 3, 30",
+      "3, 2, 15",
+      "2, 2, 15"
+    ],
+    "answer": "D",
+    "explanation": "COUNT(*) menghitung baris; COUNT kolom dan AVG mengabaikan NULL. Rata-rata nilai diketahui adalah (10+20)/2, bukan dibagi tiga kecuali aturan bisnis mengubah NULL menjadi nol.",
+    "references": "L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "UNION ALL",
+    "difficulty": "Menengah",
+    "question": "Dua sumber masing-masing menghasilkan ID (1,2) dan (2,3). Banyak baris setelah UNION ALL adalah …",
+    "options": [
+      "4",
+      "0",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": "A",
+    "explanation": "UNION ALL mempertahankan seluruh baris termasuk duplikasi ID 2. UNION tanpa ALL menghasilkan tiga baris berbeda untuk satu kolom ini; pilih menurut kebutuhan bisnis.",
+    "references": "L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Rentang waktu",
+    "difficulty": "Analitis",
+    "question": "Laporan PostgreSQL mengambil timestamp sepanjang Januari 2026. Predikat yang aman untuk semua pecahan detik adalah …",
+    "options": [
+      "waktu < DATE '2026-01-01'",
+      "waktu BETWEEN DATE '2026-01-01' AND DATE '2026-01-31'",
+      "waktu = DATE '2026-01-31'",
+      "waktu > DATE '2026-02-01'",
+      "waktu >= DATE '2026-01-01' AND waktu < DATE '2026-02-01'"
+    ],
+    "answer": "E",
+    "explanation": "Batas atas eksklusif mencakup seluruh hari terakhir tanpa menebak presisi timestamp. Tetapkan juga zona waktu pelaporan yang sesuai; tanggal akhir pada tengah malam tidak mewakili seluruh hari.",
+    "references": "L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Anti join",
+    "difficulty": "Menengah",
+    "question": "Query ingin menampilkan unit yang tidak memiliki permohonan. Pendekatan yang paling jelas adalah …",
+    "options": [
+      "COUNT(*) tanpa GROUP BY",
+      "LIMIT 0",
+      "NOT EXISTS dengan korelasi permohonan.unit_id = unit.id",
+      "ORDER BY nama saja",
+      "INNER JOIN tanpa filter"
+    ],
+    "answer": "C",
+    "explanation": "NOT EXISTS menguji ketiadaan baris pasangan. INNER JOIN justru memerlukan pasangan; urutan dan limit tidak menentukan relasi yang tidak ada.",
+    "references": "L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Integrasi data",
+    "difficulty": "Menengah",
+    "question": "ETL diminta menggabungkan data dengan kode unit berbeda antar sumber. Tahap desain yang diperlukan adalah …",
+    "options": [
+      "Pemetaan kode sumber ke referensi tujuan dan aturan penanganan nilai tidak cocok",
+      "Menganggap semua angka yang sama berarti unit yang sama",
+      "Menunda definisi data sampai laporan diterbitkan",
+      "Menggabungkan berdasarkan urutan baris saja",
+      "Menghapus seluruh baris tidak cocok tanpa catatan"
+    ],
+    "answer": "A",
+    "explanation": "Mapping mempertahankan hubungan makna antar sumber. Nilai tidak cocok perlu ditangani dan dicatat; kecocokan format atau posisi baris tidak menjamin arti yang sama.",
+    "references": "L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Data lineage",
+    "difficulty": "Menengah",
+    "question": "Auditor menanyakan asal angka dalam dashboard dan transformasi yang membentuknya. Dokumentasi paling relevan adalah …",
+    "options": [
+      "Versi browser auditor",
+      "Jumlah pengguna dashboard saja",
+      "Daftar warna grafik",
+      "Nama file logo",
+      "Lineage dari sumber, transformasi, hingga indikator hasil"
+    ],
+    "answer": "E",
+    "explanation": "Lineage mendukung penelusuran perhitungan dan koreksi sumber. Metadata tampilan tidak menjelaskan dari mana angka berasal atau bagaimana diolah.",
+    "references": "L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Data warehouse",
+    "difficulty": "Menengah",
+    "question": "Tabel fakta penjualan didefinisikan satu baris per item transaksi. Apa yang harus dijaga saat menambah dimensi?",
+    "options": [
+      "Semua ukuran dijumlahkan tanpa memeriksa satuan",
+      "Grain fakta tetap jelas agar ukuran tidak dihitung berulang",
+      "ID transaksi harus dihapus agar hemat ruang",
+      "Semua dimensi harus disimpan sebagai gambar",
+      "Setiap join harus memperbanyak jumlah fakta"
+    ],
+    "answer": "B",
+    "explanation": "Grain menjadi dasar interpretasi ukuran dan hubungan dimensi. Join yang memperbanyak baris dapat menggandakan nilai, sehingga perlu validasi kardinalitas dan agregasi.",
+    "references": "L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Slowly changing dimension",
+    "difficulty": "Analitis",
+    "question": "Laporan perlu mempertahankan nama wilayah yang berlaku pada saat transaksi, sekaligus menyimpan perubahan berikutnya. Model yang mendukung adalah …",
+    "options": [
+      "Versi dimensi dengan masa berlaku dan referensi yang tepat dari fakta",
+      "Selalu menimpa seluruh sejarah dengan nilai terbaru",
+      "Menggabungkan semua versi tanpa tanggal",
+      "Menyimpan nama hanya pada memori browser",
+      "Menghapus setiap transaksi saat nama berubah"
+    ],
+    "answer": "A",
+    "explanation": "Versi dan interval berlaku memungkinkan analisis historis. Menimpa nilai mengubah interpretasi masa lalu; penerapannya tetap harus mencegah interval tumpang tindih yang tidak diinginkan.",
+    "references": "L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Kualitas data",
+    "difficulty": "Menengah",
+    "question": "Seluruh nomor telepon terisi tetapi banyak yang tidak sesuai format yang disepakati. Dimensi mutu yang paling langsung bermasalah adalah …",
+    "options": [
+      "Validitas",
+      "Keunikan primary key saja",
+      "Ketersediaan server saja",
+      "Kelengkapan saja",
+      "Ukuran penyimpanan"
+    ],
+    "answer": "A",
+    "explanation": "Kolom terisi menunjukkan kelengkapan, tetapi belum menunjukkan kesesuaian aturan. Validitas memeriksa format atau domain; format benar pun belum membuktikan nomor itu milik orang yang tepat.",
+    "references": "L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Rekonsiliasi migrasi",
+    "difficulty": "Menengah",
+    "question": "Jumlah baris sebelum dan sesudah migrasi sama. Kesimpulan yang tepat adalah …",
+    "options": [
+      "Tidak perlu memeriksa total nominal",
+      "Migrasi pasti benar seluruhnya",
+      "Pemeriksaan jumlah lolos, tetapi nilai, relasi, dan kelengkapan aturan tetap perlu diverifikasi",
+      "Semua duplikasi pasti hilang",
+      "Semua foreign key pasti valid"
+    ],
+    "answer": "C",
+    "explanation": "Jumlah sama dapat menyembunyikan perubahan nilai, kehilangan baris yang diganti duplikat, atau kerusakan relasi. Rekonsiliasi perlu metrik yang sesuai dengan data serta aturan bisnis.",
+    "references": "L16, L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Read Committed PostgreSQL",
+    "difficulty": "Analitis",
+    "question": "Pada PostgreSQL Read Committed, dua SELECT berurutan dalam transaksi dapat melihat data berbeda jika transaksi lain mengomit perubahan. Penjelasannya adalah …",
+    "options": [
+      "Seluruh transaksi wajib memakai satu snapshot tetap",
+      "Read Committed selalu membaca perubahan belum COMMIT",
+      "SELECT kedua selalu gagal",
+      "COMMIT transaksi lain tidak pernah terlihat",
+      "Setiap pernyataan membaca snapshot yang relevan pada awal pernyataan tersebut"
+    ],
+    "answer": "E",
+    "explanation": "Read Committed tidak menjamin hasil antarpernyataan tetap sama. Ini berbeda dari dirty read; perubahan transaksi lain yang sudah COMMIT dapat terlihat pada pernyataan berikutnya.",
+    "references": "N02",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Serialization retry",
+    "difficulty": "Analitis",
+    "question": "Transaksi PostgreSQL Serializable gagal dengan serialization failure. Strategi aplikasi yang sesuai adalah …",
+    "options": [
+      "Mematikan constraint database",
+      "Menganggap hasil sudah pasti COMMIT",
+      "Membatalkan dan mengulang keseluruhan transaksi secara terkontrol bila aman",
+      "Mengulang hanya pernyataan terakhir tanpa konteks",
+      "Mengabaikan error dan melapor sukses"
+    ],
+    "answer": "C",
+    "explanation": "Kegagalan serialisasi berarti transaksi perlu dievaluasi ulang dengan pembacaan dan keputusan bisnisnya. Retry memerlukan batas, penanganan efek eksternal, dan idempotensi agar tidak menimbulkan duplikasi.",
+    "references": "N02",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Lost update",
+    "difficulty": "Analitis",
+    "question": "Dua proses membaca stok 10 lalu masing-masing menulis 9. Hasil akhir 9 padahal dua pengurangan semestinya menjadi 8. Jenis masalahnya adalah …",
+    "options": [
+      "Kompresi tanpa kehilangan",
+      "Normalisasi berlebihan",
+      "Pemetaan metadata",
+      "LEFT JOIN tanpa pasangan",
+      "Lost update akibat pola baca lalu tulis tanpa pengendalian konkurensi"
+    ],
+    "answer": "E",
+    "explanation": "Satu penulisan menimpa hasil yang lain. Gunakan perubahan atomik atau mekanisme konkurensi yang sesuai; menambah kapasitas server tidak memperbaiki pola pembaruan.",
+    "references": "L16, N02",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Deadlock",
+    "difficulty": "Menengah",
+    "question": "Dua transaksi mengunci baris A dan B dengan urutan terbalik. Pencegahan pola deadlock yang umum adalah …",
+    "options": [
+      "Mengakses objek bersama dalam urutan konsisten dan menjaga transaksi singkat",
+      "Mengunci seluruh database untuk semua permintaan",
+      "Menambah waktu tunggu tanpa memperbaiki urutan",
+      "Menghapus seluruh indeks secara otomatis",
+      "Menonaktifkan semua transaksi"
+    ],
+    "answer": "A",
+    "explanation": "Urutan konsisten mengurangi siklus tunggu. Waktu tunggu hanya mengubah lamanya gejala; aplikasi tetap perlu menangani transaksi yang dibatalkan karena deadlock.",
+    "references": "L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "EXPLAIN ANALYZE",
+    "difficulty": "Analitis",
+    "question": "Perbedaan penting EXPLAIN ANALYZE dibanding EXPLAIN biasa pada PostgreSQL adalah …",
+    "options": [
+      "Keduanya selalu tidak mengeksekusi pernyataan",
+      "ANALYZE benar-benar menjalankan pernyataan untuk memperoleh statistik aktual",
+      "EXPLAIN biasa selalu menghapus tabel",
+      "ANALYZE menjamin tidak ada efek samping penulisan",
+      "ANALYZE hanya mengubah warna output"
+    ],
+    "answer": "B",
+    "explanation": "Statistik aktual memerlukan eksekusi. Jika pernyataannya menulis, pertimbangkan efeknya dan gunakan lingkungan/prosedur yang aman; jangan menjalankan sembarang operasi produksi untuk diagnosis.",
+    "references": "N03",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Rencana query",
+    "difficulty": "Menengah",
+    "question": "EXPLAIN memilih sequential scan pada tabel kecil. Kesimpulan paling tepat adalah …",
+    "options": [
+      "SQL harus diganti bahasa lain",
+      "Seluruh query harus dipaksa index scan",
+      "Indeks pasti rusak",
+      "Bisa wajar; nilai biaya dan ukuran data sebelum memaksa indeks",
+      "Database pasti tidak mendukung indeks"
+    ],
+    "answer": "D",
+    "explanation": "Pemindaian penuh dapat lebih murah untuk tabel kecil atau seleksi besar. Rencana perlu dinilai dengan ukuran, statistik, serta waktu aktual, bukan aturan bahwa setiap query harus memakai indeks.",
+    "references": "N03",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Pagination",
+    "difficulty": "Menengah",
+    "question": "Laporan halaman berikutnya dapat berisi baris ganda ketika data baru masuk. Langkah desain penting adalah …",
+    "options": [
+      "Memakai urutan acak untuk semua halaman",
+      "Menghapus ORDER BY agar cepat",
+      "Menganggap LIMIT selalu memberi urutan stabil",
+      "Memakai urutan deterministik dan strategi pagination yang sesuai perubahan data",
+      "Menaikkan ukuran font"
+    ],
+    "answer": "D",
+    "explanation": "Tanpa urutan stabil, batas halaman tidak dapat diandalkan. Pada data berubah, keyset atau snapshot dapat membantu sesuai kebutuhan; OFFSET saja tidak menjamin konsistensi antarpermintaan.",
+    "references": "L16, L20",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "SQL dump",
+    "difficulty": "Menengah",
+    "question": "pg_dump satu database selesai. Hal yang masih perlu diperiksa dalam rencana pemulihan adalah …",
+    "options": [
+      "Dump otomatis membuktikan RTO tercapai",
+      "Restore tidak memerlukan pengujian",
+      "Peran global, konfigurasi, dependensi, dan langkah restore yang mungkin di luar dump tersebut",
+      "Semua akun cluster pasti ikut di satu dump database",
+      "File dump tidak perlu dilindungi"
+    ],
+    "answer": "C",
+    "explanation": "Dump database bukan salinan seluruh lingkungan. Objek global dan konfigurasi dapat memerlukan langkah lain; pemulihan harus diuji terhadap kebutuhan layanan.",
+    "references": "N04",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Retensi data",
+    "difficulty": "Menengah",
+    "question": "Data pribadi tidak lagi diperlukan untuk tujuan layanan, tetapi ada kewajiban retensi yang belum diperiksa. Keputusan yang tepat adalah …",
+    "options": [
+      "Membagikan data ke vendor agar tak perlu disimpan",
+      "Menghapus semua data langsung tanpa pemeriksaan",
+      "Menyimpan selamanya karena disk murah",
+      "Menetapkan tindakan berdasarkan tujuan, kewajiban retensi, otorisasi, dan kebijakan yang berlaku",
+      "Menghapus audit trail sebagai satu-satunya langkah"
+    ],
+    "answer": "D",
+    "explanation": "Retensi dan penghapusan memerlukan dasar serta kewenangan. Minimisasi tidak berarti mengabaikan kewajiban penyimpanan; penyimpanan tanpa batas juga bukan pilihan otomatis.",
+    "references": "L16, L18",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Deduplication",
+    "difficulty": "Menengah",
+    "question": "Dua pemohon memiliki nama sama, tetapi identitas resmi berbeda. Aturan deduplikasi terbaik adalah …",
+    "options": [
+      "Menentukan kunci dan kriteria identitas yang disepakati sebelum menggabungkan",
+      "Memilih data yang terakhir dibuka",
+      "Menyamakan semua identitas berbeda",
+      "Selalu menggabungkan berdasarkan nama sama",
+      "Menghapus salah satu secara acak"
+    ],
+    "answer": "A",
+    "explanation": "Nama bukan pengenal unik yang andal. Deduplikasi perlu aturan, bukti, penanganan pengecualian, dan jejak keputusan agar tidak mencampur orang berbeda.",
+    "references": "L16",
+    "origin": "Orisinal tambahan"
+  },
+  {
+    "topic": "Idempotensi impor",
+    "difficulty": "Menengah",
+    "question": "Berkas transaksi dapat dikirim ulang. Agar satu transaksi bisnis tidak dimasukkan dua kali, kontrol paling tepat adalah …",
+    "options": [
+      "Menonaktifkan unique constraint agar cepat",
+      "Mengandalkan operator mengingat semua file",
+      "Identitas bisnis unik dan proses impor idempoten dengan pencatatan hasil",
+      "Menghapus seluruh isi tabel sebelum setiap impor",
+      "Mengganti nama file setiap retry"
+    ],
+    "answer": "C",
+    "explanation": "Nama file bukan identitas transaksi yang cukup. Constraint dan proses yang mengenali input berulang melindungi dari retry maupun pengiriman yang memakai nama berbeda.",
+    "references": "L16, L20",
+    "origin": "Orisinal tambahan"
+  }
+]
