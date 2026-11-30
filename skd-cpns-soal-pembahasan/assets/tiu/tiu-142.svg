@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="650" viewBox="0 0 800 650" role="img" aria-labelledby="title desc">
+<title id="title">TIU-142: Penalaran matriks</title>
+<desc id="desc">Kisi 3 kali 3 dengan simbol arrow. Pola soal di atas dan pilihan A sampai E di bawah; transkripsi ada pada halaman soal.</desc>
+<rect width="800" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#172033">
+<text x="255" y="30" text-anchor="middle" font-size="16">1,1</text>
+<rect x="210" y="40" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M240,40v90 M210,70h90" stroke="#c7cdd6" fill="none"/>
+<path d="M270,40v90 M210,100h90" stroke="#c7cdd6" fill="none"/>
+<path d="M225 65 V51.0 M218.5 51.0 L225 45 L231.5 51.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M255 65 V51.0 M248.5 51.0 L255 45 L261.5 51.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285 95 V81.0 M278.5 81.0 L285 75 L291.5 81.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M225 125 V111.0 M218.5 111.0 L225 105 L231.5 111.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="395" y="30" text-anchor="middle" font-size="16">1,2</text>
+<rect x="350" y="40" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M380,40v90 M350,70h90" stroke="#c7cdd6" fill="none"/>
+<path d="M410,40v90 M350,100h90" stroke="#c7cdd6" fill="none"/>
+<path d="M425 95 V81.0 M418.5 81.0 L425 75 L431.5 81.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M365 125 V111.0 M358.5 111.0 L365 105 L371.5 111.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M395 125 V111.0 M388.5 111.0 L395 105 L401.5 111.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M425 125 V111.0 M418.5 111.0 L425 105 L431.5 111.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="535" y="30" text-anchor="middle" font-size="16">1,3</text>
+<rect x="490" y="40" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M520,40v90 M490,70h90" stroke="#c7cdd6" fill="none"/>
+<path d="M550,40v90 M490,100h90" stroke="#c7cdd6" fill="none"/>
+<path d="M505 65 V51.0 M498.5 51.0 L505 45 L511.5 51.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M535 65 V51.0 M528.5 51.0 L535 45 L541.5 51.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="255" y="165" text-anchor="middle" font-size="16">2,1</text>
+<rect x="210" y="175" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M240,175v90 M210,205h90" stroke="#c7cdd6" fill="none"/>
+<path d="M270,175v90 M210,235h90" stroke="#c7cdd6" fill="none"/>
+<path d="M225 230 V216.0 M218.5 216.0 L225 210 L231.5 216.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285 230 V216.0 M278.5 216.0 L285 210 L291.5 216.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M225 260 V246.0 M218.5 246.0 L225 240 L231.5 246.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285 260 V246.0 M278.5 246.0 L285 240 L291.5 246.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="395" y="165" text-anchor="middle" font-size="16">2,2</text>
+<rect x="350" y="175" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M380,175v90 M350,205h90" stroke="#c7cdd6" fill="none"/>
+<path d="M410,175v90 M350,235h90" stroke="#c7cdd6" fill="none"/>
+<path d="M425 200 V186.0 M418.5 186.0 L425 180 L431.5 186.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M365 260 V246.0 M358.5 246.0 L365 240 L371.5 246.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M395 260 V246.0 M388.5 246.0 L395 240 L401.5 246.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M425 260 V246.0 M418.5 246.0 L425 240 L431.5 246.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="535" y="165" text-anchor="middle" font-size="16">2,3</text>
+<rect x="490" y="175" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M520,175v90 M490,205h90" stroke="#c7cdd6" fill="none"/>
+<path d="M550,175v90 M490,235h90" stroke="#c7cdd6" fill="none"/>
+<path d="M505 230 V216.0 M498.5 216.0 L505 210 L511.5 216.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M565 230 V216.0 M558.5 216.0 L565 210 L571.5 216.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="255" y="300" text-anchor="middle" font-size="16">3,1</text>
+<rect x="210" y="310" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M240,310v90 M210,340h90" stroke="#c7cdd6" fill="none"/>
+<path d="M270,310v90 M210,370h90" stroke="#c7cdd6" fill="none"/>
+<path d="M255 335 V321.0 M248.5 321.0 L255 315 L261.5 321.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285 335 V321.0 M278.5 321.0 L285 315 L291.5 321.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M285 365 V351.0 M278.5 351.0 L285 345 L291.5 351.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M255 395 V381.0 M248.5 381.0 L255 375 L261.5 381.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="395" y="300" text-anchor="middle" font-size="16">3,2</text>
+<rect x="350" y="310" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M380,310v90 M350,340h90" stroke="#c7cdd6" fill="none"/>
+<path d="M410,310v90 M350,370h90" stroke="#c7cdd6" fill="none"/>
+<path d="M365 335 V321.0 M358.5 321.0 L365 315 L371.5 321.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M425 335 V321.0 M418.5 321.0 L425 315 L431.5 321.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M425 365 V351.0 M418.5 351.0 L425 345 L431.5 351.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M365 395 V381.0 M358.5 381.0 L365 375 L371.5 381.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="535" y="300" text-anchor="middle" font-size="16">3,3</text>
+<rect x="490" y="310" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M520,310v90 M490,340h90" stroke="#c7cdd6" fill="none"/>
+<path d="M550,310v90 M490,370h90" stroke="#c7cdd6" fill="none"/>
+<text x="535" y="371" text-anchor="middle" font-size="45">?</text>
+<text x="30" y="480" font-size="17">Pilihan jawaban</text>
+<text x="90" y="505" text-anchor="middle" font-size="16">A</text>
+<rect x="45" y="515" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M75,515v90 M45,545h90" stroke="#c7cdd6" fill="none"/>
+<path d="M105,515v90 M45,575h90" stroke="#c7cdd6" fill="none"/>
+<path d="M90 540 V526.0 M83.5 526.0 L90 520 L96.5 526.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M90 600 V586.0 M83.5 586.0 L90 580 L96.5 586.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="240" y="505" text-anchor="middle" font-size="16">B</text>
+<rect x="195" y="515" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M225,515v90 M195,545h90" stroke="#c7cdd6" fill="none"/>
+<path d="M255,515v90 M195,575h90" stroke="#c7cdd6" fill="none"/>
+<path d="M210 540 V526.0 M203.5 526.0 L210 520 L216.5 526.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 540 V526.0 M263.5 526.0 L270 520 L276.5 526.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210 570 V556.0 M203.5 556.0 L210 550 L216.5 556.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M240 570 V556.0 M233.5 556.0 L240 550 L246.5 556.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 570 V556.0 M263.5 556.0 L270 550 L276.5 556.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M210 600 V586.0 M203.5 586.0 L210 580 L216.5 586.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M270 600 V586.0 M263.5 586.0 L270 580 L276.5 586.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="390" y="505" text-anchor="middle" font-size="16">C</text>
+<rect x="345" y="515" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M375,515v90 M345,545h90" stroke="#c7cdd6" fill="none"/>
+<path d="M405,515v90 M345,575h90" stroke="#c7cdd6" fill="none"/>
+<path d="M360 570 V556.0 M353.5 556.0 L360 550 L366.5 556.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420 570 V556.0 M413.5 556.0 L420 550 L426.5 556.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="540" y="505" text-anchor="middle" font-size="16">D</text>
+<rect x="495" y="515" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M525,515v90 M495,545h90" stroke="#c7cdd6" fill="none"/>
+<path d="M555,515v90 M495,575h90" stroke="#c7cdd6" fill="none"/>
+<path d="M570 540 V526.0 M563.5 526.0 L570 520 L576.5 526.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M510 600 V586.0 M503.5 586.0 L510 580 L516.5 586.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="690" y="505" text-anchor="middle" font-size="16">E</text>
+<rect x="645" y="515" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M675,515v90 M645,545h90" stroke="#c7cdd6" fill="none"/>
+<path d="M705,515v90 M645,575h90" stroke="#c7cdd6" fill="none"/>
+<path d="M720 540 V526.0 M713.5 526.0 L720 520 L726.5 526.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M720 600 V586.0 M713.5 586.0 L720 580 L726.5 586.0" fill="none" stroke="#172033" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

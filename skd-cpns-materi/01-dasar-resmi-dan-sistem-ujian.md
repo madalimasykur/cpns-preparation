@@ -42,3 +42,5 @@ Contoh: nilai 100/75/200 menghasilkan total 375, tetapi TIU belum memenuhi batas
 Sejarah, rumus, skenario kerja, dan strategi dalam paket merupakan penjelasan pendukung. Peraturan seleksi tidak menetapkan persentase kemunculan setiap subtopik; paket ini juga tidak memprediksinya. Ketentuan penggunaan nilai periode sebelumnya tersedia pada F.6–7 dan perlu dibaca bila relevan, terpisah dari program belajar ini.
 
 [Daftar isi](README.md) · [Peta materi](02-peta-materi.md)
+
+Untuk simulasi integrasi SKD–SKB, aturan nilai sama, serta tes tambahan, baca [perhitungan nilai](../peraturan-cpns/03-perhitungan-nilai.md) dan [unduh PDF keputusan PANRB](https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf).

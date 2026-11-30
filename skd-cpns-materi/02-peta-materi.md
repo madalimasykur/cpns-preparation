@@ -42,3 +42,7 @@ Bahan 2024 kerap menonjolkan analogi verbal dan ketidaksamaan figural. Acuan 202
 Seluruh subkompetensi di atas memiliki contoh atau latihan pada [folder soal](../skd-cpns-soal-pembahasan/README.md). Jumlah latihannya bukan distribusi resmi ujian.
 
 [Daftar isi](README.md)
+
+## Pendalaman sejarah dan ketatanegaraan
+
+Bab [14](14-twk-lembaga-negara.md), [15](15-twk-sejarah-indonesia.md), [16](16-twk-presiden-dan-pemerintahan.md), dan [17](17-twk-rangkuman-prioritas.md) memperluas fondasi TWK untuk lembaga, sejarah, kepemimpinan, dan penerapan nilai. Bab tambahan ini bukan kelompok subtes atau kuota soal baru.

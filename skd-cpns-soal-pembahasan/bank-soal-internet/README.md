@@ -12,4 +12,8 @@ Jumlah paket per kategori: TWK tiga, TIU tiga, TKP lima; setiap berkas maksimal 
 
 Baca [sumber dan catatan kurasi](CATATAN-KURASI.md) untuk perubahan, soal yang disisihkan, batas validasi, dan perbedaan cakupan lama/2026. Bobot TKP bukan bobot resmi BKN.
 
-[Materi lengkap](../../skd-cpns-materi/README.md) · [Latihan dasar 63 soal](../README.md) · [PDF unduhan](../../skd-cpns-referensi-pdf/README.md)
+[Materi lengkap](../../skd-cpns-materi/README.md) · [Latihan lokal 250 soal](../README.md) · [PDF unduhan](../../skd-cpns-referensi-pdf/README.md)
+
+## Paket tryout utuh
+
+[Seluruh 10 paket JalurASN — 1.100 entri](../tryout-jalurasn/README.md) tersedia terpisah dengan opsi dan pembahasan asli serta lisensi MIT. Bank 500 di halaman ini adalah pilihan dari paket 01–05; jangan menjumlahkan keduanya sebagai soal baru. Paket 06–10 belum dikurasi substantif seluruhnya.

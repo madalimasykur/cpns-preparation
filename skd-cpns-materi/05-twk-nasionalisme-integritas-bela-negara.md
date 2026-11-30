@@ -54,3 +54,5 @@ Tentukan apakah yang diuji kepentingan bersama, kejujuran, kesediaan bertindak, 
 **Uji diri:** Mengapa melaporkan kesalahan dapat menjaga nama baik lembaga? Mengapa kesetiaan kepada negara tidak identik dengan menyetujui setiap tindakan atasan? Jawaban yang kuat menjelaskan hubungan nilai, aturan, dan akibat.
 
 [Daftar isi](README.md) · [Soal TWK](../skd-cpns-soal-pembahasan/01-soal-twk.md)
+
+Pendalaman: [sejarah Indonesia dari masa ke masa](15-twk-sejarah-indonesia.md), [presiden dan perkembangan pemerintahan](16-twk-presiden-dan-pemerintahan.md), serta [katalog PDF sejarah/UUD](dokumen-belajar/README.md).

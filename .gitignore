@@ -2,6 +2,12 @@
 .aws/
 .codex/
 
+# PDFs are local reading/build artifacts; keep source material in Markdown.
+*.pdf
+
+# Generated LaTeX build intermediates.
+.build/
+
 .DS_Store
 *~
 *.swp

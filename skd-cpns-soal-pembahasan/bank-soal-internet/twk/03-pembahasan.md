@@ -2,15 +2,23 @@
 
 [Soal](03-soal.md) · [Daftar kategori](README.md)
 
-Pembahasan berasal dari sumber dengan penyempurnaan yang dicatat. Bobot TKP adalah bobot latihan pihak ketiga/editorial, bukan bobot resmi BKN.
+Satu jawaban benar; benar 5, salah/kosong 0. Pembahasan mengacu pada opsi lokal yang ditampilkan.
 
 ## Kunci ringkas
 
-NET-TWK-101: A · NET-TWK-102: A · NET-TWK-103: C · NET-TWK-104: E · NET-TWK-105: B · NET-TWK-106: E · NET-TWK-107: D · NET-TWK-108: D · NET-TWK-109: B · NET-TWK-110: C · NET-TWK-111: C · NET-TWK-112: C · NET-TWK-113: E · NET-TWK-114: A · NET-TWK-115: B · NET-TWK-116: D · NET-TWK-117: A · NET-TWK-118: E · NET-TWK-119: E · NET-TWK-120: D · NET-TWK-121: C · NET-TWK-122: C · NET-TWK-123: C · NET-TWK-124: A · NET-TWK-125: C · NET-TWK-126: C · NET-TWK-127: E · NET-TWK-128: A · NET-TWK-129: B · NET-TWK-130: D · NET-TWK-131: C · NET-TWK-132: A · NET-TWK-133: D · NET-TWK-134: B · NET-TWK-135: D · NET-TWK-136: E · NET-TWK-137: A · NET-TWK-138: B · NET-TWK-139: D · NET-TWK-140: B · NET-TWK-141: B · NET-TWK-142: E · NET-TWK-143: C · NET-TWK-144: D · NET-TWK-145: E · NET-TWK-146: C · NET-TWK-147: B · NET-TWK-148: E
+NET-TWK-101: A · NET-TWK-102: A · NET-TWK-103: C · NET-TWK-104: E · NET-TWK-105: B · NET-TWK-106: E · NET-TWK-107: D · NET-TWK-108: D · NET-TWK-109: B · NET-TWK-110: C
+
+NET-TWK-111: C · NET-TWK-112: C · NET-TWK-113: E · NET-TWK-114: A · NET-TWK-115: B · NET-TWK-116: D · NET-TWK-117: A · NET-TWK-118: E · NET-TWK-119: E · NET-TWK-120: D
+
+NET-TWK-121: C · NET-TWK-122: C · NET-TWK-123: C · NET-TWK-124: A · NET-TWK-125: C · NET-TWK-126: C · NET-TWK-127: E · NET-TWK-128: A · NET-TWK-129: B · NET-TWK-130: D
+
+NET-TWK-131: C · NET-TWK-132: A · NET-TWK-133: D · NET-TWK-134: B · NET-TWK-135: D · NET-TWK-136: E · NET-TWK-137: A · NET-TWK-138: B · NET-TWK-139: D · NET-TWK-140: B
+
+NET-TWK-141: B · NET-TWK-142: E · NET-TWK-143: C · NET-TWK-144: D · NET-TWK-145: E · NET-TWK-146: C · NET-TWK-147: B · NET-TWK-148: E
 
 ## NET-TWK-101 — A
 
-**Submateri sumber:** Nasionalisme. **ID sumber:** P4-TWK-12.
+**Materi:** Nasionalisme. **Submateri sumber:** Nasionalisme. **ID sumber:** P4-TWK-12.
 
 Sikap selektif berarti menilai berdasarkan nilai dasar bangsa, bukan menerima atau menolak secara membabi buta. Pendampingan diperlukan agar penyaringan itu benar-benar terjadi.
 
@@ -18,7 +26,7 @@ Sikap selektif berarti menilai berdasarkan nilai dasar bangsa, bukan menerima at
 
 ## NET-TWK-102 — A
 
-**Submateri sumber:** Bela Negara. **ID sumber:** P4-TWK-13.
+**Materi:** Bela Negara. **Submateri sumber:** Bela Negara. **ID sumber:** P4-TWK-13.
 
 Nilai kebangsaan paling melekat ketika ditanamkan lewat praktik keseharian, bukan lewat hafalan atau sanksi. Guru berperan sebagai pembentuk karakter melalui proses belajar itu sendiri.
 
@@ -26,7 +34,7 @@ Nilai kebangsaan paling melekat ketika ditanamkan lewat praktik keseharian, buka
 
 ## NET-TWK-103 — C
 
-**Submateri sumber:** Bela Negara. **ID sumber:** P4-TWK-14.
+**Materi:** Bela Negara. **Submateri sumber:** Bela Negara. **ID sumber:** P4-TWK-14.
 
 Akar disintegrasi umumnya berupa rasa ketidakadilan dan ketertinggalan. Pendekatan kesejahteraan dan dialog menyentuh akar tersebut, sedangkan pendekatan keamanan semata hanya menunda persoalan.
 
@@ -34,7 +42,7 @@ Akar disintegrasi umumnya berupa rasa ketidakadilan dan ketertinggalan. Pendekat
 
 ## NET-TWK-104 — E
 
-**Submateri sumber:** Bela Negara. **ID sumber:** P4-TWK-15.
+**Materi:** Bela Negara. **Submateri sumber:** Bela Negara. **ID sumber:** P4-TWK-15.
 
 Ancaman militer melibatkan penggunaan kekuatan bersenjata, seperti agresi, pelanggaran wilayah, spionase, dan sabotase. Contoh lain pada pilihan merupakan ancaman non-militer.
 
@@ -42,7 +50,7 @@ Ancaman militer melibatkan penggunaan kekuatan bersenjata, seperti agresi, pelan
 
 ## NET-TWK-105 — B
 
-**Submateri sumber:** Bela Negara. **ID sumber:** P4-TWK-16.
+**Materi:** Bela Negara. **Submateri sumber:** Bela Negara. **ID sumber:** P4-TWK-16.
 
 Kesiapsiagaan berarti bertindak cepat dalam kerangka koordinasi. Membantu tanpa koordinasi berisiko tumpang tindih, sedangkan menunggu perintah tertulis memperlambat penanganan.
 
@@ -50,7 +58,7 @@ Kesiapsiagaan berarti bertindak cepat dalam kerangka koordinasi. Membantu tanpa 
 
 ## NET-TWK-106 — E
 
-**Submateri sumber:** Bela Negara. **ID sumber:** P4-TWK-17.
+**Materi:** Bela Negara. **Submateri sumber:** Bela Negara. **ID sumber:** P4-TWK-17.
 
 Kesadaran hukum berbeda dengan kepatuhan karena takut sanksi. Ukurannya adalah ketaatan yang tetap terjaga ketika tidak ada pengawasan.
 
@@ -58,7 +66,7 @@ Kesadaran hukum berbeda dengan kepatuhan karena takut sanksi. Ukurannya adalah k
 
 ## NET-TWK-107 — D
 
-**Submateri sumber:** Integritas. **ID sumber:** P4-TWK-18.
+**Materi:** Integritas. **Submateri sumber:** Integritas. **ID sumber:** P4-TWK-18.
 
 Spesifikasi yang mengarah pada satu penyedia melanggar prinsip persaingan sehat dalam pengadaan. Menolak disertai penjelasan dasar aturannya adalah sikap yang tepat dan melindungi Anda secara hukum.
 
@@ -66,17 +74,15 @@ Spesifikasi yang mengarah pada satu penyedia melanggar prinsip persaingan sehat 
 
 ## NET-TWK-108 — D
 
-**Submateri sumber:** Integritas. **ID sumber:** P4-TWK-19.
+**Materi:** Integritas. **Submateri sumber:** Integritas. **ID sumber:** P4-TWK-19.
 
 Pilihan D menggambarkan penyalahgunaan kewenangan dengan keuntungan pribadi/golongan dan kerugian keuangan negara. Pertanyaan ini merupakan contoh pola perbuatan, bukan definisi lengkap semua tindak pidana korupsi. Bentuk korupsi lain, misalnya suap, tidak selalu mensyaratkan pembuktian kerugian keuangan negara. Kesalahan administrasi saja tidak otomatis membuktikan seluruh unsur pidana.
-
-**Catatan editorial:** Ada penyempurnaan editorial pada pertanyaan atau pembahasan; lihat catatan kurasi.
 
 [Sumber daring](https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-04.json) · [Kembali ke soal](03-soal.md#net-twk-108)
 
 ## NET-TWK-109 — B
 
-**Submateri sumber:** Integritas. **ID sumber:** P4-TWK-20.
+**Materi:** Integritas. **Submateri sumber:** Integritas. **ID sumber:** P4-TWK-20.
 
 Pemalsuan dokumen adalah pelanggaran serius yang harus ditangani melalui mekanisme resmi agar dapat diproses secara sah. Menyebarkannya di luar jalur resmi justru dapat menggagalkan penanganannya.
 
@@ -84,7 +90,7 @@ Pemalsuan dokumen adalah pelanggaran serius yang harus ditangani melalui mekanis
 
 ## NET-TWK-110 — C
 
-**Submateri sumber:** Integritas. **ID sumber:** P4-TWK-21.
+**Materi:** Integritas. **Submateri sumber:** Integritas. **ID sumber:** P4-TWK-21.
 
 Keadilan bukan sekadar perlakuan seragam. Aturan pelayanan publik justru mengamanatkan kemudahan tertentu bagi kelompok rentan seperti lansia, ibu hamil, dan penyandang disabilitas.
 
@@ -92,7 +98,7 @@ Keadilan bukan sekadar perlakuan seragam. Aturan pelayanan publik justru mengama
 
 ## NET-TWK-111 — C
 
-**Submateri sumber:** Integritas. **ID sumber:** P4-TWK-22.
+**Materi:** Integritas. **Submateri sumber:** Integritas. **ID sumber:** P4-TWK-22.
 
 Menolak imbalan yang berkaitan dengan jabatan menunjukkan keselarasan antara nilai yang dianut dan tindakan nyata, yang merupakan inti dari integritas.
 
@@ -100,7 +106,7 @@ Menolak imbalan yang berkaitan dengan jabatan menunjukkan keselarasan antara nil
 
 ## NET-TWK-112 — C
 
-**Submateri sumber:** Integritas. **ID sumber:** P4-TWK-23.
+**Materi:** Integritas. **Submateri sumber:** Integritas. **ID sumber:** P4-TWK-23.
 
 Benturan kepentingan tidak selalu berbentuk uang. Menilai pekerjaan kerabat menempatkan objektivitas dalam bahaya dan wajib diungkapkan meski tidak ada niat menyimpang.
 
@@ -108,7 +114,7 @@ Benturan kepentingan tidak selalu berbentuk uang. Menilai pekerjaan kerabat mene
 
 ## NET-TWK-113 — E
 
-**Submateri sumber:** Sejarah Kebangsaan. **ID sumber:** P4-TWK-24.
+**Materi:** Sejarah Kebangsaan. **Submateri sumber:** Sejarah Kebangsaan. **ID sumber:** P4-TWK-24.
 
 Golongan muda mendesak proklamasi segera dilaksanakan tanpa menunggu keputusan Jepang, sedangkan golongan tua menghendaki kehati-hatian. Perbedaan ini berujung pada dibawanya Soekarno dan Hatta ke Rengasdengklok.
 
@@ -116,7 +122,7 @@ Golongan muda mendesak proklamasi segera dilaksanakan tanpa menunggu keputusan J
 
 ## NET-TWK-114 — A
 
-**Submateri sumber:** Sejarah Kebangsaan. **ID sumber:** P4-TWK-25.
+**Materi:** Sejarah Kebangsaan. **Submateri sumber:** Sejarah Kebangsaan. **ID sumber:** P4-TWK-25.
 
 KAA 1955 menghasilkan Dasasila Bandung yang memuat sepuluh prinsip hubungan antarbangsa. Gerakan Non-Blok baru resmi berdiri pada 1961 di Beograd dengan semangat yang berakar dari KAA.
 
@@ -124,7 +130,7 @@ KAA 1955 menghasilkan Dasasila Bandung yang memuat sepuluh prinsip hubungan anta
 
 ## NET-TWK-115 — B
 
-**Submateri sumber:** Bahasa Indonesia. **ID sumber:** P4-TWK-26.
+**Materi:** Bahasa Indonesia. **Submateri sumber:** Bahasa Indonesia. **ID sumber:** P4-TWK-26.
 
 Bentuk baku menurut KBBI adalah manajemen dan kuitansi. Bentuk menejemen, managemen, dan kwitansi tidak baku meskipun lazim dipakai.
 
@@ -132,7 +138,7 @@ Bentuk baku menurut KBBI adalah manajemen dan kuitansi. Bentuk menejemen, manage
 
 ## NET-TWK-116 — D
 
-**Submateri sumber:** Bahasa Indonesia. **ID sumber:** P4-TWK-27.
+**Materi:** Bahasa Indonesia. **Submateri sumber:** Bahasa Indonesia. **ID sumber:** P4-TWK-27.
 
 Yang dipersilakan seharusnya orang, bukan waktu dan tempat. Kalimat tersebut tidak logis karena waktu dan tempat tidak dapat melakukan tindakan.
 
@@ -140,7 +146,7 @@ Yang dipersilakan seharusnya orang, bukan waktu dan tempat. Kalimat tersebut tid
 
 ## NET-TWK-117 — A
 
-**Submateri sumber:** Bahasa Indonesia. **ID sumber:** P4-TWK-28.
+**Materi:** Bahasa Indonesia. **Submateri sumber:** Bahasa Indonesia. **ID sumber:** P4-TWK-28.
 
 Kalimat kedua menyebutkan penyebab, sedangkan kalimat ketiga menyebutkan akibatnya yang ditandai kata akibatnya. Hubungan antarkalimatnya adalah sebab akibat.
 
@@ -148,7 +154,7 @@ Kalimat kedua menyebutkan penyebab, sedangkan kalimat ketiga menyebutkan akibatn
 
 ## NET-TWK-118 — E
 
-**Submateri sumber:** Bahasa Indonesia. **ID sumber:** P4-TWK-29.
+**Materi:** Bahasa Indonesia. **Submateri sumber:** Bahasa Indonesia. **ID sumber:** P4-TWK-29.
 
 Dalam penulisan judul, setiap kata diawali huruf kapital kecuali kata tugas seperti di, ke, dari, dan, yang, untuk, kecuali bila berada di awal judul.
 
@@ -156,7 +162,7 @@ Dalam penulisan judul, setiap kata diawali huruf kapital kecuali kata tugas sepe
 
 ## NET-TWK-119 — E
 
-**Submateri sumber:** Bahasa Indonesia. **ID sumber:** P4-TWK-30.
+**Materi:** Bahasa Indonesia. **Submateri sumber:** Bahasa Indonesia. **ID sumber:** P4-TWK-30.
 
 Mitigasi berarti tindakan untuk mengurangi risiko dan dampak bencana, dilakukan sebelum bencana terjadi. Penanganan setelah bencana disebut tanggap darurat dan pemulihan.
 
@@ -164,7 +170,7 @@ Mitigasi berarti tindakan untuk mengurangi risiko dan dampak bencana, dilakukan 
 
 ## NET-TWK-120 — D
 
-**Submateri sumber:** Pilar Negara. **ID sumber:** P5-TWK-01.
+**Materi:** Empat konsensus — Pancasila. **Submateri sumber:** Pilar Negara. **ID sumber:** P5-TWK-01.
 
 Demokrasi Pancasila berakar pada sila keempat yang menempatkan musyawarah mufakat sebagai cara utama, dengan pemungutan suara sebagai jalan terakhir, serta menjaga hak kelompok minoritas.
 
@@ -172,7 +178,7 @@ Demokrasi Pancasila berakar pada sila keempat yang menempatkan musyawarah mufaka
 
 ## NET-TWK-121 — C
 
-**Submateri sumber:** Pilar Negara. **ID sumber:** P5-TWK-02.
+**Materi:** Empat konsensus — UUD 1945. **Submateri sumber:** Pilar Negara. **ID sumber:** P5-TWK-02.
 
 Hierarki peraturan perundang-undangan menempatkan UUD 1945 di puncak, diikuti Ketetapan MPR, undang-undang atau peraturan pemerintah pengganti undang-undang, peraturan pemerintah, peraturan presiden, lalu peraturan daerah.
 
@@ -180,7 +186,7 @@ Hierarki peraturan perundang-undangan menempatkan UUD 1945 di puncak, diikuti Ke
 
 ## NET-TWK-122 — C
 
-**Submateri sumber:** Pilar Negara. **ID sumber:** P5-TWK-03.
+**Materi:** Empat konsensus — NKRI. **Submateri sumber:** Pilar Negara. **ID sumber:** P5-TWK-03.
 
 Pasal 37 ayat (5) UUD 1945 menegaskan bahwa khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan. Ketentuan inilah yang mengunci bentuk negara secara konstitusional.
 
@@ -188,7 +194,7 @@ Pasal 37 ayat (5) UUD 1945 menegaskan bahwa khusus mengenai bentuk Negara Kesatu
 
 ## NET-TWK-123 — C
 
-**Submateri sumber:** Pilar Negara. **ID sumber:** P5-TWK-04.
+**Materi:** Empat konsensus — Pancasila. **Submateri sumber:** Pilar Negara. **ID sumber:** P5-TWK-04.
 
 Sila pertama dijabarkan dalam Pasal 29 UUD 1945 yang menjamin kemerdekaan beragama dan beribadat. Indonesia bukan negara agama, tetapi juga bukan negara sekuler yang memisahkan agama sepenuhnya.
 
@@ -196,7 +202,7 @@ Sila pertama dijabarkan dalam Pasal 29 UUD 1945 yang menjamin kemerdekaan beraga
 
 ## NET-TWK-124 — A
 
-**Submateri sumber:** Pilar Negara. **ID sumber:** P5-TWK-05.
+**Materi:** Empat konsensus — UUD 1945. **Submateri sumber:** Pilar Negara. **ID sumber:** P5-TWK-05.
 
 Pasal 20A UUD 1945 menyebutkan DPR memiliki fungsi legislasi, fungsi anggaran, dan fungsi pengawasan, serta dilengkapi hak interpelasi, angket, dan menyatakan pendapat.
 
@@ -204,7 +210,7 @@ Pasal 20A UUD 1945 menyebutkan DPR memiliki fungsi legislasi, fungsi anggaran, d
 
 ## NET-TWK-125 — C
 
-**Submateri sumber:** Pilar Negara. **ID sumber:** P5-TWK-06.
+**Materi:** Empat konsensus — Bhinneka Tunggal Ika. **Submateri sumber:** Pilar Negara. **ID sumber:** P5-TWK-06.
 
 Semboyan Bhinneka Tunggal Ika menuntut kebijakan yang mengakui keberagaman sekaligus menjaga kesatuan. Menyeragamkan atau memisahkan sepenuhnya sama-sama menyimpang dari maknanya.
 
@@ -212,7 +218,7 @@ Semboyan Bhinneka Tunggal Ika menuntut kebijakan yang mengakui keberagaman sekal
 
 ## NET-TWK-126 — C
 
-**Submateri sumber:** Sejarah Kebangsaan. **ID sumber:** P5-TWK-08.
+**Materi:** Sejarah Kebangsaan. **Submateri sumber:** Sejarah Kebangsaan. **ID sumber:** P5-TWK-08.
 
 Sayuti Melik mengetik naskah proklamasi hasil tulisan tangan Soekarno dengan beberapa perubahan redaksional. Sukarni mengusulkan agar naskah ditandatangani atas nama bangsa Indonesia oleh Soekarno dan Hatta.
 
@@ -220,7 +226,7 @@ Sayuti Melik mengetik naskah proklamasi hasil tulisan tangan Soekarno dengan beb
 
 ## NET-TWK-127 — E
 
-**Submateri sumber:** Sejarah Kebangsaan. **ID sumber:** P5-TWK-09.
+**Materi:** Sejarah Kebangsaan. **Submateri sumber:** Sejarah Kebangsaan. **ID sumber:** P5-TWK-09.
 
 Konstituante hasil Pemilu 1955 tidak berhasil menyepakati undang-undang dasar baru sehingga terjadi kebuntuan politik, yang kemudian dijawab dengan Dekrit Presiden 5 Juli 1959.
 
@@ -228,7 +234,7 @@ Konstituante hasil Pemilu 1955 tidak berhasil menyepakati undang-undang dasar ba
 
 ## NET-TWK-128 — A
 
-**Submateri sumber:** Nasionalisme. **ID sumber:** P5-TWK-10.
+**Materi:** Nasionalisme. **Submateri sumber:** Nasionalisme. **ID sumber:** P5-TWK-10.
 
 Di wilayah perbatasan, kualitas pelayanan negara menjadi penentu rasa keindonesiaan warga. Kehadiran negara yang nyata jauh lebih efektif daripada sekadar simbol.
 
@@ -236,7 +242,7 @@ Di wilayah perbatasan, kualitas pelayanan negara menjadi penentu rasa keindonesi
 
 ## NET-TWK-129 — B
 
-**Submateri sumber:** Nasionalisme. **ID sumber:** P5-TWK-11.
+**Materi:** Nasionalisme. **Submateri sumber:** Nasionalisme. **ID sumber:** P5-TWK-11.
 
 Inti Sumpah Pemuda adalah menyatukan perbedaan demi tujuan bersama. Wujud masa kininya adalah kolaborasi lintas latar belakang, bukan penyeragaman atau hafalan.
 
@@ -244,7 +250,7 @@ Inti Sumpah Pemuda adalah menyatukan perbedaan demi tujuan bersama. Wujud masa k
 
 ## NET-TWK-130 — D
 
-**Submateri sumber:** Nasionalisme. **ID sumber:** P5-TWK-12.
+**Materi:** Nasionalisme. **Submateri sumber:** Nasionalisme. **ID sumber:** P5-TWK-12.
 
 Asas kekeluargaan dalam Pasal 33 diwujudkan melalui koperasi dan pemberdayaan usaha rakyat, sehingga kegiatan ekonomi tidak terpusat pada segelintir pelaku.
 
@@ -252,7 +258,7 @@ Asas kekeluargaan dalam Pasal 33 diwujudkan melalui koperasi dan pemberdayaan us
 
 ## NET-TWK-131 — C
 
-**Submateri sumber:** Nasionalisme. **ID sumber:** P5-TWK-13.
+**Materi:** Nasionalisme. **Submateri sumber:** Nasionalisme. **ID sumber:** P5-TWK-13.
 
 Penggunaan lambang negara diatur agar tetap terjaga kehormatannya. Menempatkannya di tempat layak dan tidak memakainya untuk tujuan yang merendahkan adalah wujud penghormatan yang benar.
 
@@ -260,7 +266,7 @@ Penggunaan lambang negara diatur agar tetap terjaga kehormatannya. Menempatkanny
 
 ## NET-TWK-132 — A
 
-**Submateri sumber:** Bela Negara. **ID sumber:** P5-TWK-14.
+**Materi:** Bela Negara. **Submateri sumber:** Bela Negara. **ID sumber:** P5-TWK-14.
 
 Kesiapsiagaan berarti kemampuan tetap berfungsi saat krisis. Rencana kesinambungan layanan memastikan negara tetap hadir bagi warga meski terjadi keadaan darurat.
 
@@ -268,17 +274,15 @@ Kesiapsiagaan berarti kemampuan tetap berfungsi saat krisis. Rencana kesinambung
 
 ## NET-TWK-133 — D
 
-**Submateri sumber:** Bela Negara. **ID sumber:** P5-TWK-15.
+**Materi:** Bela Negara. **Submateri sumber:** Bela Negara. **ID sumber:** P5-TWK-15.
 
 Penangkapan ikan ilegal oleh kapal asing dapat merugikan sumber daya serta kepentingan nasional. Kegiatan lain dalam opsi dapat berlangsung secara sah sesuai izin dan aturan. Jangan menyamakan seluruh zona laut: konsekuensi kedaulatan wilayah dan hak berdaulat bergantung pada lokasi serta ketentuan yang berlaku. Klaim sumber tentang frekuensi paling sering tidak dipertahankan.
-
-**Catatan editorial:** Ada penyempurnaan editorial pada pertanyaan atau pembahasan; lihat catatan kurasi.
 
 [Sumber daring](https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-05.json) · [Kembali ke soal](03-soal.md#net-twk-133)
 
 ## NET-TWK-134 — B
 
-**Submateri sumber:** Bela Negara. **ID sumber:** P5-TWK-16.
+**Materi:** Bela Negara. **Submateri sumber:** Bela Negara. **ID sumber:** P5-TWK-16.
 
 Disinformasi paling efektif dilawan dengan ketersediaan informasi resmi yang cepat dan mudah dipahami. Kekosongan informasi resmi justru menjadi ruang tumbuh bagi kabar bohong.
 
@@ -286,7 +290,7 @@ Disinformasi paling efektif dilawan dengan ketersediaan informasi resmi yang cep
 
 ## NET-TWK-135 — D
 
-**Submateri sumber:** Bela Negara. **ID sumber:** P5-TWK-17.
+**Materi:** Bela Negara. **Submateri sumber:** Bela Negara. **ID sumber:** P5-TWK-17.
 
 Bentuk keikutsertaan warga negara dalam usaha pertahanan meliputi pendidikan kewarganegaraan, pelatihan dasar kemiliteran, pengabdian sebagai prajurit, dan pengabdian sesuai profesi. Kegiatan usaha pribadi bukan bagian darinya.
 
@@ -294,7 +298,7 @@ Bentuk keikutsertaan warga negara dalam usaha pertahanan meliputi pendidikan kew
 
 ## NET-TWK-136 — E
 
-**Submateri sumber:** Bela Negara. **ID sumber:** P5-TWK-18.
+**Materi:** Bela Negara. **Submateri sumber:** Bela Negara. **ID sumber:** P5-TWK-18.
 
 Ketahanan pangan bertumpu pada ketersediaan, keterjangkauan, dan kesinambungan. Ketiganya dijawab lewat produksi dalam negeri, perbaikan distribusi, dan cadangan pangan yang memadai.
 
@@ -302,7 +306,7 @@ Ketahanan pangan bertumpu pada ketersediaan, keterjangkauan, dan kesinambungan. 
 
 ## NET-TWK-137 — A
 
-**Submateri sumber:** Integritas. **ID sumber:** P5-TWK-19.
+**Materi:** Integritas. **Submateri sumber:** Integritas. **ID sumber:** P5-TWK-19.
 
 Pemberian yang berhubungan dengan jabatan dan berpotensi memengaruhi keputusan tergolong gratifikasi. Alasan nilainya kecil, tidak memengaruhi keputusan, atau diketahui atasan tidak menghapus kewajiban menolak atau melaporkan.
 
@@ -310,7 +314,7 @@ Pemberian yang berhubungan dengan jabatan dan berpotensi memengaruhi keputusan t
 
 ## NET-TWK-138 — B
 
-**Submateri sumber:** Integritas. **ID sumber:** P5-TWK-20.
+**Materi:** Integritas. **Submateri sumber:** Integritas. **ID sumber:** P5-TWK-20.
 
 Ketika ragu, konsultasi kepada unit yang berwenang memberi kepastian sekaligus meninggalkan jejak yang melindungi Anda. Menerima lebih dahulu justru mempersulit posisi Anda.
 
@@ -318,7 +322,7 @@ Ketika ragu, konsultasi kepada unit yang berwenang memberi kepastian sekaligus m
 
 ## NET-TWK-139 — D
 
-**Submateri sumber:** Integritas. **ID sumber:** P5-TWK-21.
+**Materi:** Integritas. **Submateri sumber:** Integritas. **ID sumber:** P5-TWK-21.
 
 Kehati-hatian bukan berarti tidak membelanjakan, melainkan memastikan setiap pengeluaran punya dasar hukum, bukti sah, dan kebutuhan nyata yang dapat dipertanggungjawabkan.
 
@@ -326,7 +330,7 @@ Kehati-hatian bukan berarti tidak membelanjakan, melainkan memastikan setiap pen
 
 ## NET-TWK-140 — B
 
-**Submateri sumber:** Integritas. **ID sumber:** P5-TWK-22.
+**Materi:** Integritas. **Submateri sumber:** Integritas. **ID sumber:** P5-TWK-22.
 
 Kejujuran pada hal kecil seperti daftar hadir menjadi ukuran paling sederhana dari integritas. Menitipkan tanda tangan termasuk pemalsuan dokumen kepegawaian.
 
@@ -334,7 +338,7 @@ Kejujuran pada hal kecil seperti daftar hadir menjadi ukuran paling sederhana da
 
 ## NET-TWK-141 — B
 
-**Submateri sumber:** Integritas. **ID sumber:** P5-TWK-23.
+**Materi:** Integritas. **Submateri sumber:** Integritas. **ID sumber:** P5-TWK-23.
 
 Sistem merit menempatkan kualifikasi, kompetensi, dan kinerja sebagai dasar pengangkatan dan promosi, tanpa membedakan latar belakang politik, suku, agama, atau kondisi kecacatan.
 
@@ -342,7 +346,7 @@ Sistem merit menempatkan kualifikasi, kompetensi, dan kinerja sebagai dasar peng
 
 ## NET-TWK-142 — E
 
-**Submateri sumber:** Integritas. **ID sumber:** P5-TWK-24.
+**Materi:** Integritas. **Submateri sumber:** Integritas. **ID sumber:** P5-TWK-24.
 
 Perintah atasan tidak menghapus kewajiban mematuhi ketentuan pengelolaan informasi. Meminta dasar permintaan resmi melindungi instansi sekaligus pegawai yang menjalankannya.
 
@@ -350,7 +354,7 @@ Perintah atasan tidak menghapus kewajiban mematuhi ketentuan pengelolaan informa
 
 ## NET-TWK-143 — C
 
-**Submateri sumber:** Bahasa Indonesia. **ID sumber:** P5-TWK-25.
+**Materi:** Bahasa Indonesia. **Submateri sumber:** Bahasa Indonesia. **ID sumber:** P5-TWK-25.
 
 Kata dasar sosialisasi berawalan huruf s, sehingga bila mendapat awalan me-, huruf s luluh menjadi ny. Bentuk bakunya adalah menyosialisasikan.
 
@@ -358,7 +362,7 @@ Kata dasar sosialisasi berawalan huruf s, sehingga bila mendapat awalan me-, hur
 
 ## NET-TWK-144 — D
 
-**Submateri sumber:** Bahasa Indonesia. **ID sumber:** P5-TWK-26.
+**Materi:** Bahasa Indonesia. **Submateri sumber:** Bahasa Indonesia. **ID sumber:** P5-TWK-26.
 
 Kata dasar pengaruh berawalan huruf p sehingga luluh menjadi m ketika mendapat awalan me-, menghasilkan bentuk baku memengaruhi.
 
@@ -366,7 +370,7 @@ Kata dasar pengaruh berawalan huruf p sehingga luluh menjadi m ketika mendapat a
 
 ## NET-TWK-145 — E
 
-**Submateri sumber:** Bahasa Indonesia. **ID sumber:** P5-TWK-27.
+**Materi:** Bahasa Indonesia. **Submateri sumber:** Bahasa Indonesia. **ID sumber:** P5-TWK-27.
 
 Konjungsi meskipun dan tetapi tidak boleh dipakai bersamaan dalam satu kalimat karena keduanya menyatakan pertentangan. Salah satunya harus dihilangkan, dan yang paling tepat adalah kata tetapi.
 
@@ -374,15 +378,15 @@ Konjungsi meskipun dan tetapi tidak boleh dipakai bersamaan dalam satu kalimat k
 
 ## NET-TWK-146 — C
 
-**Submateri sumber:** Bahasa Indonesia. **ID sumber:** P5-TWK-28.
+**Materi:** Bahasa Indonesia. **Submateri sumber:** Bahasa Indonesia. **ID sumber:** P5-TWK-28.
 
-Akurat berarti teliti, seksama, dan tepat benar. Di antara pilihan, kata tepat paling dekat maknanya, sedangkan saksama lebih menekankan kehati-hatian proses.
+Dalam konteks ketepatan informasi, akurat paling dekat dengan tepat. Jangan menyamakan ketepatan hasil dengan kecepatan atau perkiraan. Bentuk baku kata yang berarti teliti dan cermat ialah saksama, bukan seksama.
 
 [Sumber daring](https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-05.json) · [Kembali ke soal](03-soal.md#net-twk-146)
 
 ## NET-TWK-147 — B
 
-**Submateri sumber:** Bahasa Indonesia. **ID sumber:** P5-TWK-29.
+**Materi:** Bahasa Indonesia. **Submateri sumber:** Bahasa Indonesia. **ID sumber:** P5-TWK-29.
 
 Konjungsi karena menandai hubungan sebab akibat. Pilihan lain menunjukkan hubungan penambahan, waktu, pertentangan, dan pilihan.
 
@@ -390,7 +394,7 @@ Konjungsi karena menandai hubungan sebab akibat. Pilihan lain menunjukkan hubung
 
 ## NET-TWK-148 — E
 
-**Submateri sumber:** Bahasa Indonesia. **ID sumber:** P5-TWK-30.
+**Materi:** Bahasa Indonesia. **Submateri sumber:** Bahasa Indonesia. **ID sumber:** P5-TWK-30.
 
 Bilangan yang mengawali kalimat ditulis dengan huruf. Karena itu bentuk yang tepat adalah Lima belas, ditulis terpisah sesuai kaidah penulisan lambang bilangan.
 

@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="650" viewBox="0 0 800 650" role="img" aria-labelledby="title desc">
+<title id="title">TIU-145: Penalaran matriks</title>
+<desc id="desc">Kisi 3 kali 3 dengan simbol circle. Pola soal di atas dan pilihan A sampai E di bawah; transkripsi ada pada halaman soal.</desc>
+<rect width="800" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#172033">
+<text x="255" y="30" text-anchor="middle" font-size="16">1,1</text>
+<rect x="210" y="40" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M240,40v90 M210,70h90" stroke="#c7cdd6" fill="none"/>
+<path d="M270,40v90 M210,100h90" stroke="#c7cdd6" fill="none"/>
+<circle cx="255" cy="55" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="285" cy="55" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="225" cy="115" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="255" cy="115" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="395" y="30" text-anchor="middle" font-size="16">1,2</text>
+<rect x="350" y="40" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M380,40v90 M350,70h90" stroke="#c7cdd6" fill="none"/>
+<path d="M410,40v90 M350,100h90" stroke="#c7cdd6" fill="none"/>
+<circle cx="365" cy="55" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="395" cy="55" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="425" cy="55" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="395" cy="85" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="535" y="30" text-anchor="middle" font-size="16">1,3</text>
+<rect x="490" y="40" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M520,40v90 M490,70h90" stroke="#c7cdd6" fill="none"/>
+<path d="M550,40v90 M490,100h90" stroke="#c7cdd6" fill="none"/>
+<circle cx="505" cy="55" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="535" cy="85" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="505" cy="115" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="535" cy="115" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="255" y="165" text-anchor="middle" font-size="16">2,1</text>
+<rect x="210" y="175" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M240,175v90 M210,205h90" stroke="#c7cdd6" fill="none"/>
+<path d="M270,175v90 M210,235h90" stroke="#c7cdd6" fill="none"/>
+<circle cx="255" cy="190" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="255" cy="220" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="225" cy="250" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="285" cy="250" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="395" y="165" text-anchor="middle" font-size="16">2,2</text>
+<rect x="350" y="175" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M380,175v90 M350,205h90" stroke="#c7cdd6" fill="none"/>
+<path d="M410,175v90 M350,235h90" stroke="#c7cdd6" fill="none"/>
+<circle cx="365" cy="190" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="395" cy="190" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="365" cy="220" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="395" cy="220" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="535" y="165" text-anchor="middle" font-size="16">2,3</text>
+<rect x="490" y="175" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M520,175v90 M490,205h90" stroke="#c7cdd6" fill="none"/>
+<path d="M550,175v90 M490,235h90" stroke="#c7cdd6" fill="none"/>
+<circle cx="505" cy="190" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="505" cy="220" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="505" cy="250" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="565" cy="250" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="255" y="300" text-anchor="middle" font-size="16">3,1</text>
+<rect x="210" y="310" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M240,310v90 M210,340h90" stroke="#c7cdd6" fill="none"/>
+<path d="M270,310v90 M210,370h90" stroke="#c7cdd6" fill="none"/>
+<circle cx="285" cy="325" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="285" cy="355" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="255" cy="385" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="285" cy="385" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="395" y="300" text-anchor="middle" font-size="16">3,2</text>
+<rect x="350" y="310" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M380,310v90 M350,340h90" stroke="#c7cdd6" fill="none"/>
+<path d="M410,310v90 M350,370h90" stroke="#c7cdd6" fill="none"/>
+<circle cx="365" cy="325" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="395" cy="355" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="395" cy="385" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="425" cy="385" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="535" y="300" text-anchor="middle" font-size="16">3,3</text>
+<rect x="490" y="310" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M520,310v90 M490,340h90" stroke="#c7cdd6" fill="none"/>
+<path d="M550,310v90 M490,370h90" stroke="#c7cdd6" fill="none"/>
+<text x="535" y="371" text-anchor="middle" font-size="45">?</text>
+<text x="30" y="480" font-size="17">Pilihan jawaban</text>
+<text x="90" y="505" text-anchor="middle" font-size="16">A</text>
+<rect x="45" y="515" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M75,515v90 M45,545h90" stroke="#c7cdd6" fill="none"/>
+<path d="M105,515v90 M45,575h90" stroke="#c7cdd6" fill="none"/>
+<circle cx="60" cy="530" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="120" cy="530" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="60" cy="560" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="90" cy="560" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="240" y="505" text-anchor="middle" font-size="16">B</text>
+<rect x="195" y="515" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M225,515v90 M195,545h90" stroke="#c7cdd6" fill="none"/>
+<path d="M255,515v90 M195,575h90" stroke="#c7cdd6" fill="none"/>
+<circle cx="210" cy="530" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="270" cy="530" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="240" cy="560" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="270" cy="560" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="390" y="505" text-anchor="middle" font-size="16">C</text>
+<rect x="345" y="515" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M375,515v90 M345,545h90" stroke="#c7cdd6" fill="none"/>
+<path d="M405,515v90 M345,575h90" stroke="#c7cdd6" fill="none"/>
+<circle cx="360" cy="530" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="390" cy="530" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="360" cy="560" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="420" cy="560" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="540" y="505" text-anchor="middle" font-size="16">D</text>
+<rect x="495" y="515" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M525,515v90 M495,545h90" stroke="#c7cdd6" fill="none"/>
+<path d="M555,515v90 M495,575h90" stroke="#c7cdd6" fill="none"/>
+<circle cx="540" cy="530" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="510" cy="560" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="510" cy="590" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="540" cy="590" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="570" cy="590" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="690" y="505" text-anchor="middle" font-size="16">E</text>
+<rect x="645" y="515" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M675,515v90 M645,545h90" stroke="#c7cdd6" fill="none"/>
+<path d="M705,515v90 M645,575h90" stroke="#c7cdd6" fill="none"/>
+<circle cx="720" cy="530" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="690" cy="560" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="690" cy="590" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+<circle cx="720" cy="590" r="10" fill="#172033" stroke="#172033" stroke-width="2"/>
+</g>
+</svg>

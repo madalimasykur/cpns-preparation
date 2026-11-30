@@ -2,15 +2,19 @@
 
 [Soal](05-soal.md) · [Daftar kategori](README.md)
 
-Pembahasan berasal dari sumber dengan penyempurnaan yang dicatat. Bobot TKP adalah bobot latihan pihak ketiga/editorial, bukan bobot resmi BKN.
+Bobot TKP adalah penilaian latihan pihak ketiga/editorial, bukan bobot resmi BKN.
 
 ## Kunci ringkas
 
-NET-TKP-201: B · NET-TKP-202: B · NET-TKP-203: E · NET-TKP-204: E · NET-TKP-205: A · NET-TKP-206: E · NET-TKP-207: B · NET-TKP-208: A · NET-TKP-209: A · NET-TKP-210: D · NET-TKP-211: D · NET-TKP-212: C · NET-TKP-213: A · NET-TKP-214: E · NET-TKP-215: C · NET-TKP-216: C · NET-TKP-217: B · NET-TKP-218: A · NET-TKP-219: B · NET-TKP-220: B · NET-TKP-221: C · NET-TKP-222: B · NET-TKP-223: D · NET-TKP-224: B · NET-TKP-225: D
+NET-TKP-201: B · NET-TKP-202: B · NET-TKP-203: E · NET-TKP-204: E · NET-TKP-205: A · NET-TKP-206: E · NET-TKP-207: B · NET-TKP-208: A · NET-TKP-209: A · NET-TKP-210: D
+
+NET-TKP-211: D · NET-TKP-212: C · NET-TKP-213: A · NET-TKP-214: E · NET-TKP-215: C · NET-TKP-216: C · NET-TKP-217: B · NET-TKP-218: A · NET-TKP-219: B · NET-TKP-220: B
+
+NET-TKP-221: C · NET-TKP-222: B · NET-TKP-223: D · NET-TKP-224: B · NET-TKP-225: D
 
 ## NET-TKP-201 — pilihan terbaik B
 
-**Submateri sumber:** Sosial Budaya. **ID sumber:** P5-TKP-21.
+**Materi:** Sosial Budaya. **Submateri sumber:** Sosial Budaya. **ID sumber:** P5-TKP-21.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -26,7 +30,7 @@ Koreksi istilah yang disampaikan dengan sopan mendidik tanpa mempermalukan. Memb
 
 ## NET-TKP-202 — pilihan terbaik B
 
-**Submateri sumber:** Sosial Budaya. **ID sumber:** P5-TKP-22.
+**Materi:** Pelayanan Publik. **Submateri sumber:** Sosial Budaya. **ID sumber:** P5-TKP-22.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -42,7 +46,7 @@ Perlakuan berbeda berdasarkan penampilan adalah diskriminasi yang perlu diperbai
 
 ## NET-TKP-203 — pilihan terbaik E
 
-**Submateri sumber:** Teknologi Informasi. **ID sumber:** P5-TKP-23.
+**Materi:** Teknologi Informasi. **Submateri sumber:** Teknologi Informasi. **ID sumber:** P5-TKP-23.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -58,7 +62,7 @@ Permintaan mengaktifkan makro adalah pola umum penyebaran perangkat perusak. Ver
 
 ## NET-TKP-204 — pilihan terbaik E
 
-**Submateri sumber:** Teknologi Informasi. **ID sumber:** P5-TKP-24.
+**Materi:** Teknologi Informasi. **Submateri sumber:** Teknologi Informasi. **ID sumber:** P5-TKP-24.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -74,7 +78,7 @@ Anak-anak termasuk kelompok yang datanya perlu perlindungan lebih. Persetujuan o
 
 ## NET-TKP-205 — pilihan terbaik A
 
-**Submateri sumber:** Teknologi Informasi. **ID sumber:** P5-TKP-25.
+**Materi:** Teknologi Informasi. **Submateri sumber:** Teknologi Informasi. **ID sumber:** P5-TKP-25.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -90,7 +94,7 @@ Cara sementara yang tidak dilaporkan membuat masalah terus berulang bagi semua p
 
 ## NET-TKP-206 — pilihan terbaik E
 
-**Submateri sumber:** Teknologi Informasi. **ID sumber:** P5-TKP-26.
+**Materi:** Teknologi Informasi. **Submateri sumber:** Teknologi Informasi. **ID sumber:** P5-TKP-26.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -106,7 +110,7 @@ Rapat daring yang tautannya tersebar terbuka rentan disusupi. Undangan resmi dit
 
 ## NET-TKP-207 — pilihan terbaik B
 
-**Submateri sumber:** Teknologi Informasi. **ID sumber:** P5-TKP-27.
+**Materi:** Teknologi Informasi. **Submateri sumber:** Teknologi Informasi. **ID sumber:** P5-TKP-27.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -122,7 +126,7 @@ Kerentanan penyimpanan kata sandi berdampak pada semua pengguna, sehingga penang
 
 ## NET-TKP-208 — pilihan terbaik A
 
-**Submateri sumber:** Teknologi Informasi. **ID sumber:** P5-TKP-28.
+**Materi:** Teknologi Informasi. **Submateri sumber:** Teknologi Informasi. **ID sumber:** P5-TKP-28.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -138,7 +142,7 @@ Masalah versi ganda diselesaikan dengan menetapkan satu sumber resmi yang disepa
 
 ## NET-TKP-209 — pilihan terbaik A
 
-**Submateri sumber:** Teknologi Informasi. **ID sumber:** P5-TKP-29.
+**Materi:** Teknologi Informasi. **Submateri sumber:** Teknologi Informasi. **ID sumber:** P5-TKP-29.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -154,7 +158,7 @@ Data warga tidak boleh beredar di kanal yang tidak terkendali, meski isinya sesa
 
 ## NET-TKP-210 — pilihan terbaik D
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-30.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-30.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -170,7 +174,7 @@ Melanjutkan pekerjaan di atas asumsi keliru memperbesar kerugian. Menghentikan s
 
 ## NET-TKP-211 — pilihan terbaik D
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-31.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-31.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -186,7 +190,7 @@ Mengakui keterbatasan sambil menawarkan tindak lanjut jauh lebih bernilai daripa
 
 ## NET-TKP-212 — pilihan terbaik C
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-32.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-32.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -202,7 +206,7 @@ Memberi tahu rekan yang masih memakai aturan lama mencegah kesalahan berulang di
 
 ## NET-TKP-213 — pilihan terbaik A
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-33.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-33.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -218,7 +222,7 @@ Keberatan tertulis disertai dasar aturan melindungi Anda secara hukum sekaligus 
 
 ## NET-TKP-214 — pilihan terbaik E
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-34.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-34.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -234,7 +238,7 @@ Nilai terbesar dari kegagalan ada pada evaluasi jujurnya. Penjelasan yang hanya 
 
 ## NET-TKP-215 — pilihan terbaik C
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-35.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-35.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -250,7 +254,7 @@ Tumpang tindih tugas paling cepat diselesaikan lewat koordinasi langsung antarun
 
 ## NET-TKP-216 — pilihan terbaik C
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-36.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-36.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -266,7 +270,7 @@ Belajar terarah pada titik yang paling menghambat adalah cara tercepat menutup k
 
 ## NET-TKP-217 — pilihan terbaik B
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-37.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P5-TKP-37.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -282,7 +286,7 @@ Ketiadaan evaluasi bukan tanda kualitas baik. Meminta umpan balik secara aktif d
 
 ## NET-TKP-218 — pilihan terbaik A
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-38.
+**Materi:** Sosial Budaya. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-38.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -298,7 +302,7 @@ Ketertutupan adalah gejala awal eksklusivisme. Mengusulkan kegiatan yang terbuka
 
 ## NET-TKP-219 — pilihan terbaik B
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-39.
+**Materi:** Anti Radikalisme. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-39.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -314,7 +318,7 @@ Penanganan paham kekerasan memerlukan pendampingan yang tepat. Menghubungkan kel
 
 ## NET-TKP-220 — pilihan terbaik B
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-40.
+**Materi:** Anti Radikalisme. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-40.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -330,7 +334,7 @@ Keberagaman bacaan menumbuhkan daya pikir kritis, tetapi keberagaman tidak menca
 
 ## NET-TKP-221 — pilihan terbaik C
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-41.
+**Materi:** Anti Radikalisme. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-41.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -346,7 +350,7 @@ Diskriminasi layanan bertentangan dengan konstitusi dan tidak dapat dijadikan ba
 
 ## NET-TKP-222 — pilihan terbaik B
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-42.
+**Materi:** Anti Radikalisme. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-42.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -362,7 +366,7 @@ Koreksi terbuka atas pandangan lama justru menunjukkan kematangan dan memberi te
 
 ## NET-TKP-223 — pilihan terbaik D
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-43.
+**Materi:** Sosial Budaya. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-43.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -378,7 +382,7 @@ Skeptisisme yang tidak diberi ruang justru berkembang menjadi penolakan. Membeda
 
 ## NET-TKP-224 — pilihan terbaik B
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-44.
+**Materi:** Anti Radikalisme. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-44.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -394,7 +398,7 @@ Ajakan boikot berbasis identitas merusak kerukunan sekaligus penghidupan orang. 
 
 ## NET-TKP-225 — pilihan terbaik D
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-45.
+**Materi:** Anti Radikalisme. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P5-TKP-45.
 
 | Opsi | Bobot latihan |
 |---|---:|

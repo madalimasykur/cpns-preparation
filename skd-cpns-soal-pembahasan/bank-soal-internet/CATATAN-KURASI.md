@@ -4,9 +4,9 @@ Sumber: [JalurASN](https://github.com/RokiFauziErenJaegar/jalurasn), commit `73b
 
 ## Proses
 
-Lima berkas sumber masing-masing berisi 110 soal (total 550 entri), disimpan utuh di `sumber/`. Ada 534 teks pertanyaan unik setelah normalisasi huruf dan spasi. Duplikat tidak dipakai dua kali; kemiripan konsep masih mungkin. Setelah menyingkirkan soal bermasalah serta sebagian materi pelengkap lama, dipilih **500 pertanyaan unik**. JSON mentah merupakan arsip sumber dan tidak dihitung sebagai soal latihan tambahan.
+Lima berkas sumber awal (paket 01–05) masing-masing berisi 110 soal (total 550 entri), disimpan utuh di `sumber/`. Ada 534 teks pertanyaan unik setelah normalisasi huruf dan spasi. Duplikat tidak dipakai dua kali; kemiripan konsep masih mungkin. Setelah menyingkirkan soal bermasalah serta sebagian materi pelengkap lama, dipilih **500 pertanyaan unik**. JSON mentah merupakan arsip sumber dan tidak dihitung sebagai soal latihan tambahan.
 
-Urutan pilihan diacak tetap untuk mengurangi kebiasaan menebak posisi. Kunci/bobot dipetakan ulang; rujukan huruf opsi pada pembahasan yang terdeteksi juga disesuaikan. ID asli dan URL berkas pada commit tertentu disertakan per soal. Label submateri sumber dipertahankan; label Pilar Negara/Teknologi Informasi dibaca bersama peta istilah resmi 2026 pada materi utama.
+Urutan pilihan diacak tetap untuk mengurangi kebiasaan menebak posisi. Kunci/bobot dipetakan ulang; rujukan huruf opsi pada pembahasan yang terdeteksi juga disesuaikan. ID asli dan URL berkas pada commit tertentu disertakan per soal. Label asli dipertahankan pada `source_subtopic` dan ditampilkan terpisah dari label editorial. Submateri editorial mengikuti isi yang diuji, termasuk pemisahan Pancasila, UUD, NKRI, Bhinneka Tunggal Ika, dan Bahasa Indonesia.
 
 Bank daring ini terutama mengikuti pola materi lama; penalaran induktif serta penalaran matriks 2026 dilengkapi pada paket dasar dan bab materi, bukan diklaim sudah banyak tersedia dalam sumber ini. Dua analogi verbal dipertahankan sebagai latihan relasi pendukung, bukan daftar subkompetensi verbal 2026.
 
@@ -84,3 +84,17 @@ PDF penerbit lain disimpan terpisah dan **tidak** diekstrak massal ke bank Markd
 | P5-TIU-28 | Materi pelengkap dari cakupan lama; tidak dipilih agar fokus 2026. Dua analogi dasar dipertahankan sebagai fondasi relasi. |
 
 [Indeks bank](README.md)
+
+## Audit penempatan dan perluasan
+
+Audit berikutnya meninjau penempatan 500 entri dan memperbarui 69 entri pada label/redaksi/pembahasan. [Daftar ID yang diperbarui](../data/audit-penempatan.json) dan [kriteria penempatan](../SUMBER-DAN-CAKUPAN.md) tersedia. Pemeriksaan penempatan tidak berarti seluruh kunci dan bobot sudah divalidasi substantif tuntas.
+
+- NET-TWK-004: rujukan pengecoh chauvinisme seharusnya E, bukan C, sesuai opsi lokal.
+- NET-TWK-003: menghapus generalisasi bahwa tidak ada organisasi modern sebelum Budi Utomo.
+- NET-TWK-044: memperbaiki arah penyerahan kedaulatan oleh Belanda kepada RIS.
+- NET-TWK-053: mengganti label ancaman hibrida yang tidak dibuktikan contoh menjadi gabungan ancaman digital.
+- NET-TWK-086: akhiran saja tidak menyatukan gabungan kata; bentuknya kerja samanya.
+- NET-TWK-146: membetulkan bentuk saksama pada pembahasan.
+- Halaman TWK/TIU: pengantar bobot TKP diganti sesuai penilaian satu kunci.
+
+[Tryout lengkap 10 paket](../tryout-jalurasn/README.md) menampilkan seluruh 1.100 entri asli, termasuk yang tidak dipilih di bank 500. JSON paket 06–10 kini ikut diarsipkan; manifest 500 tetap mencatat lima paket yang menjadi asal seleksi. Manifest arsip 10 paket berada pada folder tryout. Lisensi dan SHA-256 disertakan.

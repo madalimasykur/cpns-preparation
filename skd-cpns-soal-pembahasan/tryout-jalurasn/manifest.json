@@ -1,0 +1,80 @@
+{
+  "retrieved": "2026-11-30",
+  "repository": "https://github.com/RokiFauziErenJaegar/jalurasn",
+  "commit": "73b0d96e392402030b158bb1200ce1fc87c7c194",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Roki Fauzi",
+  "source_files": [
+    {
+      "package": 1,
+      "local_file": "bank-soal-internet/sumber/paket-01.json",
+      "sha256": "d2e3d5e49150fed4cfc0d60301f2efc671aa068c5f7cf3292ef61696dcb890a4",
+      "count": 110,
+      "url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-01.json"
+    },
+    {
+      "package": 2,
+      "local_file": "bank-soal-internet/sumber/paket-02.json",
+      "sha256": "ac4e568a4dd9bb171a799e91e97fe08ae11b8bb8a935a3a5500a5f7c35fe9331",
+      "count": 110,
+      "url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-02.json"
+    },
+    {
+      "package": 3,
+      "local_file": "bank-soal-internet/sumber/paket-03.json",
+      "sha256": "bfdba9704af6f7dd18e2d28ada843784b1975e811b1ea9d90229ea6ce8cde53d",
+      "count": 110,
+      "url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-03.json"
+    },
+    {
+      "package": 4,
+      "local_file": "bank-soal-internet/sumber/paket-04.json",
+      "sha256": "b3ddc8097fc768b05d7afd1c44fe81270a2efec570fe05c3156535c2a6da4907",
+      "count": 110,
+      "url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-04.json"
+    },
+    {
+      "package": 5,
+      "local_file": "bank-soal-internet/sumber/paket-05.json",
+      "sha256": "0929914af37bc5460a593e4b53343d3391d188f5af2fbba63522ef8ac607664b",
+      "count": 110,
+      "url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-05.json"
+    },
+    {
+      "package": 6,
+      "local_file": "bank-soal-internet/sumber/paket-06.json",
+      "sha256": "ff37845070f84d3842b2525454f6045fcdd255fbb9145d706e910ae76154dd43",
+      "count": 110,
+      "url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-06.json"
+    },
+    {
+      "package": 7,
+      "local_file": "bank-soal-internet/sumber/paket-07.json",
+      "sha256": "882748031cad7b1ab3d623856c173b9c2f547b42a07b6d30275ae7c7a19cc9ed",
+      "count": 110,
+      "url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-07.json"
+    },
+    {
+      "package": 8,
+      "local_file": "bank-soal-internet/sumber/paket-08.json",
+      "sha256": "2fa81a16d9c9321301a7ebf484d3895f33850410265ce84bc9cfd4d581240600",
+      "count": 110,
+      "url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-08.json"
+    },
+    {
+      "package": 9,
+      "local_file": "bank-soal-internet/sumber/paket-09.json",
+      "sha256": "2fccecb5f92b1720b07d31af7b7df82c6937b8930c53ce6fdd0b07cc7926d6f1",
+      "count": 110,
+      "url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-09.json"
+    },
+    {
+      "package": 10,
+      "local_file": "bank-soal-internet/sumber/paket-10.json",
+      "sha256": "b0c77920e8ef6bbe995edd88fc827def1cdd1cf29b9bccf998f066abde52b770",
+      "count": 110,
+      "url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-10.json"
+    }
+  ],
+  "total_entries": 1100
+}

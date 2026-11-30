@@ -23,7 +23,8 @@
       "E": "28 Oktober 1928"
     },
     "explanation": "Sumpah Pemuda diikrarkan pada Kongres Pemuda II, 28 Oktober 1928 di Batavia. 20 Mei 1908 adalah berdirinya Budi Utomo (Kebangkitan Nasional), 1 Juni 1945 lahirnya Pancasila, dan 10 November 1945 Hari Pahlawan.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-002",
@@ -49,7 +50,8 @@
       "E": "Ismail Marzuki"
     },
     "explanation": "Indonesia Raya diciptakan Wage Rudolf Supratman dan pertama kali diperdengarkan pada Kongres Pemuda II tahun 1928. Ismail Marzuki menciptakan Halo-Halo Bandung dan Rayuan Pulau Kelapa.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-003",
@@ -74,8 +76,9 @@
       "D": "Hari Proklamasi",
       "E": "Hari Kebangkitan Nasional"
     },
-    "explanation": "Budi Utomo dianggap organisasi modern pertama yang memakai bentuk perkumpulan berorganisasi, sehingga tanggal berdirinya diperingati sebagai Hari Kebangkitan Nasional.",
-    "answer": "E"
+    "explanation": "Tanggal berdirinya Budi Utomo, 20 Mei 1908, diperingati sebagai Hari Kebangkitan Nasional. Jangan menyimpulkan bahwa tidak ada organisasi atau pergerakan lain sebelum Budi Utomo; yang ditanyakan adalah kaitan peringatan tanggalnya.",
+    "answer": "E",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-004",
@@ -100,14 +103,15 @@
       "D": "Menghindari kerja sama dengan pihak internasional",
       "E": "Membanggakan bangsa sendiri dengan merendahkan bangsa lain"
     },
-    "explanation": "Nasionalisme yang sehat berwujud keberpihakan nyata pada kepentingan bangsa tanpa merendahkan bangsa lain. Pilihan C dan D adalah sikap tertutup yang tidak realistis, C adalah chauvinisme.",
-    "answer": "A"
+    "explanation": "Nasionalisme yang sehat berwujud keberpihakan pada kepentingan bangsa tanpa merendahkan bangsa lain. Opsi A menunjukkan keberpihakan pada produk dalam negeri dengan tetap memperhatikan spesifikasi. Opsi C dan D menutup hubungan dengan luar negeri, sedangkan opsi E merendahkan bangsa lain dan mencerminkan chauvinisme. Opsi B berorientasi pada citra profesional, bukan kepentingan kebangsaan.",
+    "answer": "A",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-005",
     "source_id": "P1-TWK-05",
     "category": "TWK",
-    "subtopic": "Nasionalisme",
+    "subtopic": "Bahasa Indonesia",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-01.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -127,7 +131,8 @@
       "E": "Pasal 32 UUD 1945"
     },
     "explanation": "Pasal 36 UUD 1945 menyatakan bahasa negara ialah Bahasa Indonesia. Pasal 35 mengatur bendera negara Sang Merah Putih, dan Pasal 36A mengatur lambang negara Garuda Pancasila.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-006",
@@ -153,7 +158,8 @@
       "E": "Menutup semua kolom komentar yang berisi kritik"
     },
     "explanation": "Nasionalisme digital berarti menjaga ruang informasi publik tetap sehat. Menyaring dan memverifikasi informasi sebelum menyebarkan adalah bentuk tanggung jawab kebangsaan yang paling konkret.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-007",
@@ -179,7 +185,8 @@
       "E": "Keselarasan antara ucapan, tindakan, dan nilai yang dianut meski tidak ada yang mengawasi"
     },
     "explanation": "Integritas adalah konsistensi antara nilai, ucapan, dan perbuatan, terutama ketika tidak ada yang mengawasi. Kecepatan kerja adalah kompetensi, dan kesetiaan buta pada atasan justru bertentangan dengan integritas.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-008",
@@ -196,7 +203,7 @@
       "D": "D",
       "A": "E"
     },
-    "question": "Seorang ASN menerima parsel bernilai besar dari rekanan penyedia barang setelah proses pengadaan selesai. Tindakan yang benar adalah...",
+    "question": "Dalam integritas penyelenggaraan negara, prinsip pencegahan gratifikasi yang tepat ketika ASN menerima parsel bernilai besar dari rekanan setelah pengadaan adalah...",
     "options": {
       "A": "Menerima lalu membagikannya kepada rekan kerja",
       "B": "Menerima dan menyumbangkannya secara pribadi",
@@ -205,7 +212,8 @@
       "E": "Menerima karena diberikan setelah proses selesai"
     },
     "explanation": "Pemberian yang berhubungan dengan jabatan tetap tergolong gratifikasi meskipun diberikan setelah proses selesai. Langkah tepatnya menolak; jika tidak memungkinkan, laporkan sesuai mekanisme pelaporan gratifikasi.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-009",
@@ -231,7 +239,8 @@
       "E": "Seorang pegawai mengusulkan perubahan prosedur kerja"
     },
     "explanation": "Konflik kepentingan terjadi ketika kepentingan pribadi berpotensi memengaruhi objektivitas keputusan jabatan. Menilai penawaran perusahaan milik keluarga adalah contoh paling jelas, dan wajib diungkapkan serta dihindari.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-010",
@@ -248,7 +257,7 @@
       "B": "D",
       "E": "E"
     },
-    "question": "Atasan meminta Anda mengubah angka realisasi anggaran agar laporan terlihat sesuai target. Sikap yang paling berintegritas adalah...",
+    "question": "Integritas dalam pelaporan anggaran menuntut kejujuran data. Penerapan yang tepat ketika atasan meminta perubahan angka realisasi agar tampak sesuai target adalah...",
     "options": {
       "A": "Diam dan meminta rekan lain yang mengerjakan",
       "B": "Menuruti karena atasan yang bertanggung jawab",
@@ -257,7 +266,8 @@
       "E": "Langsung melaporkan atasan ke media sosial"
     },
     "explanation": "Integritas menuntut penolakan atas manipulasi data, tetapi dilakukan secara profesional: menjelaskan risiko, menyajikan data benar, dan menambahkan analisis penyebab. Membocorkan ke media sosial bukan langkah pertama yang tepat.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-011",
@@ -283,7 +293,8 @@
       "E": "Menerima penghargaan"
     },
     "explanation": "Ujian sesungguhnya bagi kejujuran adalah saat tidak ada pengawasan dan tidak ada konsekuensi yang terlihat. Di situlah integritas dibedakan dari sekadar kepatuhan.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-012",
@@ -309,7 +320,8 @@
       "E": "Pasal 29 ayat (2) UUD 1945"
     },
     "explanation": "Pasal 27 ayat (3) UUD 1945 menyatakan setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Pasal 30 ayat (1) mengatur hak dan kewajiban dalam usaha pertahanan dan keamanan negara.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-013",
@@ -335,7 +347,8 @@
       "E": "Kekuatan pendukung"
     },
     "explanation": "Dalam sistem pertahanan dan keamanan rakyat semesta (sishankamrata), TNI dan Polri adalah kekuatan utama, dan rakyat berkedudukan sebagai kekuatan pendukung. Ketentuan ini termuat dalam Pasal 30 ayat (2) UUD 1945.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-014",
@@ -361,7 +374,8 @@
       "E": "Mengutamakan kepentingan golongan sendiri"
     },
     "explanation": "Nilai dasar bela negara meliputi cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban, serta kemampuan awal bela negara. Mengutamakan kepentingan golongan justru bertentangan dengan seluruh nilai tersebut.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-015",
@@ -387,7 +401,8 @@
       "E": "Belajar sungguh-sungguh dan menjauhi narkoba serta perundungan"
     },
     "explanation": "Bela negara tidak selalu berbentuk angkat senjata. Bagi pelajar, wujud paling nyata adalah menuntaskan tugas belajar dengan baik dan menjaga diri dari perilaku yang merusak generasi.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-016",
@@ -413,13 +428,14 @@
       "E": "Agresi militer negara lain"
     },
     "explanation": "Ancaman non-militer tidak memakai kekuatan senjata namun menyerang aspek ideologi, ekonomi, sosial budaya, dan teknologi. Narkoba dan hoaks adalah contoh paling nyata pada masa kini.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-017",
     "source_id": "P1-TWK-17",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — Pancasila",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-01.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -439,13 +455,14 @@
       "E": "22 Juni 1945"
     },
     "explanation": "PPKI mengesahkan UUD 1945 beserta Pembukaannya yang memuat rumusan Pancasila pada 18 Agustus 1945. 1 Juni 1945 adalah tanggal pidato Soekarno yang diperingati sebagai Hari Lahir Pancasila, sedangkan 22 Juni 1945 adalah Piagam Jakarta.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-018",
     "source_id": "P1-TWK-18",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — Pancasila",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-01.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -465,13 +482,14 @@
       "E": "Kepala banteng"
     },
     "explanation": "Urutan lambang: bintang (sila 1), rantai (sila 2), pohon beringin (sila 3), kepala banteng (sila 4), serta padi dan kapas (sila 5). Kepala banteng melambangkan musyawarah karena banteng adalah hewan sosial yang suka berkumpul.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-019",
     "source_id": "P1-TWK-19",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-01.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -491,13 +509,14 @@
       "E": "Empat"
     },
     "explanation": "UUD 1945 diamandemen empat kali, yaitu pada 1999, 2000, 2001, dan 2002, seluruhnya melalui Sidang Umum dan Sidang Tahunan MPR.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-020",
     "source_id": "P1-TWK-20",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-01.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -517,13 +536,14 @@
       "E": "Pasal 3 ayat (1)"
     },
     "explanation": "Pasal 1 ayat (2) hasil amandemen berbunyi: kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar. Pasal 1 ayat (1) mengatur bentuk negara kesatuan republik, dan ayat (3) menyatakan Indonesia negara hukum.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-021",
     "source_id": "P1-TWK-21",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — Bhinneka Tunggal Ika",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-01.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -543,13 +563,14 @@
       "E": "Bharatayudha karya Mpu Sedah"
     },
     "explanation": "Bhinneka Tunggal Ika diambil dari Kakawin Sutasoma karya Mpu Tantular pada masa Majapahit. Negarakertagama karya Mpu Prapanca memuat gambaran wilayah Majapahit, bukan semboyan tersebut.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-022",
     "source_id": "P1-TWK-22",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-01.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -569,13 +590,14 @@
       "E": "Mahkamah Agung dan Komisi Yudisial"
     },
     "explanation": "Pasal 24 ayat (2) UUD 1945 menyatakan kekuasaan kehakiman dilakukan oleh Mahkamah Agung dan badan peradilan di bawahnya serta oleh sebuah Mahkamah Konstitusi. Komisi Yudisial bukan pelaku kekuasaan kehakiman, melainkan pengusul hakim agung dan penjaga kehormatan hakim.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-023",
     "source_id": "P1-TWK-23",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-01.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -595,13 +617,14 @@
       "E": "Pasal 33 UUD 1945"
     },
     "explanation": "Pasal 33 ayat (1) UUD 1945 mengatur bahwa perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan. Pasal 31 mengatur pendidikan, Pasal 32 kebudayaan, dan Pasal 34 fakir miskin serta jaminan sosial.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-024",
     "source_id": "P1-TWK-24",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — Pancasila",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-01.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -621,13 +644,14 @@
       "E": "Kelima"
     },
     "explanation": "Sila kedua, Kemanusiaan yang Adil dan Beradab, menekankan pengakuan atas harkat manusia tanpa membedakan latar belakang. Menolong sesama tanpa memilah identitas adalah pengamalan paling khas dari sila ini.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-025",
     "source_id": "P1-TWK-25",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — NKRI",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-01.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -647,7 +671,8 @@
       "E": "Negara kesatuan yang berbentuk monarki konstitusional"
     },
     "explanation": "Pasal 1 ayat (1) UUD 1945 menyatakan Negara Indonesia ialah Negara Kesatuan yang berbentuk Republik. Ketentuan ini termasuk yang tidak dapat diubah menurut Pasal 37 ayat (5).",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-026",
@@ -673,7 +698,8 @@
       "E": "praktik, izin, analisa"
     },
     "explanation": "Bentuk baku menurut KBBI adalah praktik, izin, dan analisis. Bentuk praktek, ijin, dan analisa adalah bentuk tidak baku yang masih sering dipakai dalam percakapan sehari-hari.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-027",
@@ -699,7 +725,8 @@
       "E": "Kami Berkunjung ke Kabupaten Pringsewu pada Bulan Agustus."
     },
     "explanation": "Huruf kapital dipakai pada unsur nama geografi yang diikuti nama diri (Kabupaten Pringsewu) dan pada nama bulan (Agustus). Kata bulan sebagai kata umum ditulis dengan huruf kecil.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-028",
@@ -725,7 +752,8 @@
       "E": "Aplikasi layanan kependudukan mudah digunakan"
     },
     "explanation": "Ide pokok merangkum keseluruhan paragraf, bukan satu detail saja. Kalimat pertama memperkenalkan layanan daring dan kalimat terakhir menyebut dampaknya, sehingga inti paragraf adalah digitalisasi layanan yang mengurangi antrean.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-029",
@@ -751,13 +779,14 @@
       "E": "objek"
     },
     "explanation": "Bentuk baku adalah sistem, bukan sistim. Kata risiko, objek, kualitas, dan jadwal sudah sesuai dengan kaidah KBBI.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-030",
     "source_id": "P2-TWK-01",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — Pancasila",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-02.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -777,13 +806,14 @@
       "E": "Piagam Jakarta 22 Juni 1945"
     },
     "explanation": "Rumusan resmi Pancasila terdapat pada alinea keempat Pembukaan UUD 1945 yang disahkan PPKI 18 Agustus 1945. Piagam Jakarta memuat rumusan awal dengan tujuh kata yang kemudian dihapus.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-031",
     "source_id": "P2-TWK-02",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — Bhinneka Tunggal Ika",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-02.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -803,13 +833,14 @@
       "E": "Kepraktisan dalam penulisan naskah"
     },
     "explanation": "Penghapusan tujuh kata pada 18 Agustus 1945 dilakukan demi menjaga keutuhan wilayah Indonesia bagian timur yang keberatan. Keputusan ini menjadi teladan mendahulukan persatuan di atas kepentingan golongan.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-032",
     "source_id": "P2-TWK-03",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-02.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -829,13 +860,14 @@
       "E": "Mahkamah Konstitusi"
     },
     "explanation": "Pasal 24C UUD 1945 memberi Mahkamah Konstitusi kewenangan menguji undang-undang terhadap UUD. Mahkamah Agung berwenang menguji peraturan di bawah undang-undang terhadap undang-undang.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-033",
     "source_id": "P2-TWK-04",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-02.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -855,13 +887,14 @@
       "E": "Oleh MPR melalui sidang umum"
     },
     "explanation": "Pasal 6A UUD 1945 hasil amandemen ketiga menetapkan Presiden dan Wakil Presiden dipilih dalam satu pasangan secara langsung oleh rakyat. Sebelum amandemen, pemilihan dilakukan oleh MPR.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-034",
     "source_id": "P2-TWK-05",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-02.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -881,13 +914,14 @@
       "E": "Mengangkat hakim agung"
     },
     "explanation": "Pasal 22D UUD 1945 memberi DPD kewenangan mengajukan dan ikut membahas RUU terkait otonomi daerah, hubungan pusat dan daerah, serta pengelolaan sumber daya alam. Kekuasaan membentuk undang-undang tetap ada pada DPR.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-035",
     "source_id": "P2-TWK-06",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-02.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -907,13 +941,14 @@
       "E": "Pemerintahan daerah"
     },
     "explanation": "Bab XA tentang Hak Asasi Manusia yang memuat Pasal 28A sampai 28J ditambahkan melalui amandemen kedua tahun 2000, memperkuat jaminan konstitusional atas hak warga negara.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-036",
     "source_id": "P2-TWK-07",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — Bhinneka Tunggal Ika",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-02.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -933,13 +968,14 @@
       "E": "Mengakui keberagaman sebagai kenyataan sekaligus menjaga persatuan sebagai tujuan"
     },
     "explanation": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu. Keberagaman tidak dihapus maupun dibiarkan memecah, melainkan dirawat dalam bingkai persatuan.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-037",
     "source_id": "P2-TWK-08",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-02.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -959,13 +995,14 @@
       "E": "Pasal 1 ayat (3)"
     },
     "explanation": "Pasal 1 ayat (3) UUD 1945 hasil amandemen ketiga menegaskan Indonesia sebagai negara hukum. Pasal 27 ayat (1) mengatur kesamaan kedudukan warga negara di dalam hukum dan pemerintahan.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-038",
     "source_id": "P2-TWK-09",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-02.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -985,13 +1022,14 @@
       "E": "Pasal 33 ayat (3)"
     },
     "explanation": "Pasal 33 ayat (3) UUD 1945 mengatur penguasaan negara atas bumi, air, dan kekayaan alam untuk kemakmuran rakyat. Ayat (2) mengatur cabang produksi penting yang menguasai hajat hidup orang banyak.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-039",
     "source_id": "P2-TWK-10",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — Pancasila",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-02.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -1011,7 +1049,8 @@
       "E": "Meminta keputusan ditunda sampai semua sepakat sepenuhnya"
     },
     "explanation": "Sila keempat menekankan kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan. Intinya bukan sekadar voting, melainkan berpendapat, mendengarkan, lalu menerima hasil musyawarah secara bertanggung jawab.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-040",
@@ -1037,7 +1076,8 @@
       "E": "Muhammad Yamin"
     },
     "explanation": "Soegondo Djojopoespito bertindak sebagai ketua Kongres Pemuda II, sedangkan Muhammad Yamin menjadi sekretaris dan turut merumuskan naskah Sumpah Pemuda.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Sejarah Kebangsaan"
   },
   {
     "id": "NET-TWK-041",
@@ -1063,7 +1103,8 @@
       "E": "BPUPKI"
     },
     "explanation": "BPUPKI (Dokuritsu Junbi Cosakai) dibentuk untuk menyelidiki usaha persiapan kemerdekaan dan bersidang dua kali pada 1945. PPKI dibentuk setelahnya untuk mempersiapkan kemerdekaan secara konkret.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Sejarah Kebangsaan"
   },
   {
     "id": "NET-TWK-042",
@@ -1089,7 +1130,8 @@
       "E": "Piagam Jakarta"
     },
     "explanation": "Panitia Sembilan yang dibentuk BPUPKI menghasilkan Piagam Jakarta pada 22 Juni 1945, yang kemudian menjadi cikal bakal Pembukaan UUD 1945 setelah mengalami perubahan pada sila pertama.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Sejarah Kebangsaan"
   },
   {
     "id": "NET-TWK-043",
@@ -1115,7 +1157,8 @@
       "E": "Pembentukan negara serikat"
     },
     "explanation": "Dekrit Presiden 5 Juli 1959 menyatakan berlakunya kembali UUD 1945, tidak berlakunya UUDS 1950, serta pembubaran Konstituante yang gagal menyusun konstitusi baru.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Sejarah Kebangsaan"
   },
   {
     "id": "NET-TWK-044",
@@ -1140,8 +1183,9 @@
       "D": "Pembentukan Negara Kesatuan Republik Indonesia",
       "E": "Pengakuan kedaulatan Indonesia oleh Belanda dalam bentuk Republik Indonesia Serikat"
     },
-    "explanation": "KMB di Den Haag menghasilkan pengakuan kedaulatan Belanda atas Indonesia dalam bentuk Republik Indonesia Serikat pada Desember 1949. Masalah Irian Barat justru ditunda dalam perundingan tersebut.",
-    "answer": "E"
+    "explanation": "KMB menghasilkan kesepakatan penyerahan kedaulatan dari Belanda kepada Republik Indonesia Serikat, dilaksanakan pada 27 Desember 1949. Masalah Irian Barat belum diselesaikan dalam kesepakatan tersebut. Jangan membaliknya menjadi pengakuan atas kedaulatan Belanda di Indonesia.",
+    "answer": "E",
+    "source_subtopic": "Sejarah Kebangsaan"
   },
   {
     "id": "NET-TWK-045",
@@ -1167,7 +1211,8 @@
       "E": "Menandai penyerahan kekuasaan dari Jepang"
     },
     "explanation": "Pertempuran Surabaya adalah perlawanan besar rakyat dan pejuang terhadap pasukan Sekutu yang membonceng Belanda, beberapa bulan setelah proklamasi kemerdekaan.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Sejarah Kebangsaan"
   },
   {
     "id": "NET-TWK-046",
@@ -1193,7 +1238,8 @@
       "E": "Irigasi, imigrasi, dan investasi"
     },
     "explanation": "Politik Etis mencakup irigasi (pengairan), edukasi (pendidikan), dan emigrasi (perpindahan penduduk). Program edukasi secara tidak langsung melahirkan kaum terpelajar yang menggerakkan kebangkitan nasional.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Sejarah Kebangsaan"
   },
   {
     "id": "NET-TWK-047",
@@ -1219,7 +1265,8 @@
       "E": "Sukuisme"
     },
     "explanation": "Nasionalisme adalah rasa cinta tanah air yang wajar dan menjunjung kesetaraan antarbangsa. Chauvinisme adalah nasionalisme berlebihan yang memandang rendah bangsa lain.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-048",
@@ -1245,7 +1292,8 @@
       "E": "Memprioritaskan kegiatan yang paling menguntungkan unit sendiri"
     },
     "explanation": "Uang negara berasal dari rakyat, sehingga efisiensi dan akuntabilitas adalah wujud nasionalisme paling konkret. Menghabiskan anggaran demi menjaga pagu justru bentuk pemborosan yang merugikan negara.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-049",
@@ -1271,13 +1319,14 @@
       "E": "Mengharumkan nama bangsa melalui prestasi di bidang masing-masing"
     },
     "explanation": "Cinta tanah air bukan berarti menutup diri. Sikap selektif terhadap pengaruh asing dibutuhkan, tetapi penolakan menyeluruh tanpa penilaian justru menghambat kemajuan bangsa.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-050",
     "source_id": "P2-TWK-21",
     "category": "TWK",
-    "subtopic": "Nasionalisme",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-02.json",
     "question_file": "twk/01-soal.md",
     "answer_file": "twk/01-pembahasan.md",
@@ -1297,7 +1346,8 @@
       "E": "Pasal 36A UUD 1945"
     },
     "explanation": "Pasal 36A UUD 1945 menyatakan lambang negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika. Pasal 36B mengatur lagu kebangsaan Indonesia Raya.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-051",
@@ -1323,7 +1373,8 @@
       "E": "TNI semata"
     },
     "explanation": "Sistem pertahanan dan keamanan rakyat semesta bersifat semesta, artinya melibatkan seluruh warga negara, wilayah, dan sumber daya nasional sesuai kemampuan dan profesi masing-masing.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-052",
@@ -1349,7 +1400,8 @@
       "E": "Penambahan jumlah pasukan militer"
     },
     "explanation": "Ancaman ideologi bersifat non-militer sehingga penangkalnya juga non-militer, yaitu ketahanan ideologi yang tumbuh dari pemahaman dan pengamalan nilai Pancasila secara nyata.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-053",
@@ -1366,7 +1418,7 @@
       "A": "D",
       "C": "E"
     },
-    "question": "Yang termasuk ancaman hibrida terhadap ketahanan nasional adalah...",
+    "question": "Yang termasuk gabungan ancaman digital terhadap ketahanan nasional adalah...",
     "options": {
       "A": "Pelanggaran wilayah udara oleh pesawat asing",
       "B": "Kenaikan harga bahan pokok akibat musim",
@@ -1374,8 +1426,9 @@
       "D": "Serangan siber yang disertai kampanye disinformasi untuk memecah belah masyarakat",
       "E": "Bencana alam berupa gempa bumi"
     },
-    "explanation": "Ancaman hibrida menggabungkan cara militer dan non-militer secara bersamaan. Serangan siber yang dipadu kampanye disinformasi adalah contoh paling khas pada era sekarang.",
-    "answer": "D"
+    "explanation": "Serangan siber yang disertai disinformasi menggabungkan gangguan sistem dan manipulasi informasi. Keduanya dapat mengganggu ketahanan nasional. Gabungan dua cara digital ini saja belum membuktikan adanya kombinasi unsur militer dan nonmiliter; karena itu label ancaman hibrida dalam redaksi sumber diperjelas.",
+    "answer": "D",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-054",
@@ -1401,7 +1454,8 @@
       "E": "Mengunggah foto bendera setiap 17 Agustus"
     },
     "explanation": "Kesadaran berbangsa dan bernegara terwujud dalam kepatuhan pada kewajiban warga negara sehari-hari, seperti membayar pajak dan menaati aturan, bukan sekadar simbol atau seremoni.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-055",
@@ -1427,7 +1481,8 @@
       "E": "Melaporkan dugaan pelanggaran di dalam organisasi melalui saluran yang disediakan"
     },
     "explanation": "Whistleblowing adalah pengungkapan dugaan pelanggaran oleh orang dalam melalui saluran resmi. Pelapor dilindungi selama laporannya disampaikan dengan iktikad baik dan didukung informasi yang memadai.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-056",
@@ -1453,7 +1508,8 @@
       "E": "Mengambil cuti sesuai hak yang diatur"
     },
     "explanation": "Fasilitas negara hanya boleh digunakan untuk kepentingan kedinasan. Memakainya untuk keperluan pribadi termasuk penyalahgunaan wewenang meskipun nilainya dianggap kecil.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-057",
@@ -1479,7 +1535,8 @@
       "E": "Merahasiakan seluruh proses agar tidak diganggu"
     },
     "explanation": "Transparansi berarti standar layanan diketahui publik sejak awal, meliputi persyaratan, biaya, dan waktu penyelesaian. Namun transparansi tidak berarti membuka data pribadi yang dilindungi.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-058",
@@ -1505,7 +1562,8 @@
       "E": "Peserta diminta membawa KTP, ijazah, dan transkrip nilai."
     },
     "explanation": "Tanda titik dua tidak dipakai bila rincian merupakan pelengkap yang mengakhiri kalimat, sehingga pilihan C keliru. Tanda titik koma dipakai untuk memisahkan bagian yang sudah mengandung koma, bukan rincian sederhana.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-059",
@@ -1531,13 +1589,14 @@
       "E": "Dalam rapat tersebut dibahas rencana anggaran tahun depan."
     },
     "explanation": "Kalimat asli tidak memiliki subjek karena diawali keterangan. Mengubah predikat menjadi bentuk pasif membuat rencana anggaran menjadi subjek sehingga kalimat menjadi lengkap dan efektif.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-060",
     "source_id": "P3-TWK-01",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — Pancasila",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-03.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -1557,13 +1616,14 @@
       "E": "Hanya berlaku pada bidang politik"
     },
     "explanation": "Ideologi terbuka berarti nilai dasarnya bersifat tetap, sementara nilai instrumental dan praksisnya dapat dikembangkan sesuai perkembangan zaman. Yang terbuka adalah penjabarannya, bukan dasarnya.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-061",
     "source_id": "P3-TWK-02",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-03.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -1583,13 +1643,14 @@
       "E": "Mahkamah Konstitusi"
     },
     "explanation": "Pasal 20 ayat (1) UUD 1945 hasil amandemen menegaskan DPR memegang kekuasaan membentuk undang-undang. Sebelum amandemen, kekuasaan tersebut berada pada Presiden.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-062",
     "source_id": "P3-TWK-03",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-03.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -1609,13 +1670,14 @@
       "E": "Keputusan DPD"
     },
     "explanation": "Pilihan D menunjuk tahap pemeriksaan dan putusan MK atas pendapat DPR yang diperlukan dalam mekanisme Pasal 7A–7B UUD 1945. Putusan MK tidak otomatis memberhentikan Presiden/Wakil Presiden; masih terdapat tahapan pengusulan DPR dan keputusan MPR dengan persyaratan konstitusional. Ini bukan mosi tidak percaya dalam sistem parlementer.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-063",
     "source_id": "P3-TWK-04",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — NKRI",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-03.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -1635,13 +1697,14 @@
       "E": "Terbatas hanya pada urusan kebudayaan"
     },
     "explanation": "Pasal 18 ayat (5) UUD 1945 menyatakan pemerintahan daerah menjalankan otonomi seluas-luasnya, kecuali urusan pemerintahan yang oleh undang-undang ditentukan sebagai urusan pemerintah pusat, seperti pertahanan, keamanan, moneter, dan yudisial.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-064",
     "source_id": "P3-TWK-05",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-03.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -1661,13 +1724,14 @@
       "E": "Pasal 28D ayat (1)"
     },
     "explanation": "Pasal 28D ayat (1) menjamin hak atas pengakuan, jaminan, perlindungan, dan kepastian hukum yang adil serta perlakuan yang sama di hadapan hukum. Pasal 27 ayat (2) mengatur hak atas pekerjaan dan penghidupan yang layak.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-065",
     "source_id": "P3-TWK-06",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — Pancasila",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-03.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -1687,13 +1751,14 @@
       "E": "Pemberian kemudahan bagi pengusaha besar saja"
     },
     "explanation": "Sila kelima menuntut keadilan sosial bagi seluruh rakyat Indonesia, yang berarti pemerataan akses dan kesempatan, bukan perlakuan seragam yang mengabaikan perbedaan kemampuan.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-066",
     "source_id": "P3-TWK-07",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-03.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -1713,13 +1778,14 @@
       "E": "Inspektorat Jenderal"
     },
     "explanation": "Pasal 23E UUD 1945 menetapkan BPK sebagai lembaga yang bebas dan mandiri untuk memeriksa pengelolaan dan tanggung jawab keuangan negara. Hasil pemeriksaannya diserahkan kepada DPR, DPD, dan DPRD.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-067",
     "source_id": "P3-TWK-08",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-03.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -1739,7 +1805,8 @@
       "E": "Pasal 29 ayat (1)"
     },
     "explanation": "Pasal 29 ayat (2) menjamin kemerdekaan beragama dan beribadat. Ayat (1) menyatakan negara berdasar atas Ketuhanan Yang Maha Esa.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-068",
@@ -1765,7 +1832,8 @@
       "E": "Menolak penempatan di daerah terpencil"
     },
     "explanation": "Kesediaan ditempatkan di seluruh wilayah NKRI merupakan konsekuensi status ASN sebagai perekat persatuan bangsa, sekaligus jawaban atas kebutuhan pemerataan aparatur di seluruh daerah.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-069",
@@ -1791,7 +1859,8 @@
       "E": "Mendokumentasikan, mengajarkan, dan mempromosikan budaya daerah kepada generasi muda"
     },
     "explanation": "Pelestarian budaya yang hidup memerlukan pewarisan aktif melalui dokumentasi, pendidikan, dan promosi. Menutup diri atau melarang justru mempercepat budaya kehilangan penerusnya.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-070",
@@ -1817,7 +1886,8 @@
       "E": "Menunggu bantuan sepenuhnya dari pemerintah pusat"
     },
     "explanation": "Gotong royong berarti kerja bersama dengan pembagian peran yang jelas, bukan sekadar keramaian. Kolaborasi lintas pihak terbukti paling efektif dalam penanganan bencana.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-071",
@@ -1843,7 +1913,8 @@
       "E": "Membandingkan diri dengan negara lain untuk merendahkan mereka"
     },
     "explanation": "Kebanggaan yang sehat tidak menutup mata terhadap keunggulan pihak lain. Justru dengan mengakuinya, bangsa memiliki tolok ukur untuk memperbaiki diri.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-072",
@@ -1869,7 +1940,8 @@
       "E": "Memberikan pelayanan yang sama kepada semua warga tanpa membedakan latar belakang"
     },
     "explanation": "Fungsi ASN sebagai perekat bangsa terwujud paling konkret dalam pelayanan yang tidak diskriminatif, karena di situlah negara hadir dan dirasakan langsung oleh warga.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-073",
@@ -1895,7 +1967,8 @@
       "E": "Meningkatkan ketergantungan pada satu komoditas ekspor"
     },
     "explanation": "Ketahanan ekonomi dibangun dari kemandirian produksi dan keluasan basis pelaku usaha. Menutup impor sepenuhnya tidak realistis, sedangkan bergantung pada satu komoditas justru memperbesar kerentanan.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-074",
@@ -1921,7 +1994,8 @@
       "E": "Menonaktifkan seluruh akun media sosial"
     },
     "explanation": "Kedaulatan digital dijaga lewat keamanan data dan kejernihan informasi. Menyebarkan seluruh data bukan transparansi melainkan kelalaian, sedangkan perangkat lunak bajakan justru menimbulkan kerentanan keamanan.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-075",
@@ -1947,7 +2021,8 @@
       "E": "Petugas kesehatan yang tetap bertugas saat wabah dengan menerapkan protokol keselamatan"
     },
     "explanation": "Rela berkorban berarti mendahulukan kepentingan bangsa dengan tetap bertanggung jawab, termasuk menjaga keselamatan diri. Pengorbanan yang ceroboh atau tanpa manfaat bukan wujud nilai ini.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-076",
@@ -1973,7 +2048,8 @@
       "E": "Keimanan dan ketakwaan"
     },
     "explanation": "Kemampuan awal bela negara meliputi kesiapan fisik, mental, intelektual, dan spiritual warga negara. Kepemilikan senjata api bukan bagian darinya dan justru diatur secara ketat oleh hukum.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-077",
@@ -1999,7 +2075,8 @@
       "E": "Peningkatan jumlah lulusan perguruan tinggi"
     },
     "explanation": "Ancaman sosial budaya bersifat perlahan dan menggerus nilai dari dalam. Lunturnya kesantunan serta solidaritas akibat arus konten yang tidak tersaring adalah contoh paling relevan saat ini.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-078",
@@ -2016,7 +2093,7 @@
       "A": "D",
       "D": "E"
     },
-    "question": "Seorang ASN diminta keluarganya membantu memenangkan tender di instansinya. Sikap yang benar adalah...",
+    "question": "Dalam pengelolaan konflik kepentingan, hubungan keluarga dengan peserta tender menuntut tindakan berupa...",
     "options": {
       "A": "Membantu tanpa memberi tahu siapa pun",
       "B": "Menolak, menjelaskan adanya konflik kepentingan, dan mengungkapkan hubungan tersebut kepada atasan bila terlibat proses",
@@ -2025,7 +2102,8 @@
       "E": "Meminta rekan lain yang membantu"
     },
     "explanation": "Hubungan keluarga dalam proses pengadaan wajib diungkapkan dan pegawai yang bersangkutan harus mundur dari proses. Membantu meski hanya berupa informasi tetap merupakan penyalahgunaan posisi.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-079",
@@ -2051,7 +2129,8 @@
       "E": "Setiap kesalahan cukup diperbaiki secara internal"
     },
     "explanation": "Akuntabilitas menuntut adanya pertanggungjawaban yang dapat diperiksa atas keputusan dan penggunaan sumber daya publik, bukan sekadar pelaporan internal kepada atasan.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-080",
@@ -2077,7 +2156,8 @@
       "E": "Efisiensi sumber daya"
     },
     "explanation": "Informasi yang diperoleh karena jabatan hanya boleh digunakan untuk kepentingan kedinasan. Memanfaatkannya untuk keuntungan pribadi termasuk penyalahgunaan informasi jabatan.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-081",
@@ -2103,7 +2183,8 @@
       "E": "Pemberian sanksi berat tanpa pencegahan"
     },
     "explanation": "Perubahan budaya terjadi ketika keteladanan bertemu dengan sistem yang bekerja. Kampanye simbolis tanpa keteladanan dan sistem pengawasan tidak mengubah perilaku.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-082",
@@ -2120,7 +2201,7 @@
       "E": "D",
       "C": "E"
     },
-    "question": "Seorang pegawai menerima ucapan terima kasih berupa makanan ringan senilai kecil dari warga setelah layanan selesai. Sikap paling tepat adalah...",
+    "question": "Pencegahan kebiasaan pemberian imbalan atas layanan publik paling tepat diwujudkan melalui...",
     "options": {
       "A": "Menerima dan menganggapnya wajar",
       "B": "Menerima dan melaporkannya sebagai gratifikasi",
@@ -2129,7 +2210,8 @@
       "E": "Menerima lalu meletakkannya di ruang bersama"
     },
     "explanation": "Pencegahan terbaik adalah menolak sejak awal sambil menegaskan bahwa layanan merupakan hak warga. Sikap ini mencegah terbentuknya kebiasaan pemberian yang lama-lama berubah menjadi keharusan.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-083",
@@ -2155,7 +2237,8 @@
       "E": "Pengakuan penuh kedaulatan Indonesia"
     },
     "explanation": "Perjanjian Renville menetapkan garis demarkasi yang sangat merugikan Indonesia sehingga wilayah Republik menyempit dan pasukan di daerah kantong harus hijrah ke wilayah Republik.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Sejarah Kebangsaan"
   },
   {
     "id": "NET-TWK-084",
@@ -2181,7 +2264,8 @@
       "E": "Menandai berdirinya Tentara Nasional Indonesia"
     },
     "explanation": "Nilai strategis Serangan Umum 1 Maret 1949 terutama pada dampak diplomatiknya: membuktikan kepada dunia bahwa klaim Belanda tentang lenyapnya Republik Indonesia tidak benar.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Sejarah Kebangsaan"
   },
   {
     "id": "NET-TWK-085",
@@ -2207,7 +2291,8 @@
       "E": "Sutan Sjahrir"
     },
     "explanation": "Mohammad Hatta dijuluki Bapak Koperasi Indonesia karena gagasan dan perjuangannya menempatkan koperasi sebagai wujud ekonomi kerakyatan yang sesuai asas kekeluargaan dalam Pasal 33 UUD 1945.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Sejarah Kebangsaan"
   },
   {
     "id": "NET-TWK-086",
@@ -2232,8 +2317,9 @@
       "D": "tanggung jawab, kerja sama, terima kasih",
       "E": "tanggung jawab, kerjasama, terima kasih"
     },
-    "explanation": "Gabungan kata yang belum berpadu benar ditulis terpisah: tanggung jawab, kerja sama, dan terima kasih. Penulisan menyatu baru berlaku bila mendapat awalan dan akhiran sekaligus, misalnya pertanggungjawaban dan kerjasamanya.",
-    "answer": "D"
+    "explanation": "Gabungan kata tanggung jawab, kerja sama, dan terima kasih ditulis terpisah. Bila hanya mendapat akhiran, bentuknya tetap terpisah, misalnya kerja samanya. Jika mendapat awalan dan akhiran sekaligus, bentuknya ditulis serangkai, misalnya pertanggungjawaban. Penjelasan sumber yang mencontohkan kerjasamanya dikoreksi.",
+    "answer": "D",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-087",
@@ -2259,7 +2345,8 @@
       "E": "Berkas itu disimpan didalam lemari arsip."
     },
     "explanation": "Kata depan di ditulis terpisah dari kata yang mengikutinya bila menunjukkan tempat, seperti di dalam. Sebaliknya, di sebagai awalan pada kata kerja pasif ditulis serangkai, seperti disimpan.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-088",
@@ -2285,7 +2372,8 @@
       "E": "Seluruh anak di wilayah terpencil kini bersekolah"
     },
     "explanation": "Simpulan harus mencakup keseluruhan isi paragraf. Kalimat kedua dan ketiga menunjukkan dua dampak berbeda, yaitu biaya dan akses pendidikan, sehingga simpulan harus memuat keduanya.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-089",
@@ -2311,13 +2399,14 @@
       "E": "aktivitas"
     },
     "explanation": "Bentuk baku adalah aktivitas, sejalan dengan kata dasar aktif yang berubah menjadi aktiv- saat diserap ke bentuk nomina. Bentuk aktifitas sering dipakai tetapi tidak baku.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-090",
     "source_id": "P4-TWK-01",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — Pancasila",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-04.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -2337,13 +2426,14 @@
       "E": "Pancasila menggantikan seluruh peraturan perundang-undangan"
     },
     "explanation": "Sebagai sumber dari segala sumber hukum, Pancasila menjadi ukuran materi seluruh peraturan perundang-undangan. Peraturan yang bertentangan dengannya dapat dibatalkan melalui mekanisme pengujian.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-091",
     "source_id": "P4-TWK-02",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-04.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -2363,13 +2453,14 @@
       "E": "Dasar negara Pancasila"
     },
     "explanation": "Pernyataan bahwa kemerdekaan adalah hak segala bangsa terdapat pada alinea pertama. Alinea keempat memuat tujuan negara, bentuk republik berkedaulatan rakyat, dasar negara, dan keberadaan UUD.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-092",
     "source_id": "P4-TWK-03",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-04.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -2389,13 +2480,14 @@
       "E": "Menjamin kebebasan berpendapat dan berserikat"
     },
     "explanation": "Empat tujuan negara dalam alinea keempat adalah melindungi segenap bangsa dan seluruh tumpah darah Indonesia, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-093",
     "source_id": "P4-TWK-04",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-04.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -2415,13 +2507,14 @@
       "E": "DPR menyetujui rancangan undang-undang bersama Presiden, dan Mahkamah Konstitusi dapat mengujinya"
     },
     "explanation": "Check and balances tampak dari pembagian kewenangan yang saling mengawasi: pembentukan undang-undang melibatkan DPR dan Presiden, sedangkan hasilnya dapat diuji Mahkamah Konstitusi. Presiden tidak dapat membubarkan DPR.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-094",
     "source_id": "P4-TWK-05",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-04.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -2441,13 +2534,14 @@
       "E": "Pasal 34"
     },
     "explanation": "Pasal 31 UUD 1945 mengatur hak atas pendidikan, kewajiban mengikuti pendidikan dasar, kewajiban pemerintah membiayainya, serta alokasi minimal dua puluh persen anggaran untuk pendidikan.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-095",
     "source_id": "P4-TWK-06",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — Pancasila",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-04.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -2467,13 +2561,14 @@
       "E": "Rekrutmen yang mengutamakan putra daerah tanpa dasar hukum"
     },
     "explanation": "Sila ketiga menekankan persatuan Indonesia, yang dalam kepegawaian diwujudkan lewat kesempatan yang setara bagi warga dari seluruh daerah, bukan penyekatan berdasarkan asal.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-096",
     "source_id": "P4-TWK-07",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-04.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -2493,7 +2588,8 @@
       "E": "Mahkamah Konstitusi"
     },
     "explanation": "Pasal 14 ayat (1) UUD 1945 menyatakan Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung, sedangkan amnesti dan abolisi memperhatikan pertimbangan DPR.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-097",
@@ -2519,7 +2615,8 @@
       "E": "Mendiamkan kritik karena bukan wewenangnya"
     },
     "explanation": "Nasionalisme yang matang tidak berarti membela segala hal secara buta. Merespons kritik dengan data justru memperkuat kepercayaan publik terhadap negara.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-098",
@@ -2545,7 +2642,8 @@
       "E": "Menempatkan kepentingan bangsa di atas kepentingan kelompok saat mengambil keputusan bersama"
     },
     "explanation": "Wawasan kebangsaan tampak paling jelas ketika terjadi benturan kepentingan. Kemampuan mendahulukan kepentingan bangsa dalam situasi itulah ukurannya, bukan sekadar retorika.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-099",
@@ -2571,13 +2669,14 @@
       "E": "Wilayah yang dibagi menurut kekuatan daerah"
     },
     "explanation": "Wawasan Nusantara memandang darat, laut, dan udara Indonesia sebagai satu kesatuan utuh dalam empat aspek: politik, ekonomi, sosial budaya, serta pertahanan dan keamanan.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-100",
     "source_id": "P4-TWK-11",
     "category": "TWK",
-    "subtopic": "Nasionalisme",
+    "subtopic": "Bahasa Indonesia",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-04.json",
     "question_file": "twk/02-soal.md",
     "answer_file": "twk/02-pembahasan.md",
@@ -2597,7 +2696,8 @@
       "E": "Upaya mempersulit pemahaman masyarakat"
     },
     "explanation": "Bahasa Indonesia adalah bahasa negara menurut Pasal 36 UUD 1945. Penggunaannya secara benar dalam dokumen resmi sekaligus menjamin isi dokumen dapat dipahami masyarakat.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-101",
@@ -2623,7 +2723,8 @@
       "E": "Menerima seluruhnya karena tanda keterbukaan"
     },
     "explanation": "Sikap selektif berarti menilai berdasarkan nilai dasar bangsa, bukan menerima atau menolak secara membabi buta. Pendampingan diperlukan agar penyaringan itu benar-benar terjadi.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-102",
@@ -2649,7 +2750,8 @@
       "E": "Mewajibkan siswa mengikuti kegiatan militer"
     },
     "explanation": "Nilai kebangsaan paling melekat ketika ditanamkan lewat praktik keseharian, bukan lewat hafalan atau sanksi. Guru berperan sebagai pembentuk karakter melalui proses belajar itu sendiri.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-103",
@@ -2675,7 +2777,8 @@
       "E": "Membatasi kegiatan organisasi masyarakat"
     },
     "explanation": "Akar disintegrasi umumnya berupa rasa ketidakadilan dan ketertinggalan. Pendekatan kesejahteraan dan dialog menyentuh akar tersebut, sedangkan pendekatan keamanan semata hanya menunda persoalan.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-104",
@@ -2701,7 +2804,8 @@
       "E": "Pelanggaran wilayah oleh angkatan bersenjata negara lain"
     },
     "explanation": "Ancaman militer melibatkan penggunaan kekuatan bersenjata, seperti agresi, pelanggaran wilayah, spionase, dan sabotase. Contoh lain pada pilihan merupakan ancaman non-militer.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-105",
@@ -2727,7 +2831,8 @@
       "E": "Membantu secara pribadi tanpa berkoordinasi"
     },
     "explanation": "Kesiapsiagaan berarti bertindak cepat dalam kerangka koordinasi. Membantu tanpa koordinasi berisiko tumpang tindih, sedangkan menunggu perintah tertulis memperlambat penanganan.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-106",
@@ -2753,7 +2858,8 @@
       "E": "Menaati aturan lalu lintas dan perizinan meskipun tidak ada pengawasan"
     },
     "explanation": "Kesadaran hukum berbeda dengan kepatuhan karena takut sanksi. Ukurannya adalah ketaatan yang tetap terjaga ketika tidak ada pengawasan.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-107",
@@ -2770,7 +2876,7 @@
       "B": "D",
       "C": "E"
     },
-    "question": "Seorang panitia pengadaan diminta menambahkan spesifikasi yang hanya bisa dipenuhi satu penyedia. Sikap yang benar adalah...",
+    "question": "Prinsip integritas dan persaingan sehat dalam pengadaan paling tepat diterapkan ketika spesifikasi diarahkan untuk memenangkan satu penyedia melalui...",
     "options": {
       "A": "Mengundurkan diri dari kepanitiaan tanpa penjelasan",
       "B": "Menuruti karena spesifikasi adalah kewenangan pengguna",
@@ -2779,7 +2885,8 @@
       "E": "Menambahkan tetapi mencatat keberatan secara lisan"
     },
     "explanation": "Spesifikasi yang mengarah pada satu penyedia melanggar prinsip persaingan sehat dalam pengadaan. Menolak disertai penjelasan dasar aturannya adalah sikap yang tepat dan melindungi Anda secara hukum.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-108",
@@ -2805,7 +2912,8 @@
       "E": "Perbedaan pendapat dengan atasan"
     },
     "explanation": "Pilihan D menggambarkan penyalahgunaan kewenangan dengan keuntungan pribadi/golongan dan kerugian keuangan negara. Pertanyaan ini merupakan contoh pola perbuatan, bukan definisi lengkap semua tindak pidana korupsi. Bentuk korupsi lain, misalnya suap, tidak selalu mensyaratkan pembuktian kerugian keuangan negara. Kesalahan administrasi saja tidak otomatis membuktikan seluruh unsur pidana.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-109",
@@ -2822,7 +2930,7 @@
       "A": "D",
       "C": "E"
     },
-    "question": "Seorang pegawai mengetahui rekannya memalsukan tanda tangan pada dokumen pertanggungjawaban. Langkah pertama yang tepat adalah...",
+    "question": "Akuntabilitas atas dugaan pemalsuan tanda tangan pada dokumen pertanggungjawaban paling tepat diwujudkan melalui...",
     "options": {
       "A": "Mengunggah bukti ke media sosial",
       "B": "Mengumpulkan informasi yang memadai lalu melaporkannya melalui saluran pengaduan resmi",
@@ -2831,7 +2939,8 @@
       "E": "Menegur rekan tersebut di depan umum"
     },
     "explanation": "Pemalsuan dokumen adalah pelanggaran serius yang harus ditangani melalui mekanisme resmi agar dapat diproses secara sah. Menyebarkannya di luar jalur resmi justru dapat menggagalkan penanganannya.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-110",
@@ -2857,7 +2966,8 @@
       "E": "Memberikan layanan yang persis sama tanpa memperhatikan kebutuhan khusus"
     },
     "explanation": "Keadilan bukan sekadar perlakuan seragam. Aturan pelayanan publik justru mengamanatkan kemudahan tertentu bagi kelompok rentan seperti lansia, ibu hamil, dan penyandang disabilitas.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-111",
@@ -2883,7 +2993,8 @@
       "E": "Loyalitas"
     },
     "explanation": "Menolak imbalan yang berkaitan dengan jabatan menunjukkan keselarasan antara nilai yang dianut dan tindakan nyata, yang merupakan inti dari integritas.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-112",
@@ -2909,7 +3020,8 @@
       "E": "Mengajukan usulan perbaikan prosedur"
     },
     "explanation": "Benturan kepentingan tidak selalu berbentuk uang. Menilai pekerjaan kerabat menempatkan objektivitas dalam bahaya dan wajib diungkapkan meski tidak ada niat menyimpang.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-113",
@@ -2935,7 +3047,8 @@
       "E": "Perbedaan pandangan antara golongan muda dan golongan tua tentang waktu proklamasi"
     },
     "explanation": "Golongan muda mendesak proklamasi segera dilaksanakan tanpa menunggu keputusan Jepang, sedangkan golongan tua menghendaki kehati-hatian. Perbedaan ini berujung pada dibawanya Soekarno dan Hatta ke Rengasdengklok.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Sejarah Kebangsaan"
   },
   {
     "id": "NET-TWK-114",
@@ -2961,7 +3074,8 @@
       "E": "Pengakuan kedaulatan Indonesia oleh Belanda"
     },
     "explanation": "KAA 1955 menghasilkan Dasasila Bandung yang memuat sepuluh prinsip hubungan antarbangsa. Gerakan Non-Blok baru resmi berdiri pada 1961 di Beograd dengan semangat yang berakar dari KAA.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Sejarah Kebangsaan"
   },
   {
     "id": "NET-TWK-115",
@@ -2987,7 +3101,8 @@
       "E": "Pihak menejemen mengeluarkan kuitansi resmi untuk setiap transaksi."
     },
     "explanation": "Bentuk baku menurut KBBI adalah manajemen dan kuitansi. Bentuk menejemen, managemen, dan kwitansi tidak baku meskipun lazim dipakai.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-116",
@@ -3013,7 +3128,8 @@
       "E": "Bapak Kepala Dinas kami persilakan."
     },
     "explanation": "Yang dipersilakan seharusnya orang, bukan waktu dan tempat. Kalimat tersebut tidak logis karena waktu dan tempat tidak dapat melakukan tindakan.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-117",
@@ -3039,7 +3155,8 @@
       "E": "Penambahan"
     },
     "explanation": "Kalimat kedua menyebutkan penyebab, sedangkan kalimat ketiga menyebutkan akibatnya yang ditandai kata akibatnya. Hubungan antarkalimatnya adalah sebab akibat.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-118",
@@ -3065,7 +3182,8 @@
       "E": "Strategi Peningkatan Mutu Pelayanan di Kecamatan"
     },
     "explanation": "Dalam penulisan judul, setiap kata diawali huruf kapital kecuali kata tugas seperti di, ke, dari, dan, yang, untuk, kecuali bila berada di awal judul.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-119",
@@ -3091,13 +3209,14 @@
       "E": "Upaya mengurangi risiko dan dampak sebelum bencana terjadi"
     },
     "explanation": "Mitigasi berarti tindakan untuk mengurangi risiko dan dampak bencana, dilakukan sebelum bencana terjadi. Penanganan setelah bencana disebut tanggap darurat dan pemulihan.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-120",
     "source_id": "P5-TWK-01",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — Pancasila",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-05.json",
     "question_file": "twk/03-soal.md",
     "answer_file": "twk/03-pembahasan.md",
@@ -3117,13 +3236,14 @@
       "E": "Kekuasaan sepenuhnya berada pada mayoritas"
     },
     "explanation": "Demokrasi Pancasila berakar pada sila keempat yang menempatkan musyawarah mufakat sebagai cara utama, dengan pemungutan suara sebagai jalan terakhir, serta menjaga hak kelompok minoritas.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-121",
     "source_id": "P5-TWK-02",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-05.json",
     "question_file": "twk/03-soal.md",
     "answer_file": "twk/03-pembahasan.md",
@@ -3143,13 +3263,14 @@
       "E": "Peraturan Pemerintah"
     },
     "explanation": "Hierarki peraturan perundang-undangan menempatkan UUD 1945 di puncak, diikuti Ketetapan MPR, undang-undang atau peraturan pemerintah pengganti undang-undang, peraturan pemerintah, peraturan presiden, lalu peraturan daerah.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-122",
     "source_id": "P5-TWK-03",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — NKRI",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-05.json",
     "question_file": "twk/03-soal.md",
     "answer_file": "twk/03-pembahasan.md",
@@ -3169,13 +3290,14 @@
       "E": "Dapat diubah oleh MPR dengan suara bulat"
     },
     "explanation": "Pasal 37 ayat (5) UUD 1945 menegaskan bahwa khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan. Ketentuan inilah yang mengunci bentuk negara secara konstitusional.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-123",
     "source_id": "P5-TWK-04",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — Pancasila",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-05.json",
     "question_file": "twk/03-soal.md",
     "answer_file": "twk/03-pembahasan.md",
@@ -3195,13 +3317,14 @@
       "E": "Negara hanya mengakui kepercayaan mayoritas"
     },
     "explanation": "Sila pertama dijabarkan dalam Pasal 29 UUD 1945 yang menjamin kemerdekaan beragama dan beribadat. Indonesia bukan negara agama, tetapi juga bukan negara sekuler yang memisahkan agama sepenuhnya.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-124",
     "source_id": "P5-TWK-05",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — UUD 1945",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-05.json",
     "question_file": "twk/03-soal.md",
     "answer_file": "twk/03-pembahasan.md",
@@ -3221,13 +3344,14 @@
       "E": "Badan Pemeriksa Keuangan"
     },
     "explanation": "Pasal 20A UUD 1945 menyebutkan DPR memiliki fungsi legislasi, fungsi anggaran, dan fungsi pengawasan, serta dilengkapi hak interpelasi, angket, dan menyatakan pendapat.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-125",
     "source_id": "P5-TWK-06",
     "category": "TWK",
-    "subtopic": "Pilar Negara",
+    "subtopic": "Empat konsensus — Bhinneka Tunggal Ika",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-05.json",
     "question_file": "twk/03-soal.md",
     "answer_file": "twk/03-pembahasan.md",
@@ -3247,7 +3371,8 @@
       "E": "Kebijakan yang menghapus identitas kelompok"
     },
     "explanation": "Semboyan Bhinneka Tunggal Ika menuntut kebijakan yang mengakui keberagaman sekaligus menjaga kesatuan. Menyeragamkan atau memisahkan sepenuhnya sama-sama menyimpang dari maknanya.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Pilar Negara"
   },
   {
     "id": "NET-TWK-126",
@@ -3273,7 +3398,8 @@
       "E": "Muhammad Yamin"
     },
     "explanation": "Sayuti Melik mengetik naskah proklamasi hasil tulisan tangan Soekarno dengan beberapa perubahan redaksional. Sukarni mengusulkan agar naskah ditandatangani atas nama bangsa Indonesia oleh Soekarno dan Hatta.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Sejarah Kebangsaan"
   },
   {
     "id": "NET-TWK-127",
@@ -3299,7 +3425,8 @@
       "E": "Kegagalan Konstituante menyusun undang-undang dasar baru"
     },
     "explanation": "Konstituante hasil Pemilu 1955 tidak berhasil menyepakati undang-undang dasar baru sehingga terjadi kebuntuan politik, yang kemudian dijawab dengan Dekrit Presiden 5 Juli 1959.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Sejarah Kebangsaan"
   },
   {
     "id": "NET-TWK-128",
@@ -3325,7 +3452,8 @@
       "E": "Menyerahkan pelayanan kepada aparat keamanan"
     },
     "explanation": "Di wilayah perbatasan, kualitas pelayanan negara menjadi penentu rasa keindonesiaan warga. Kehadiran negara yang nyata jauh lebih efektif daripada sekadar simbol.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-129",
@@ -3351,7 +3479,8 @@
       "E": "Menyeragamkan seluruh budaya daerah"
     },
     "explanation": "Inti Sumpah Pemuda adalah menyatukan perbedaan demi tujuan bersama. Wujud masa kininya adalah kolaborasi lintas latar belakang, bukan penyeragaman atau hafalan.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-130",
@@ -3377,7 +3506,8 @@
       "E": "Penghapusan peran negara dalam perekonomian"
     },
     "explanation": "Asas kekeluargaan dalam Pasal 33 diwujudkan melalui koperasi dan pemberdayaan usaha rakyat, sehingga kegiatan ekonomi tidak terpusat pada segelintir pelaku.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-131",
@@ -3403,7 +3533,8 @@
       "E": "Menyimpan lambang negara agar tidak rusak"
     },
     "explanation": "Penggunaan lambang negara diatur agar tetap terjaga kehormatannya. Menempatkannya di tempat layak dan tidak memakainya untuk tujuan yang merendahkan adalah wujud penghormatan yang benar.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Nasionalisme"
   },
   {
     "id": "NET-TWK-132",
@@ -3429,7 +3560,8 @@
       "E": "Penambahan petugas keamanan"
     },
     "explanation": "Kesiapsiagaan berarti kemampuan tetap berfungsi saat krisis. Rencana kesinambungan layanan memastikan negara tetap hadir bagi warga meski terjadi keadaan darurat.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-133",
@@ -3455,7 +3587,8 @@
       "E": "Pembangunan pelabuhan baru"
     },
     "explanation": "Penangkapan ikan ilegal oleh kapal asing dapat merugikan sumber daya serta kepentingan nasional. Kegiatan lain dalam opsi dapat berlangsung secara sah sesuai izin dan aturan. Jangan menyamakan seluruh zona laut: konsekuensi kedaulatan wilayah dan hak berdaulat bergantung pada lokasi serta ketentuan yang berlaku. Klaim sumber tentang frekuensi paling sering tidak dipertahankan.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-134",
@@ -3481,7 +3614,8 @@
       "E": "Membalas setiap berita bohong dengan bantahan panjang"
     },
     "explanation": "Disinformasi paling efektif dilawan dengan ketersediaan informasi resmi yang cepat dan mudah dipahami. Kekosongan informasi resmi justru menjadi ruang tumbuh bagi kabar bohong.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-135",
@@ -3507,7 +3641,8 @@
       "E": "Pengabdian sesuai profesi"
     },
     "explanation": "Bentuk keikutsertaan warga negara dalam usaha pertahanan meliputi pendidikan kewarganegaraan, pelatihan dasar kemiliteran, pengabdian sebagai prajurit, dan pengabdian sesuai profesi. Kegiatan usaha pribadi bukan bagian darinya.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-136",
@@ -3533,7 +3668,8 @@
       "E": "Meningkatkan produksi dalam negeri, memperbaiki distribusi, dan menjaga cadangan pangan"
     },
     "explanation": "Ketahanan pangan bertumpu pada ketersediaan, keterjangkauan, dan kesinambungan. Ketiganya dijawab lewat produksi dalam negeri, perbaikan distribusi, dan cadangan pangan yang memadai.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Bela Negara"
   },
   {
     "id": "NET-TWK-137",
@@ -3550,7 +3686,7 @@
       "E": "D",
       "C": "E"
     },
-    "question": "Seorang pejabat menerima tiket perjalanan dari perusahaan yang sedang mengajukan izin di instansinya. Perbuatan ini...",
+    "question": "Pemberian tiket perjalanan dari perusahaan yang sedang mengajukan izin kepada pejabat pemroses izin merupakan contoh pemberian yang...",
     "options": {
       "A": "Termasuk gratifikasi yang wajib ditolak atau dilaporkan",
       "B": "Dibolehkan bila tidak memengaruhi keputusan",
@@ -3559,7 +3695,8 @@
       "E": "Dibolehkan bila nilainya di bawah batas tertentu"
     },
     "explanation": "Pemberian yang berhubungan dengan jabatan dan berpotensi memengaruhi keputusan tergolong gratifikasi. Alasan nilainya kecil, tidak memengaruhi keputusan, atau diketahui atasan tidak menghapus kewajiban menolak atau melaporkan.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-138",
@@ -3576,7 +3713,7 @@
       "A": "D",
       "C": "E"
     },
-    "question": "Tindakan yang paling tepat ketika Anda ragu apakah suatu pemberian termasuk gratifikasi adalah...",
+    "question": "Prinsip kehati-hatian dalam pencegahan gratifikasi ketika status suatu pemberian belum jelas diterapkan melalui...",
     "options": {
       "A": "Menerima karena tidak ada larangan tertulis yang jelas",
       "B": "Berkonsultasi kepada unit pengendalian gratifikasi atau atasan sebelum mengambil sikap",
@@ -3585,7 +3722,8 @@
       "E": "Menolak tanpa mencari tahu ketentuannya"
     },
     "explanation": "Ketika ragu, konsultasi kepada unit yang berwenang memberi kepastian sekaligus meninggalkan jejak yang melindungi Anda. Menerima lebih dahulu justru mempersulit posisi Anda.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-139",
@@ -3611,7 +3749,8 @@
       "E": "Menghindari pemeriksaan dari pengawas"
     },
     "explanation": "Kehati-hatian bukan berarti tidak membelanjakan, melainkan memastikan setiap pengeluaran punya dasar hukum, bukti sah, dan kebutuhan nyata yang dapat dipertanggungjawabkan.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-140",
@@ -3637,7 +3776,8 @@
       "E": "Menitipkan tanda tangan kepada rekan bila terlambat"
     },
     "explanation": "Kejujuran pada hal kecil seperti daftar hadir menjadi ukuran paling sederhana dari integritas. Menitipkan tanda tangan termasuk pemalsuan dokumen kepegawaian.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-141",
@@ -3663,7 +3803,8 @@
       "E": "Memberikan promosi berdasarkan masa kerja semata"
     },
     "explanation": "Sistem merit menempatkan kualifikasi, kompetensi, dan kinerja sebagai dasar pengangkatan dan promosi, tanpa membedakan latar belakang politik, suku, agama, atau kondisi kecacatan.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-142",
@@ -3680,7 +3821,7 @@
       "D": "D",
       "B": "E"
     },
-    "question": "Seorang pegawai diminta atasan memberikan data internal kepada pihak luar tanpa dasar permintaan resmi. Sikap yang benar adalah...",
+    "question": "Prinsip integritas pengelolaan informasi ketika ada permintaan atasan memberikan data internal kepada pihak luar tanpa dasar resmi diwujudkan melalui...",
     "options": {
       "A": "Memberikan setelah menghapus identitas instansi",
       "B": "Memberikan sebagian data saja",
@@ -3689,7 +3830,8 @@
       "E": "Meminta dasar permintaan resmi dan menjelaskan ketentuan pengelolaan informasi sebelum memberikannya"
     },
     "explanation": "Perintah atasan tidak menghapus kewajiban mematuhi ketentuan pengelolaan informasi. Meminta dasar permintaan resmi melindungi instansi sekaligus pegawai yang menjalankannya.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Integritas"
   },
   {
     "id": "NET-TWK-143",
@@ -3715,7 +3857,8 @@
       "E": "Panitia mensosialisasikan program baru kepada warga."
     },
     "explanation": "Kata dasar sosialisasi berawalan huruf s, sehingga bila mendapat awalan me-, huruf s luluh menjadi ny. Bentuk bakunya adalah menyosialisasikan.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-144",
@@ -3741,7 +3884,8 @@
       "E": "mengpengaruhi"
     },
     "explanation": "Kata dasar pengaruh berawalan huruf p sehingga luluh menjadi m ketika mendapat awalan me-, menghasilkan bentuk baku memengaruhi.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-145",
@@ -3767,7 +3911,8 @@
       "E": "Menghilangkan kata tetapi"
     },
     "explanation": "Konjungsi meskipun dan tetapi tidak boleh dipakai bersamaan dalam satu kalimat karena keduanya menyatakan pertentangan. Salah satunya harus dihilangkan, dan yang paling tepat adalah kata tetapi.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-146",
@@ -3792,8 +3937,9 @@
       "D": "Cepat",
       "E": "Ringkas"
     },
-    "explanation": "Akurat berarti teliti, seksama, dan tepat benar. Di antara pilihan, kata tepat paling dekat maknanya, sedangkan saksama lebih menekankan kehati-hatian proses.",
-    "answer": "C"
+    "explanation": "Dalam konteks ketepatan informasi, akurat paling dekat dengan tepat. Jangan menyamakan ketepatan hasil dengan kecepatan atau perkiraan. Bentuk baku kata yang berarti teliti dan cermat ialah saksama, bukan seksama.",
+    "answer": "C",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-147",
@@ -3819,7 +3965,8 @@
       "E": "Ia memilih formasi itu atau formasi lainnya."
     },
     "explanation": "Konjungsi karena menandai hubungan sebab akibat. Pilihan lain menunjukkan hubungan penambahan, waktu, pertentangan, dan pilihan.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TWK-148",
@@ -3845,7 +3992,8 @@
       "E": "Lima belas orang peserta hadir dalam kegiatan tersebut."
     },
     "explanation": "Bilangan yang mengawali kalimat ditulis dengan huruf. Karena itu bentuk yang tepat adalah Lima belas, ditulis terpisah sesuai kaidah penulisan lambang bilangan.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Bahasa Indonesia"
   },
   {
     "id": "NET-TIU-001",
@@ -3871,7 +4019,8 @@
       "E": "Sawah"
     },
     "explanation": "Hubungannya adalah profesi dengan alat kerja utamanya. Stetoskop adalah alat yang digunakan dokter, sebagaimana cangkul adalah alat yang digunakan petani. Sawah adalah tempat, padi adalah hasil.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Analogi"
   },
   {
     "id": "NET-TIU-002",
@@ -3897,7 +4046,8 @@
       "E": "Istirahat"
     },
     "explanation": "Polanya adalah kondisi dengan tindakan yang menghilangkannya. Rasa haus diatasi dengan minum, rasa lelah diatasi dengan istirahat. Tidur hanyalah salah satu bentuk istirahat, sehingga cakupannya lebih sempit.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Analogi"
   },
   {
     "id": "NET-TIU-003",
@@ -3923,7 +4073,8 @@
       "E": "Semua pegawai yang datang tepat waktu pasti disiplin"
     },
     "explanation": "Jika semua yang disiplin datang tepat waktu, maka siapa pun yang tidak tepat waktu pasti tidak disiplin. Karena yang tidak tepat waktu hanya sebagian, kesimpulannya sebagian pegawai tidak disiplin. Pilihan E keliru karena membalik pernyataan umum.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-004",
@@ -3949,7 +4100,8 @@
       "E": "Tidak ada dokumen rahasia di ruang arsip"
     },
     "explanation": "Semua dokumen rahasia ada di brankas, sehingga dokumen yang tidak di brankas pasti tidak rahasia. Karena hal itu berlaku pada sebagian dokumen ruang arsip, kesimpulannya sebagian dokumen di ruang arsip tidak rahasia.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-005",
@@ -3975,7 +4127,8 @@
       "E": "Tidak dapat disimpulkan"
     },
     "explanation": "Ini adalah penalaran modus tollens: jika p maka q, dan q tidak terjadi, maka p juga tidak terjadi. Karena lapangan tidak basah, hujan pasti tidak turun. Alasan lapangan kering di pilihan B adalah informasi tambahan yang tidak diberikan.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-006",
@@ -4001,7 +4154,8 @@
       "E": "Tidak ada ASN yang absen"
     },
     "explanation": "Dari premis hanya diketahui bahwa mengikuti apel adalah kewajiban ASN. Rudi yang tidak apel bisa berarti dia bukan ASN, atau dia ASN yang tidak menjalankan kewajibannya. Menyimpulkan salah satu saja secara pasti adalah kesimpulan berlebihan.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-007",
@@ -4027,7 +4181,8 @@
       "E": "T"
     },
     "explanation": "Q paling bawah, P berada di atas R, R tepat di atas S, dan T bukan paling atas. Q, R, S, dan T tidak dapat menjadi puncak; maka P pasti paling atas. Posisi T tidak tunggal: dari bawah Q–T–S–R–P maupun Q–S–R–T–P memenuhi syarat. Pembahasan sumber yang menetapkan T selalu posisi kedua terlalu kuat.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-008",
@@ -4053,7 +4208,8 @@
       "E": "Budi"
     },
     "explanation": "Dedi mengisi Kamis, sehingga Senin sampai Rabu untuk Andi, Budi, dan Cici. Karena Budi tepat sehari sebelum Cici, pasangan Budi-Cici menempati Senin-Selasa atau Selasa-Rabu. Andi tidak boleh Senin, jadi Budi Senin, Cici Selasa, dan Andi Rabu.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-009",
@@ -4079,7 +4235,8 @@
       "E": "Sosiologi"
     },
     "explanation": "Urutan dari yang paling tebal: Sosiologi, Sejarah, Geografi, Ekonomi. Karena Ekonomi lebih tipis daripada Geografi yang sudah berada di bawah Sejarah, Ekonomi menjadi yang paling tipis.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-010",
@@ -4105,7 +4262,8 @@
       "E": "10.00"
     },
     "explanation": "Oki menempati sesi 13.00, sehingga Nina dan Putri mengisi 08.00 dan 10.00. Nina tidak boleh sesi pertama (08.00) dan Putri tidak boleh 10.00, sehingga Putri di 08.00 dan Nina di 10.00.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-011",
@@ -4131,7 +4289,8 @@
       "E": "108"
     },
     "explanation": "Setiap suku dikalikan 2 dari suku sebelumnya. Setelah 48, suku berikutnya adalah 48 x 2 = 96.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-012",
@@ -4157,7 +4316,8 @@
       "E": "37"
     },
     "explanation": "Selisih antarsuku bertambah dua: +3, +5, +7, +9, sehingga selisih berikutnya +11. Maka 26 + 11 = 37. Pola ini juga setara dengan n kuadrat ditambah 1.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-013",
@@ -4183,7 +4343,8 @@
       "E": "32"
     },
     "explanation": "Deret ini adalah bilangan kuadrat: 1, 4, 9, 16, 25 berasal dari 1 sampai 5 dikuadratkan. Suku berikutnya adalah 6 dikuadratkan yaitu 36.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-014",
@@ -4209,7 +4370,8 @@
       "E": "26"
     },
     "explanation": "Selisihnya bertambah satu setiap langkah: +2, +3, +4, +5, sehingga selisih berikutnya +6. Maka 19 + 6 = 25.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-015",
@@ -4235,7 +4397,8 @@
       "E": "68"
     },
     "explanation": "Pengurangannya mengecil satu demi satu: -8, -7, -6, -5, sehingga berikutnya -4. Maka 74 - 4 = 70.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-016",
@@ -4261,7 +4424,8 @@
       "E": "160"
     },
     "explanation": "45% dari 320 dihitung sebagai 0,45 x 320. Cara cepat: 10% = 32, maka 40% = 128, dan 5% = 16, sehingga totalnya 128 + 16 = 144.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-017",
@@ -4287,7 +4451,8 @@
       "E": "1,15"
     },
     "explanation": "Samakan penyebutnya menjadi 20: 3/4 = 15/20 dan 2/5 = 8/20. Jumlahnya 23/20 = 1,15.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-018",
@@ -4313,7 +4478,8 @@
       "E": "48"
     },
     "explanation": "2 pangkat 5 = 32 dan 3 pangkat 2 = 9, sehingga 32 x 9 = 288. Dibagi 6 hasilnya 48.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-019",
@@ -4339,7 +4505,8 @@
       "E": "44"
     },
     "explanation": "Perhatikan angka satuannya 4, sehingga akarnya berakhiran 2 atau 8. Karena 40 kuadrat = 1.600 dan 45 kuadrat = 2.025, jawabannya berada di antaranya, yaitu 42 (42 x 42 = 1.764).",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-020",
@@ -4365,7 +4532,8 @@
       "E": "112"
     },
     "explanation": "0,25 sama dengan seperempat, sehingga 480 dibagi 4 hasilnya 120.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-021",
@@ -4391,7 +4559,8 @@
       "E": "Rp185.000"
     },
     "explanation": "Diskon bertingkat dihitung berurutan, bukan dijumlahkan. Setelah diskon 20%: 250.000 x 0,8 = 200.000. Setelah potongan 10%: 200.000 x 0,9 = 180.000. Jika keliru menjumlahkan menjadi 30%, hasilnya 175.000 (pengecoh D).",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-022",
@@ -4417,7 +4586,8 @@
       "E": "75 km/jam"
     },
     "explanation": "Ubah waktu menjadi 2,5 jam. Kecepatan rata-rata = jarak dibagi waktu = 180 : 2,5 = 72 km/jam.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-023",
@@ -4443,7 +4613,8 @@
       "E": "6 hari"
     },
     "explanation": "Ini perbandingan berbalik nilai. Total beban kerja = 6 x 12 = 72 orang-hari. Dengan 9 orang, waktunya 72 : 9 = 8 hari.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-024",
@@ -4469,7 +4640,8 @@
       "E": "76"
     },
     "explanation": "Jumlah nilai lima siswa = 5 x 72 = 360. Setelah ditambah 84 menjadi 444, lalu dibagi 6 hasilnya 74.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-025",
@@ -4495,7 +4667,8 @@
       "E": "Rp120.000"
     },
     "explanation": "Selisih perbandingan adalah 5 - 3 = 2 bagian yang bernilai Rp40.000, sehingga 1 bagian = Rp20.000. Jumlah keduanya 3 + 5 = 8 bagian = 8 x 20.000 = Rp160.000.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-026",
@@ -4521,7 +4694,8 @@
       "E": "P lebih besar daripada Q"
     },
     "explanation": "P = 0,25 x 80 = 20 dan Q = 100 : 5 = 20. Keduanya bernilai sama.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Perbandingan Kuantitatif"
   },
   {
     "id": "NET-TIU-027",
@@ -4547,7 +4721,8 @@
       "E": "P lebih kecil daripada Q"
     },
     "explanation": "P = 3 x 3 x 3 x 3 = 81 dan Q = 4 x 4 x 4 = 64. Karena 81 lebih besar daripada 64, maka P lebih besar daripada Q.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Perbandingan Kuantitatif"
   },
   {
     "id": "NET-TIU-028",
@@ -4573,7 +4748,8 @@
       "E": "P lebih besar daripada Q"
     },
     "explanation": "P = (4 + 6 + 8 + 10) : 4 = 28 : 4 = 7. Data Q sudah terurut sehingga mediannya nilai tengah, yaitu 9. Karena 7 lebih kecil daripada 9, P lebih kecil daripada Q.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Perbandingan Kuantitatif"
   },
   {
     "id": "NET-TIU-029",
@@ -4599,7 +4775,8 @@
       "E": "○●●●●●"
     },
     "explanation": "Setiap langkah menambah satu lingkaran hitam, sementara lingkaran putih di depan tetap satu. Setelah empat lingkaran hitam, berikutnya adalah lima, sehingga polanya menjadi satu putih diikuti lima hitam.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Figural Serial"
   },
   {
     "id": "NET-TIU-030",
@@ -4625,7 +4802,8 @@
       "E": "◘"
     },
     "explanation": "Pada pasangan pertama, bagian yang terarsir berpindah dari sisi kiri ke sisi kanan pada bangun yang sama. Maka arsiran kotak sisi kiri harus berpindah ke sisi kanan, menghasilkan kotak dengan arsiran di kanan.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Figural Analogi"
   },
   {
     "id": "NET-TIU-031",
@@ -4651,7 +4829,8 @@
       "E": "Rina pegawai honorer"
     },
     "explanation": "Karena tidak ada honorer yang memiliki NIP, maka pemilik NIP pasti bukan honorer. Menyimpulkan Rina pegawai tetap adalah kesimpulan berlebihan karena premis tidak menyebutkan status lainnya.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-032",
@@ -4677,7 +4856,8 @@
       "E": "Jika laporan dibuat, maka anggaran disetujui"
     },
     "explanation": "Ini adalah silogisme hipotetis: jika p maka q, dan jika q maka r, sehingga jika p maka r. Pilihan E dan B keliru karena membalik atau menegasikan implikasi tanpa dasar.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-033",
@@ -4703,7 +4883,8 @@
       "E": "Tidak ada berkas dari kecamatan A yang lengkap"
     },
     "explanation": "Premis kedua tidak memastikan berkas kecamatan A itu berasal dari kelompok yang lengkap atau tidak, karena berkas bisa diproses karena sebab lain. Kesimpulan yang aman hanya bersifat kemungkinan.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-034",
@@ -4729,7 +4910,8 @@
       "E": "E, B, C, D"
     },
     "explanation": "Dari premis diperoleh D lebih dekat daripada C, C lebih dekat daripada B, dan E paling jauh. Maka urutannya D, C, B, E.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-035",
@@ -4755,7 +4937,8 @@
       "E": "Tidak dapat ditentukan"
     },
     "explanation": "Aset menempati Rabu dan Hibah menempati Kamis, sehingga Senin dan Selasa untuk Pajak dan Izin. Karena Pajak harus lebih dahulu, Pajak jatuh pada Senin dan Izin pada Selasa.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-036",
@@ -4781,7 +4964,8 @@
       "E": "Bima"
     },
     "explanation": "Urutan dari yang tertinggi: Dodi, Ali, Bima, Eka, Citra. Dodi paling tinggi karena melampaui Ali, sehingga posisi kedua ditempati Ali.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-037",
@@ -4807,7 +4991,8 @@
       "E": "149"
     },
     "explanation": "Polanya adalah dikalikan 2 lalu ditambah 1: 4 x 2 + 1 = 9, 9 x 2 + 1 = 19, dan seterusnya. Maka 79 x 2 + 1 = 159.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-038",
@@ -4833,7 +5018,8 @@
       "E": "36"
     },
     "explanation": "Setiap suku merupakan jumlah dua suku sebelumnya (pola Fibonacci). Maka 13 + 21 = 34.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-039",
@@ -4859,7 +5045,8 @@
       "E": "30, 60"
     },
     "explanation": "Pola berselang-seling: dikalikan 2 lalu dikurangi 2. Dari 28 dikurangi 2 menjadi 26, lalu 26 dikalikan 2 menjadi 52.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-040",
@@ -4885,7 +5072,8 @@
       "E": "144"
     },
     "explanation": "Deret ini adalah bilangan kubik: 1, 2, 3, dan 4 dipangkatkan tiga. Suku berikutnya adalah 5 pangkat 3 yaitu 125.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-041",
@@ -4911,7 +5099,8 @@
       "E": "S"
     },
     "explanation": "Loncatan huruf bertambah satu setiap langkah: A ke C melompat 2, C ke F melompat 3, F ke J melompat 4, J ke O melompat 5, sehingga berikutnya melompat 6 dari O menjadi U.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-042",
@@ -4937,7 +5126,8 @@
       "E": "66"
     },
     "explanation": "15% dari 240 adalah 36, dan 25% dari 160 adalah 40. Jumlahnya 36 + 40 = 76.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-043",
@@ -4963,7 +5153,8 @@
       "E": "1"
     },
     "explanation": "0,4 dikali 0,25 sama dengan 0,1. Kemudian 0,1 dibagi 0,05 sama dengan 2.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-044",
@@ -4989,7 +5180,8 @@
       "E": "26"
     },
     "explanation": "Dari 3x + 7 = 25 diperoleh 3x = 18 sehingga x = 6. Maka 5x - 4 = 30 - 4 = 26.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-045",
@@ -5015,7 +5207,8 @@
       "E": "11/24"
     },
     "explanation": "Samakan penyebut menjadi 24: 7/8 = 21/24 dan 1/3 = 8/24. Selisihnya 21/24 - 8/24 = 13/24.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-046",
@@ -5041,7 +5234,8 @@
       "E": "28"
     },
     "explanation": "Akar 225 adalah 15 dan akar 144 adalah 12. Jumlahnya 15 + 12 = 27.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-047",
@@ -5067,7 +5261,8 @@
       "E": "Rp237.600.000"
     },
     "explanation": "Harga sebelum potongan adalah 45 x 6.000.000 = 270.000.000. Potongan 12% berarti membayar 88%, yaitu 270.000.000 x 0,88 = 237.600.000.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-048",
@@ -5093,7 +5288,8 @@
       "E": "50 km"
     },
     "explanation": "Lama perjalanan dari 06.30 sampai 08.00 adalah 1,5 jam. Jarak = kecepatan x waktu = 40 x 1,5 = 60 km.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-049",
@@ -5119,7 +5315,8 @@
       "E": "60"
     },
     "explanation": "Jumlah perbandingan adalah 7 + 5 = 12 bagian untuk 144 orang, sehingga 1 bagian bernilai 12 orang. Pegawai perempuan sebanyak 5 bagian yaitu 5 x 12 = 60 orang.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-050",
@@ -5145,7 +5342,8 @@
       "E": "7 hari"
     },
     "explanation": "Dalam sehari A menyelesaikan 1/10 bagian dan B menyelesaikan 1/15 bagian. Bersama-sama mereka menyelesaikan 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6 bagian per hari, sehingga selesai dalam 6 hari.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-051",
@@ -5171,7 +5369,8 @@
       "E": "80"
     },
     "explanation": "Total nilai awal adalah 30 x 78 = 2.340. Perbaikan menambah 30 poin sehingga total menjadi 2.370. Rata-rata baru 2.370 : 30 = 79.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-052",
@@ -5197,7 +5396,8 @@
       "E": "2P sama dengan Q"
     },
     "explanation": "P = 0,2 x 150 = 30 dan Q = 0,15 x 200 = 30. Keduanya bernilai sama.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Perbandingan Kuantitatif"
   },
   {
     "id": "NET-TIU-053",
@@ -5223,7 +5423,8 @@
       "E": "2P sama dengan Q"
     },
     "explanation": "Keliling persegi = 4 x 9 = 36 cm. Keliling persegi panjang = 2 x (12 + 6) = 36 cm. Keduanya sama meskipun luasnya berbeda.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Perbandingan Kuantitatif"
   },
   {
     "id": "NET-TIU-054",
@@ -5249,7 +5450,8 @@
       "E": "P lebih kecil daripada Q"
     },
     "explanation": "Q = 2(x + 3) = 2x + 6, yang identik dengan P. Karena bentuknya sama untuk setiap nilai x, keduanya selalu bernilai sama.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Perbandingan Kuantitatif"
   },
   {
     "id": "NET-TIU-055",
@@ -5275,7 +5477,8 @@
       "E": "P sama dengan Q"
     },
     "explanation": "Bilangan prima yang lebih kecil dari 10 adalah 2, 3, 5, dan 7, sehingga P = 17. Karena 17 lebih kecil daripada 18, maka P lebih kecil daripada Q. Jebakan umum pada soal ini adalah menganggap 1 sebagai bilangan prima sehingga jumlahnya menjadi 18.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Perbandingan Kuantitatif"
   },
   {
     "id": "NET-TIU-056",
@@ -5301,7 +5504,8 @@
       "E": "↑"
     },
     "explanation": "Anak panah berputar searah jarum jam sebesar 45 derajat setiap langkah. Setelah arah tenggara, putaran berikutnya menghasilkan arah bawah.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Figural Serial"
   },
   {
     "id": "NET-TIU-057",
@@ -5327,7 +5531,8 @@
       "E": "151"
     },
     "explanation": "Polanya adalah dikalikan 2 lalu dikurangi 1: 6 x 2 - 1 = 11, 11 x 2 - 1 = 21, dan seterusnya. Maka 81 x 2 - 1 = 161.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-058",
@@ -5353,7 +5558,8 @@
       "E": "127"
     },
     "explanation": "Setiap suku dikalikan 2 lalu ditambah 1: 3 x 2 + 1 = 7, 7 x 2 + 1 = 15, dan seterusnya. Maka 63 x 2 + 1 = 127.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-059",
@@ -5379,7 +5585,8 @@
       "E": "36"
     },
     "explanation": "Selisihnya bertambah dua: +4, +6, +8, +10, sehingga selisih berikutnya +12. Maka 30 + 12 = 42. Pola ini juga setara dengan n dikali (n+1).",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-060",
@@ -5405,7 +5612,8 @@
       "E": "0"
     },
     "explanation": "Setiap suku dibagi 3 dari suku sebelumnya. Maka 3 dibagi 3 sama dengan 1.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-061",
@@ -5431,7 +5639,8 @@
       "E": "22, 28"
     },
     "explanation": "Selisih bertambah satu setiap langkah: +1, +2, +3, +4, +5, sehingga selisih berikutnya +6 lalu +7. Maka 16 + 6 = 22 dan 22 + 7 = 29.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-062",
@@ -5457,7 +5666,8 @@
       "E": "7"
     },
     "explanation": "Pola berselang-seling dibagi 2 lalu ditambah 2: 100 : 2 = 50, 50 + 2 = 52, 52 : 2 = 26, 26 + 2 = 28, 28 : 2 = 14. Maka langkah berikutnya adalah 14 + 2 = 16.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-063",
@@ -5483,7 +5693,8 @@
       "E": "27"
     },
     "explanation": "Deret ini adalah kuadrat dari 2, 3, 4, 5, 6, dan 7. Bilangan yang hilang adalah 5 kuadrat yaitu 25.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-064",
@@ -5509,7 +5720,8 @@
       "E": "108"
     },
     "explanation": "Setiap suku dikalikan 2. Maka 56 x 2 = 112.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-065",
@@ -5535,7 +5747,8 @@
       "E": "172"
     },
     "explanation": "Cara cepat: 10% dari 450 adalah 45, sehingga 30% = 135. Kemudian 6% = 27. Totalnya 135 + 27 = 162.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-066",
@@ -5561,7 +5774,8 @@
       "E": "8"
     },
     "explanation": "2/3 dikali 5/8 sama dengan 10/24 atau 5/12. Kemudian 5/12 dikali 12 sama dengan 5.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-067",
@@ -5587,7 +5801,8 @@
       "E": "4"
     },
     "explanation": "Pindahkan variabel ke satu ruas: 5a - 2a = 12 + 3 sehingga 3a = 15 dan a = 5.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-068",
@@ -5613,7 +5828,8 @@
       "E": "900"
     },
     "explanation": "12,5% setara dengan seperdelapan. Maka 6.400 dibagi 8 sama dengan 800.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-069",
@@ -5639,7 +5855,8 @@
       "E": "58"
     },
     "explanation": "Kerjakan tanda kurung lebih dahulu: 48 : 6 = 8 dan 15 - 8 = 7. Kemudian 8 x 7 = 56, lalu ditambah 4 menjadi 60.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-070",
@@ -5665,7 +5882,8 @@
       "E": "1/3"
     },
     "explanation": "Pembagian pecahan diubah menjadi perkalian dengan kebalikannya: 3/4 dikali 16/9 sama dengan 48/36 yang disederhanakan menjadi 4/3.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-071",
@@ -5691,7 +5909,8 @@
       "E": "48"
     },
     "explanation": "Gunakan selisih kuadrat: (15 + 13) dikali (15 - 13) sama dengan 28 dikali 2 yaitu 56. Cara panjangnya 225 - 169 = 56.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-072",
@@ -5717,7 +5936,8 @@
       "E": "3"
     },
     "explanation": "x + y = 0,7 dan y - x = 0,3. Maka 0,7 dibagi 0,3 sama dengan 7/3 atau kira-kira 2,33.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-073",
@@ -5743,7 +5963,8 @@
       "E": "750"
     },
     "explanation": "25% dari 1.000 adalah 250 sehingga sisanya 750. Lalu 10% dari 750 adalah 75, sehingga hasil akhirnya 750 + 75 = 825.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-074",
@@ -5769,7 +5990,8 @@
       "E": "66"
     },
     "explanation": "S-1 dan S-2 bersama-sama 50% dari 120, yaitu 60 orang. Sisanya juga 50% yaitu 60 orang.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-075",
@@ -5795,7 +6017,8 @@
       "E": "Rp240.000"
     },
     "explanation": "Keuntungan 25% dari 180.000 adalah 45.000. Maka harga jualnya 180.000 + 45.000 = 225.000.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-076",
@@ -5821,7 +6044,8 @@
       "E": "600 liter"
     },
     "explanation": "Kekurangannya adalah 2/5 bagian yang setara 240 liter, sehingga 1/5 bagian sama dengan 120 liter. Kapasitas penuh adalah 5 bagian yaitu 600 liter.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-077",
@@ -5847,7 +6071,8 @@
       "E": "4 jam"
     },
     "explanation": "Karena bergerak berlawanan arah, kecepatan saling menjauh dijumlahkan menjadi 105 km/jam. Waktu = 315 : 105 = 3 jam.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-078",
@@ -5873,7 +6098,8 @@
       "E": "15 hari"
     },
     "explanation": "Total beban 12 x 20 = 240 orang-hari. Selama 5 hari terpakai 12 x 5 = 60, menyisakan 180 orang-hari. Dengan 9 orang tersisa, waktunya 180 : 9 = 20 hari.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-079",
@@ -5899,7 +6125,8 @@
       "E": "82"
     },
     "explanation": "Total nilai 8 peserta adalah 8 x 76 = 608. Setelah dikurangi 58 dan 64, sisanya 486 untuk 6 peserta. Rata-ratanya 486 : 6 = 81.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-080",
@@ -5925,7 +6152,8 @@
       "E": "Lebih rendah 4%"
     },
     "explanation": "Misalkan harga awal 100. Setelah naik 20% menjadi 120, lalu turun 20% dari 120 yaitu berkurang 24 menjadi 96. Harga akhir 4% lebih rendah daripada semula.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-081",
@@ -5951,7 +6179,8 @@
       "E": "Rp1.100.000"
     },
     "explanation": "Anggaran dibagi jumlah peserta baru: 84.000.000 : 70 = 1.200.000 per peserta. Sebelumnya biaya per peserta adalah 1.400.000.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-082",
@@ -5977,7 +6206,8 @@
       "E": "Rp330.000"
     },
     "explanation": "Selisih C dan A adalah 5 - 2 = 3 bagian bernilai Rp90.000, sehingga 1 bagian = Rp30.000. Jumlah seluruhnya 2 + 3 + 5 = 10 bagian yaitu Rp300.000.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-083",
@@ -6003,7 +6233,8 @@
       "E": "P lebih kecil daripada Q"
     },
     "explanation": "P = 0,4 x 250 = 100 dan Q = 0,25 x 400 = 100. Keduanya bernilai sama.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Perbandingan Kuantitatif"
   },
   {
     "id": "NET-TIU-084",
@@ -6029,7 +6260,8 @@
       "E": "P lebih kecil daripada Q"
     },
     "explanation": "Luas persegi = 8 x 8 = 64 cm persegi. Luas segitiga = setengah x 16 x 9 = 72 cm persegi. Karena 64 lebih kecil daripada 72, maka P lebih kecil daripada Q.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Perbandingan Kuantitatif"
   },
   {
     "id": "NET-TIU-085",
@@ -6055,7 +6287,8 @@
       "E": "P sama dengan Q"
     },
     "explanation": "P = 64 dan Q = 64. Keduanya sama karena 8 sama dengan 2 pangkat 3, sehingga 8 pangkat 2 sama dengan 2 pangkat 6.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Perbandingan Kuantitatif"
   },
   {
     "id": "NET-TIU-086",
@@ -6081,7 +6314,8 @@
       "E": "P lebih besar daripada Q"
     },
     "explanation": "P−Q = (n+3)−3n = 3−2n. Karena n bilangan bulat lebih besar dari 1, n≥2 sehingga 3−2n≤−1<0. Maka P<Q untuk seluruh domain. Contoh n=2 atau 3 saja belum merupakan pembuktian umum.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Perbandingan Kuantitatif"
   },
   {
     "id": "NET-TIU-087",
@@ -6107,7 +6341,8 @@
       "E": "2P sama dengan Q"
     },
     "explanation": "P = (12 + 15 + 21) : 3 = 48 : 3 = 16. Data Q sudah terurut sehingga mediannya adalah nilai tengah, yaitu 16. Karena keduanya bernilai 16, maka P sama dengan Q.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Perbandingan Kuantitatif"
   },
   {
     "id": "NET-TIU-088",
@@ -6133,7 +6368,8 @@
       "E": "Sebagian data di server ini belum tentu dapat dipublikasikan"
     },
     "explanation": "Premis hanya menyatakan data terverifikasi boleh dipublikasikan, tidak menyatakan sebaliknya. Data yang belum diverifikasi karenanya belum tentu boleh dipublikasikan, bukan pasti dilarang.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-089",
@@ -6159,7 +6395,8 @@
       "E": "Kepegawaian, Keuangan, Aset, Pengadaan, Kinerja"
     },
     "explanation": "Kepegawaian mengunci posisi pertama dan Kinerja posisi terakhir. Sisa tiga posisi diisi Keuangan, Aset, dan Pengadaan dengan urutan Keuangan sebelum Aset dan Aset sebelum Pengadaan.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-090",
@@ -6185,7 +6422,8 @@
       "E": "Mungkin ada pegawai keuangan yang berasal dari kantor cabang"
     },
     "explanation": "Premis kedua tidak memastikan bagian mana dari peserta pelatihan yang berasal dari cabang. Karena itu keterkaitan dengan pegawai keuangan hanya bersifat kemungkinan.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-091",
@@ -6211,7 +6449,8 @@
       "E": "Permohonan Rita ditolak"
     },
     "explanation": "Penalaran modus tollens: jika p maka q, dan q tidak terjadi, maka p juga tidak terjadi. Karena permohonan tidak diproses, berkasnya pasti tidak lengkap.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-092",
@@ -6237,7 +6476,8 @@
       "E": "Tidak dapat disimpulkan"
     },
     "explanation": "Karena dokumen kedaluwarsa tidak dapat digunakan, sedangkan seluruh dokumen di lemari itu dapat digunakan, maka tidak ada satu pun dokumen di lemari tersebut yang kedaluwarsa.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-093",
@@ -6263,7 +6503,8 @@
       "E": "Hari ini hujan deras"
     },
     "explanation": "Rangkaian implikasi memberi hasil: jika hujan deras maka lalu lintas macet. Karena lalu lintas tidak macet, maka hujan deras tidak terjadi.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-094",
@@ -6289,7 +6530,8 @@
       "E": "Semua kegiatan di unit ini dianggarkan"
     },
     "explanation": "Karena semua kegiatan yang dianggarkan memiliki laporan, maka kegiatan tanpa laporan pasti tidak dianggarkan. Hal itu berlaku pada sebagian kegiatan unit tersebut.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-095",
@@ -6315,7 +6557,8 @@
       "E": "Doni membawa surat izin"
     },
     "explanation": "Karena semua yang terlambat tidak boleh masuk, maka orang yang diperkenankan masuk pasti tidak terlambat. Menyimpulkan bahwa Doni datang paling awal adalah kesimpulan berlebihan.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-096",
@@ -6341,7 +6584,8 @@
       "E": "Sebagian arsip digital tidak memiliki cadangan"
     },
     "explanation": "Sebagian arsip disimpan digital, dan seluruh arsip digital memiliki cadangan. Maka sebagian arsip dipastikan memiliki cadangan, tanpa memastikan sisanya.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-097",
@@ -6367,7 +6611,8 @@
       "E": "Bayu"
     },
     "explanation": "Urutan dari tertinggi: Eka, Bayu, Fajar, Cinta, Dewi. Eka melampaui Bayu yang sudah berada di atas Fajar dan Cinta, sehingga Eka tertinggi.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-098",
@@ -6393,7 +6638,8 @@
       "E": "Tidak dapat ditentukan"
     },
     "explanation": "Perencanaan mengunci lantai 4 dan Keuangan tidak boleh di lantai 1. Pasangan Umum-Hukum yang berurutan hanya muat di lantai 1 dan 2, sehingga Umum di lantai 1, Hukum di lantai 2, dan Keuangan di lantai 3.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-099",
@@ -6419,7 +6665,8 @@
       "E": "Sabtu"
     },
     "explanation": "R mengunci Rabu dan T mengunci Sabtu, sedangkan P menempati Senin. Sisa hari untuk Q, S, dan satu berkas lain adalah Selasa, Kamis, dan Jumat. Karena S harus tepat sehari setelah Q, pasangan yang mungkin hanya Kamis dan Jumat, sehingga Q pada Kamis.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-100",
@@ -6445,7 +6692,8 @@
       "E": "Ani, Budi, Citra, Dedi, Eka"
     },
     "explanation": "Dari premis diperoleh Ani sebelum Budi, Budi sebelum Citra, Citra sebelum Dedi, dan Eka paling akhir. Urutannya menjadi Ani, Budi, Citra, Dedi, Eka.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-101",
@@ -6471,7 +6719,8 @@
       "E": "B"
     },
     "explanation": "Lemari C sudah terisi dokumen keuangan, dan dokumen kepegawaian tidak boleh di lemari B. Maka satu-satunya kemungkinan tersisa adalah lemari A.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-102",
@@ -6497,7 +6746,8 @@
       "E": "April"
     },
     "explanation": "Dedi mengisi Januari dan Bela mengisi Maret, menyisakan Februari, April, dan Mei untuk Andi, Cita, dan Eka. Andi tidak boleh Mei, jadi Andi di Februari atau April. Jika Andi di Februari, Cita harus di Maret yang sudah terisi Bela, sehingga tidak mungkin. Maka Andi di April, Cita di Mei, dan Eka di Februari.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-103",
@@ -6523,7 +6773,8 @@
       "E": "Statistik"
     },
     "explanation": "Statistik mengunci tingkat 1, menyisakan tingkat 2, 3, dan 4 untuk Ekonomi, Hukum, dan Manajemen. Pasangan Ekonomi-Hukum yang berurutan hanya mungkin di tingkat 2-3 atau 3-4. Jika di tingkat 2-3, Manajemen jatuh di tingkat 4 yang dilarang. Maka Ekonomi di tingkat 3, Hukum di tingkat 4, dan Manajemen di tingkat 2, sehingga Hukum berada paling atas.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-104",
@@ -6549,7 +6800,8 @@
       "E": "98"
     },
     "explanation": "Polanya adalah dikalikan 2 lalu dikurangi 2: 5 x 2 - 2 = 8, 8 x 2 - 2 = 14, dan seterusnya. Maka 50 x 2 - 2 = 98.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-105",
@@ -6575,7 +6827,8 @@
       "E": "21"
     },
     "explanation": "Deret ini adalah bilangan prima berurutan. Setelah 13, bilangan prima berikutnya adalah 17 karena 15 habis dibagi 3 dan 5.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-106",
@@ -6601,7 +6854,8 @@
       "E": "T"
     },
     "explanation": "Loncatan huruf bertambah satu: B ke D melompat 2, D ke G melompat 3, G ke K melompat 4, K ke P melompat 5, sehingga berikutnya melompat 6 dari P menjadi V.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-107",
@@ -6627,7 +6881,8 @@
       "E": "130"
     },
     "explanation": "Karena bilangan pokoknya sama, persentasenya dapat dijumlahkan lebih dahulu: 18% + 22% = 40%. Maka 0,4 x 350 = 140.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-108",
@@ -6653,7 +6908,8 @@
       "E": "9"
     },
     "explanation": "Ruas kiri dijabarkan menjadi 4x - 8 = 2x + 6. Pindahkan variabel: 2x = 14 sehingga x = 7.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-109",
@@ -6679,7 +6935,8 @@
       "E": "54"
     },
     "explanation": "Bagian orang ketiga adalah 100% dikurangi 75%, yaitu 25%. Maka 0,25 x 240 = 60 halaman.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-110",
@@ -6705,7 +6962,8 @@
       "E": "10 bulan"
     },
     "explanation": "Jumlah bulan diperoleh dari 5.400.000 dibagi 450.000, yaitu 12 bulan.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TIU-111",
@@ -6731,7 +6989,8 @@
       "E": "△△"
     },
     "explanation": "Pola berselang-seling antara dua susunan yang saling bertukar posisi. Karena susunan keempat adalah segitiga kosong diikuti segitiga terisi, susunan kelima kembali ke bentuk pertama.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Figural Serial"
   },
   {
     "id": "NET-TIU-112",
@@ -6757,7 +7016,8 @@
       "E": "A"
     },
     "explanation": "C di urutan 1, E di urutan 2, dan F di urutan 6, menyisakan urutan 3, 4, dan 5 untuk A, B, dan D. Pasangan B tepat sebelum D dapat menempati 3-4 (dengan A di 5) atau 4-5 (dengan A di 3). Keduanya sama-sama memenuhi syarat A setelah E, sehingga urutan keempat tidak dapat ditentukan secara pasti.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-113",
@@ -6783,7 +7043,8 @@
       "E": "Bayu, Andi, Cakra, Dodi"
     },
     "explanation": "Dari premis diperoleh Dodi lebih tinggi daripada Andi, Andi lebih tinggi daripada Bayu, dan Bayu lebih tinggi daripada Cakra. Urutan dari terpendek menjadi Cakra, Bayu, Andi, Dodi.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-114",
@@ -6809,7 +7070,8 @@
       "E": "X atau Z"
     },
     "explanation": "Y mengunci hari ketiga dan X tidak boleh hari pertama, sehingga hari pertama hanya dapat diisi Z, dan X mengisi hari kedua.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-115",
@@ -6835,7 +7097,8 @@
       "E": "Merah"
     },
     "explanation": "Dari bawah ke atas: Hitam, Kuning, Merah, Putih, Biru. Hitam mengunci posisi terbawah, Kuning berada di antara Hitam dan Merah, lalu berturut-turut Merah, Putih, dan Biru di puncak.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-116",
@@ -6861,7 +7124,8 @@
       "E": "Meja 2 dan 6"
     },
     "explanation": "Meja yang bersebelahan dengan meja 3 hanyalah meja 2 dan meja 4. Karena Sinta dilarang bersebelahan dengan Rina, kedua meja itulah yang tidak mungkin ia tempati, sedangkan meja 1, 5, dan 6 masih terbuka.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-117",
@@ -6887,7 +7151,8 @@
       "E": "Sari dan Tono"
     },
     "explanation": "Kedua syarat harus dipenuhi bersamaan. Rudi gugur karena pengalaman kurang, Sari gugur karena nilai kurang, dan hanya Tono yang memenuhi keduanya.",
-    "answer": "A"
+    "answer": "A",
+    "source_subtopic": "Analitis"
   },
   {
     "id": "NET-TIU-118",
@@ -6913,7 +7178,8 @@
       "E": "Semua laporan unit ini terlambat"
     },
     "explanation": "Karena semua laporan terlambat dikenai catatan, maka laporan yang tidak dikenai catatan pasti tidak terlambat. Kondisi itu berlaku pada sebagian laporan unit tersebut.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-119",
@@ -6939,7 +7205,8 @@
       "E": "Pelatihan tidak diadakan"
     },
     "explanation": "Penalaran modus tollens: karena akibat yang dijanjikan tidak terjadi, maka sebabnya juga tidak terjadi. Menyimpulkan peserta berkurang adalah kesimpulan berlebihan.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-120",
@@ -6965,7 +7232,8 @@
       "E": "Sebagian pegawai kantor ini wajib memiliki surat izin mengemudi"
     },
     "explanation": "Kewajiban melekat pada pengemudi, dan sebagian pegawai adalah pengemudi. Maka sebagian pegawai terkena kewajiban tersebut, tanpa memastikan pegawai lainnya.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Silogisme"
   },
   {
     "id": "NET-TIU-121",
@@ -6991,7 +7259,8 @@
       "E": "24"
     },
     "explanation": "Deret ini adalah bilangan segitiga dengan selisih bertambah satu: +2, +3, +4, +5, sehingga selisih berikutnya +6. Maka 15 + 6 = 21.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-122",
@@ -7017,7 +7286,8 @@
       "E": "6"
     },
     "explanation": "Setiap suku dibagi dua dari suku sebelumnya. Maka 8 dibagi 2 sama dengan 4.",
-    "answer": "C"
+    "answer": "C",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-123",
@@ -7043,7 +7313,8 @@
       "E": "26"
     },
     "explanation": "Selisihnya bertambah dua: +3, +5, +7, +9, +11. Maka setelah 18 ditambah 9 menjadi 27, lalu ditambah 11 menjadi 38.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-124",
@@ -7069,7 +7340,8 @@
       "E": "O"
     },
     "explanation": "Setiap huruf melompat tiga posisi: C ke F, F ke I, I ke L. Tiga posisi setelah L adalah O.",
-    "answer": "E"
+    "answer": "E",
+    "source_subtopic": "Deret Angka"
   },
   {
     "id": "NET-TIU-125",
@@ -7095,7 +7367,8 @@
       "E": "41"
     },
     "explanation": "60% dari 45 adalah 27, dan 40% dari 30 adalah 12. Jumlahnya 27 + 12 = 39.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-126",
@@ -7121,7 +7394,8 @@
       "E": "12"
     },
     "explanation": "Ruas kiri dijabarkan menjadi 2x + 10 = 3x - 4. Pindahkan variabel: 10 + 4 = 3x - 2x sehingga x = 14.",
-    "answer": "B"
+    "answer": "B",
+    "source_subtopic": "Berhitung"
   },
   {
     "id": "NET-TIU-127",
@@ -7147,7 +7421,8 @@
       "E": "640"
     },
     "explanation": "Luas ruangan 12 x 8 = 96 meter persegi. Luas satu ubin 0,4 x 0,4 = 0,16 meter persegi. Jumlah ubin = 96 dibagi 0,16 = 600 buah.",
-    "answer": "D"
+    "answer": "D",
+    "source_subtopic": "Soal Cerita"
   },
   {
     "id": "NET-TKP-001",
@@ -7179,7 +7454,8 @@
       "C": 1,
       "D": 2,
       "E": 4
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-002",
@@ -7211,7 +7487,8 @@
       "C": 1,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-003",
@@ -7243,7 +7520,8 @@
       "C": 4,
       "D": 3,
       "E": 5
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-004",
@@ -7275,7 +7553,8 @@
       "C": 4,
       "D": 1,
       "E": 3
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-005",
@@ -7307,7 +7586,8 @@
       "C": 4,
       "D": 2,
       "E": 5
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-006",
@@ -7339,7 +7619,8 @@
       "C": 5,
       "D": 1,
       "E": 4
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-007",
@@ -7371,7 +7652,8 @@
       "C": 1,
       "D": 5,
       "E": 4
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-008",
@@ -7403,7 +7685,8 @@
       "C": 3,
       "D": 5,
       "E": 1
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-009",
@@ -7435,7 +7718,8 @@
       "C": 2,
       "D": 3,
       "E": 1
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-010",
@@ -7467,7 +7751,8 @@
       "C": 1,
       "D": 3,
       "E": 5
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-011",
@@ -7499,7 +7784,8 @@
       "C": 1,
       "D": 4,
       "E": 3
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-012",
@@ -7531,7 +7817,8 @@
       "C": 2,
       "D": 1,
       "E": 4
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-013",
@@ -7563,7 +7850,8 @@
       "C": 4,
       "D": 1,
       "E": 3
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-014",
@@ -7595,7 +7883,8 @@
       "C": 2,
       "D": 5,
       "E": 3
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-015",
@@ -7627,7 +7916,8 @@
       "C": 1,
       "D": 5,
       "E": 4
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-016",
@@ -7659,7 +7949,8 @@
       "C": 3,
       "D": 2,
       "E": 4
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-017",
@@ -7691,7 +7982,8 @@
       "C": 1,
       "D": 2,
       "E": 4
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-018",
@@ -7723,7 +8015,8 @@
       "C": 2,
       "D": 3,
       "E": 4
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-019",
@@ -7755,7 +8048,8 @@
       "C": 1,
       "D": 4,
       "E": 3
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-020",
@@ -7787,7 +8081,8 @@
       "C": 1,
       "D": 3,
       "E": 5
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-021",
@@ -7819,7 +8114,8 @@
       "C": 4,
       "D": 1,
       "E": 3
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-022",
@@ -7851,7 +8147,8 @@
       "C": 4,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-023",
@@ -7883,7 +8180,8 @@
       "C": 1,
       "D": 2,
       "E": 3
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-024",
@@ -7915,7 +8213,8 @@
       "C": 5,
       "D": 3,
       "E": 4
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-025",
@@ -7947,7 +8246,8 @@
       "C": 4,
       "D": 2,
       "E": 5
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-026",
@@ -7979,7 +8279,8 @@
       "C": 1,
       "D": 2,
       "E": 4
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-027",
@@ -8011,7 +8312,8 @@
       "C": 1,
       "D": 5,
       "E": 4
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-028",
@@ -8043,7 +8345,8 @@
       "C": 1,
       "D": 2,
       "E": 4
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-029",
@@ -8075,7 +8378,8 @@
       "C": 2,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-030",
@@ -8107,7 +8411,8 @@
       "C": 5,
       "D": 4,
       "E": 3
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-031",
@@ -8139,7 +8444,8 @@
       "C": 2,
       "D": 4,
       "E": 1
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-032",
@@ -8171,7 +8477,8 @@
       "C": 3,
       "D": 4,
       "E": 2
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-033",
@@ -8203,7 +8510,8 @@
       "C": 5,
       "D": 4,
       "E": 3
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-034",
@@ -8235,7 +8543,8 @@
       "C": 5,
       "D": 1,
       "E": 3
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-035",
@@ -8267,7 +8576,8 @@
       "C": 1,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-036",
@@ -8299,7 +8609,8 @@
       "C": 4,
       "D": 2,
       "E": 5
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-037",
@@ -8331,7 +8642,8 @@
       "C": 1,
       "D": 2,
       "E": 5
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-038",
@@ -8363,7 +8675,8 @@
       "C": 1,
       "D": 5,
       "E": 2
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-039",
@@ -8395,7 +8708,8 @@
       "C": 3,
       "D": 2,
       "E": 1
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-040",
@@ -8427,7 +8741,8 @@
       "C": 2,
       "D": 1,
       "E": 5
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-041",
@@ -8459,7 +8774,8 @@
       "C": 5,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-042",
@@ -8491,7 +8807,8 @@
       "C": 4,
       "D": 2,
       "E": 5
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-043",
@@ -8523,7 +8840,8 @@
       "C": 3,
       "D": 2,
       "E": 4
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-044",
@@ -8555,7 +8873,8 @@
       "C": 4,
       "D": 1,
       "E": 5
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-045",
@@ -8587,7 +8906,8 @@
       "C": 3,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-046",
@@ -8619,7 +8939,8 @@
       "C": 4,
       "D": 5,
       "E": 3
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-047",
@@ -8651,7 +8972,8 @@
       "C": 4,
       "D": 1,
       "E": 5
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-048",
@@ -8683,7 +9005,8 @@
       "C": 5,
       "D": 3,
       "E": 1
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-049",
@@ -8715,7 +9038,8 @@
       "C": 5,
       "D": 4,
       "E": 1
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-050",
@@ -8747,7 +9071,8 @@
       "C": 2,
       "D": 4,
       "E": 1
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-051",
@@ -8779,7 +9104,8 @@
       "C": 3,
       "D": 2,
       "E": 1
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-052",
@@ -8811,7 +9137,8 @@
       "C": 5,
       "D": 4,
       "E": 2
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-053",
@@ -8843,7 +9170,8 @@
       "C": 4,
       "D": 2,
       "E": 3
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-054",
@@ -8875,7 +9203,8 @@
       "C": 1,
       "D": 2,
       "E": 5
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-055",
@@ -8907,7 +9236,8 @@
       "C": 2,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-056",
@@ -8939,7 +9269,8 @@
       "C": 3,
       "D": 4,
       "E": 1
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-057",
@@ -8971,7 +9302,8 @@
       "C": 2,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-058",
@@ -9003,7 +9335,8 @@
       "C": 1,
       "D": 2,
       "E": 5
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-059",
@@ -9035,7 +9368,8 @@
       "C": 5,
       "D": 1,
       "E": 3
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-060",
@@ -9067,7 +9401,8 @@
       "C": 4,
       "D": 3,
       "E": 5
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-061",
@@ -9099,7 +9434,8 @@
       "C": 2,
       "D": 3,
       "E": 1
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-062",
@@ -9131,7 +9467,8 @@
       "C": 3,
       "D": 4,
       "E": 2
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-063",
@@ -9163,7 +9500,8 @@
       "C": 2,
       "D": 1,
       "E": 3
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-064",
@@ -9195,7 +9533,8 @@
       "C": 3,
       "D": 5,
       "E": 2
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-065",
@@ -9227,7 +9566,8 @@
       "C": 1,
       "D": 2,
       "E": 5
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-066",
@@ -9259,7 +9599,8 @@
       "C": 1,
       "D": 4,
       "E": 3
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-067",
@@ -9291,7 +9632,8 @@
       "C": 5,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-068",
@@ -9323,7 +9665,8 @@
       "C": 1,
       "D": 5,
       "E": 3
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-069",
@@ -9355,7 +9698,8 @@
       "C": 3,
       "D": 5,
       "E": 4
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-070",
@@ -9387,7 +9731,8 @@
       "C": 2,
       "D": 4,
       "E": 3
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-071",
@@ -9419,7 +9764,8 @@
       "C": 5,
       "D": 3,
       "E": 1
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-072",
@@ -9451,7 +9797,8 @@
       "C": 2,
       "D": 4,
       "E": 3
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-073",
@@ -9483,7 +9830,8 @@
       "C": 3,
       "D": 2,
       "E": 4
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-074",
@@ -9515,7 +9863,8 @@
       "C": 1,
       "D": 5,
       "E": 3
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-075",
@@ -9547,7 +9896,8 @@
       "C": 3,
       "D": 2,
       "E": 1
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-076",
@@ -9579,7 +9929,8 @@
       "C": 2,
       "D": 3,
       "E": 1
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-077",
@@ -9611,7 +9962,8 @@
       "C": 2,
       "D": 3,
       "E": 4
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-078",
@@ -9643,7 +9995,8 @@
       "C": 2,
       "D": 3,
       "E": 5
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-079",
@@ -9675,7 +10028,8 @@
       "C": 4,
       "D": 3,
       "E": 1
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-080",
@@ -9707,7 +10061,8 @@
       "C": 1,
       "D": 5,
       "E": 4
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-081",
@@ -9739,7 +10094,8 @@
       "C": 3,
       "D": 5,
       "E": 1
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-082",
@@ -9771,7 +10127,8 @@
       "C": 2,
       "D": 5,
       "E": 4
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-083",
@@ -9803,13 +10160,14 @@
       "C": 2,
       "D": 4,
       "E": 3
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-084",
     "source_id": "P2-TKP-39",
     "category": "TKP",
-    "subtopic": "Anti Radikalisme",
+    "subtopic": "Sosial Budaya",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-02.json",
     "question_file": "tkp/02-soal.md",
     "answer_file": "tkp/02-pembahasan.md",
@@ -9835,7 +10193,8 @@
       "C": 3,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-085",
@@ -9867,7 +10226,8 @@
       "C": 3,
       "D": 5,
       "E": 2
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-086",
@@ -9899,7 +10259,8 @@
       "C": 1,
       "D": 5,
       "E": 2
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-087",
@@ -9931,7 +10292,8 @@
       "C": 1,
       "D": 2,
       "E": 4
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-088",
@@ -9963,13 +10325,14 @@
       "C": 3,
       "D": 2,
       "E": 5
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-089",
     "source_id": "P2-TKP-44",
     "category": "TKP",
-    "subtopic": "Anti Radikalisme",
+    "subtopic": "Profesionalisme",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-02.json",
     "question_file": "tkp/02-soal.md",
     "answer_file": "tkp/02-pembahasan.md",
@@ -9995,7 +10358,8 @@
       "C": 5,
       "D": 4,
       "E": 3
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-090",
@@ -10027,7 +10391,8 @@
       "C": 1,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-091",
@@ -10059,7 +10424,8 @@
       "C": 3,
       "D": 4,
       "E": 2
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-092",
@@ -10091,7 +10457,8 @@
       "C": 3,
       "D": 1,
       "E": 4
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-093",
@@ -10123,7 +10490,8 @@
       "C": 4,
       "D": 3,
       "E": 5
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-094",
@@ -10155,7 +10523,8 @@
       "C": 2,
       "D": 1,
       "E": 3
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-095",
@@ -10187,7 +10556,8 @@
       "C": 5,
       "D": 4,
       "E": 3
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-096",
@@ -10219,7 +10589,8 @@
       "C": 3,
       "D": 1,
       "E": 5
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-097",
@@ -10251,7 +10622,8 @@
       "C": 2,
       "D": 4,
       "E": 1
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-098",
@@ -10283,7 +10655,8 @@
       "C": 3,
       "D": 5,
       "E": 2
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-099",
@@ -10315,7 +10688,8 @@
       "C": 5,
       "D": 3,
       "E": 4
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-100",
@@ -10347,7 +10721,8 @@
       "C": 1,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-101",
@@ -10379,7 +10754,8 @@
       "C": 4,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-102",
@@ -10411,7 +10787,8 @@
       "C": 5,
       "D": 2,
       "E": 1
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-103",
@@ -10443,7 +10820,8 @@
       "C": 4,
       "D": 2,
       "E": 1
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-104",
@@ -10475,7 +10853,8 @@
       "C": 4,
       "D": 1,
       "E": 3
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-105",
@@ -10507,7 +10886,8 @@
       "C": 1,
       "D": 2,
       "E": 4
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-106",
@@ -10539,7 +10919,8 @@
       "C": 5,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-107",
@@ -10571,7 +10952,8 @@
       "C": 2,
       "D": 3,
       "E": 1
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-108",
@@ -10603,7 +10985,8 @@
       "C": 1,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-109",
@@ -10635,7 +11018,8 @@
       "C": 1,
       "D": 3,
       "E": 4
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-110",
@@ -10667,7 +11051,8 @@
       "C": 4,
       "D": 2,
       "E": 3
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-111",
@@ -10699,7 +11084,8 @@
       "C": 4,
       "D": 5,
       "E": 2
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-112",
@@ -10731,7 +11117,8 @@
       "C": 1,
       "D": 5,
       "E": 2
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-113",
@@ -10763,7 +11150,8 @@
       "C": 3,
       "D": 2,
       "E": 1
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-114",
@@ -10795,7 +11183,8 @@
       "C": 3,
       "D": 1,
       "E": 5
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-115",
@@ -10827,7 +11216,8 @@
       "C": 4,
       "D": 2,
       "E": 1
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-116",
@@ -10859,7 +11249,8 @@
       "C": 1,
       "D": 4,
       "E": 3
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-117",
@@ -10891,7 +11282,8 @@
       "C": 5,
       "D": 1,
       "E": 3
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-118",
@@ -10923,7 +11315,8 @@
       "C": 3,
       "D": 1,
       "E": 2
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-119",
@@ -10955,7 +11348,8 @@
       "C": 1,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-120",
@@ -10987,7 +11381,8 @@
       "C": 1,
       "D": 2,
       "E": 4
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-121",
@@ -11019,7 +11414,8 @@
       "C": 1,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-122",
@@ -11051,7 +11447,8 @@
       "C": 2,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-123",
@@ -11083,7 +11480,8 @@
       "C": 1,
       "D": 3,
       "E": 5
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-124",
@@ -11115,7 +11513,8 @@
       "C": 2,
       "D": 4,
       "E": 1
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-125",
@@ -11147,7 +11546,8 @@
       "C": 5,
       "D": 3,
       "E": 4
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-126",
@@ -11179,7 +11579,8 @@
       "C": 3,
       "D": 4,
       "E": 2
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-127",
@@ -11211,7 +11612,8 @@
       "C": 5,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-128",
@@ -11243,7 +11645,8 @@
       "C": 5,
       "D": 2,
       "E": 3
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-129",
@@ -11275,7 +11678,8 @@
       "C": 2,
       "D": 3,
       "E": 4
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-130",
@@ -11307,7 +11711,8 @@
       "C": 2,
       "D": 1,
       "E": 3
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-131",
@@ -11339,7 +11744,8 @@
       "C": 1,
       "D": 4,
       "E": 3
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-132",
@@ -11371,7 +11777,8 @@
       "C": 5,
       "D": 2,
       "E": 1
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-133",
@@ -11403,7 +11810,8 @@
       "C": 3,
       "D": 2,
       "E": 5
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-134",
@@ -11435,7 +11843,8 @@
       "C": 4,
       "D": 5,
       "E": 3
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-135",
@@ -11467,7 +11876,8 @@
       "C": 4,
       "D": 5,
       "E": 3
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-136",
@@ -11499,7 +11909,8 @@
       "C": 5,
       "D": 3,
       "E": 4
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-137",
@@ -11531,7 +11942,8 @@
       "C": 5,
       "D": 2,
       "E": 1
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-138",
@@ -11563,7 +11975,8 @@
       "C": 1,
       "D": 4,
       "E": 3
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-139",
@@ -11595,7 +12008,8 @@
       "C": 1,
       "D": 4,
       "E": 2
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-140",
@@ -11627,7 +12041,8 @@
       "C": 4,
       "D": 1,
       "E": 3
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-141",
@@ -11659,7 +12074,8 @@
       "C": 4,
       "D": 2,
       "E": 1
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-142",
@@ -11691,7 +12107,8 @@
       "C": 5,
       "D": 3,
       "E": 1
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-143",
@@ -11723,7 +12140,8 @@
       "C": 3,
       "D": 4,
       "E": 2
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-144",
@@ -11755,7 +12173,8 @@
       "C": 5,
       "D": 1,
       "E": 2
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-145",
@@ -11787,7 +12206,8 @@
       "C": 4,
       "D": 3,
       "E": 1
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-146",
@@ -11819,7 +12239,8 @@
       "C": 3,
       "D": 1,
       "E": 2
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-147",
@@ -11851,7 +12272,8 @@
       "C": 5,
       "D": 2,
       "E": 4
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-148",
@@ -11883,7 +12305,8 @@
       "C": 4,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-149",
@@ -11915,7 +12338,8 @@
       "C": 4,
       "D": 2,
       "E": 3
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-150",
@@ -11947,7 +12371,8 @@
       "C": 3,
       "D": 4,
       "E": 1
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-151",
@@ -11979,7 +12404,8 @@
       "C": 4,
       "D": 2,
       "E": 5
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-152",
@@ -12011,13 +12437,14 @@
       "C": 2,
       "D": 3,
       "E": 5
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-153",
     "source_id": "P4-TKP-18",
     "category": "TKP",
-    "subtopic": "Sosial Budaya",
+    "subtopic": "Pelayanan Publik",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-04.json",
     "question_file": "tkp/04-soal.md",
     "answer_file": "tkp/04-pembahasan.md",
@@ -12043,7 +12470,8 @@
       "C": 4,
       "D": 5,
       "E": 1
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-154",
@@ -12075,7 +12503,8 @@
       "C": 3,
       "D": 4,
       "E": 1
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-155",
@@ -12107,7 +12536,8 @@
       "C": 1,
       "D": 3,
       "E": 5
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-156",
@@ -12139,7 +12569,8 @@
       "C": 4,
       "D": 1,
       "E": 3
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-157",
@@ -12171,7 +12602,8 @@
       "C": 2,
       "D": 5,
       "E": 1
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-158",
@@ -12203,7 +12635,8 @@
       "C": 2,
       "D": 5,
       "E": 3
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-159",
@@ -12235,7 +12668,8 @@
       "C": 1,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-160",
@@ -12267,7 +12701,8 @@
       "C": 2,
       "D": 4,
       "E": 3
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-161",
@@ -12299,7 +12734,8 @@
       "C": 4,
       "D": 2,
       "E": 5
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-162",
@@ -12331,7 +12767,8 @@
       "C": 4,
       "D": 5,
       "E": 2
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-163",
@@ -12363,7 +12800,8 @@
       "C": 3,
       "D": 5,
       "E": 2
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-164",
@@ -12395,7 +12833,8 @@
       "C": 1,
       "D": 5,
       "E": 2
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-165",
@@ -12427,7 +12866,8 @@
       "C": 2,
       "D": 3,
       "E": 5
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-166",
@@ -12459,7 +12899,8 @@
       "C": 3,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-167",
@@ -12491,7 +12932,8 @@
       "C": 3,
       "D": 2,
       "E": 5
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-168",
@@ -12523,7 +12965,8 @@
       "C": 1,
       "D": 3,
       "E": 4
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-169",
@@ -12555,7 +12998,8 @@
       "C": 4,
       "D": 1,
       "E": 2
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-170",
@@ -12587,7 +13031,8 @@
       "C": 5,
       "D": 3,
       "E": 1
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-171",
@@ -12619,7 +13064,8 @@
       "C": 3,
       "D": 5,
       "E": 2
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-172",
@@ -12651,7 +13097,8 @@
       "C": 1,
       "D": 2,
       "E": 3
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-173",
@@ -12683,13 +13130,14 @@
       "C": 1,
       "D": 4,
       "E": 2
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-174",
     "source_id": "P4-TKP-39",
     "category": "TKP",
-    "subtopic": "Anti Radikalisme",
+    "subtopic": "Profesionalisme",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-04.json",
     "question_file": "tkp/04-soal.md",
     "answer_file": "tkp/04-pembahasan.md",
@@ -12715,7 +13163,8 @@
       "C": 3,
       "D": 1,
       "E": 4
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-175",
@@ -12747,13 +13196,14 @@
       "C": 2,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-176",
     "source_id": "P4-TKP-41",
     "category": "TKP",
-    "subtopic": "Anti Radikalisme",
+    "subtopic": "Pelayanan Publik",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-04.json",
     "question_file": "tkp/04-soal.md",
     "answer_file": "tkp/04-pembahasan.md",
@@ -12779,7 +13229,8 @@
       "C": 4,
       "D": 1,
       "E": 5
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-177",
@@ -12811,7 +13262,8 @@
       "C": 2,
       "D": 4,
       "E": 1
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-178",
@@ -12843,7 +13295,8 @@
       "C": 3,
       "D": 1,
       "E": 5
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-179",
@@ -12875,13 +13328,14 @@
       "C": 3,
       "D": 2,
       "E": 1
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-180",
     "source_id": "P4-TKP-45",
     "category": "TKP",
-    "subtopic": "Anti Radikalisme",
+    "subtopic": "Profesionalisme",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-04.json",
     "question_file": "tkp/04-soal.md",
     "answer_file": "tkp/04-pembahasan.md",
@@ -12907,7 +13361,8 @@
       "C": 3,
       "D": 1,
       "E": 5
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-181",
@@ -12939,7 +13394,8 @@
       "C": 1,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-182",
@@ -12971,7 +13427,8 @@
       "C": 3,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-183",
@@ -13003,7 +13460,8 @@
       "C": 1,
       "D": 3,
       "E": 4
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-184",
@@ -13035,7 +13493,8 @@
       "C": 1,
       "D": 4,
       "E": 2
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-185",
@@ -13067,7 +13526,8 @@
       "C": 5,
       "D": 1,
       "E": 3
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-186",
@@ -13099,7 +13559,8 @@
       "C": 4,
       "D": 2,
       "E": 5
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-187",
@@ -13131,7 +13592,8 @@
       "C": 2,
       "D": 1,
       "E": 4
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-188",
@@ -13163,7 +13625,8 @@
       "C": 4,
       "D": 5,
       "E": 3
-    }
+    },
+    "source_subtopic": "Pelayanan Publik"
   },
   {
     "id": "NET-TKP-189",
@@ -13195,7 +13658,8 @@
       "C": 2,
       "D": 5,
       "E": 3
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-190",
@@ -13227,7 +13691,8 @@
       "C": 2,
       "D": 3,
       "E": 1
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-191",
@@ -13259,7 +13724,8 @@
       "C": 4,
       "D": 5,
       "E": 3
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-192",
@@ -13291,7 +13757,8 @@
       "C": 3,
       "D": 5,
       "E": 1
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-193",
@@ -13323,7 +13790,8 @@
       "C": 4,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-194",
@@ -13355,7 +13823,8 @@
       "C": 1,
       "D": 5,
       "E": 2
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-195",
@@ -13387,7 +13856,8 @@
       "C": 4,
       "D": 3,
       "E": 5
-    }
+    },
+    "source_subtopic": "Jejaring Kerja"
   },
   {
     "id": "NET-TKP-196",
@@ -13419,7 +13889,8 @@
       "C": 1,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-197",
@@ -13451,7 +13922,8 @@
       "C": 2,
       "D": 5,
       "E": 1
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-198",
@@ -13483,13 +13955,14 @@
       "C": 3,
       "D": 1,
       "E": 2
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-199",
     "source_id": "P5-TKP-19",
     "category": "TKP",
-    "subtopic": "Sosial Budaya",
+    "subtopic": "Profesionalisme",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-05.json",
     "question_file": "tkp/04-soal.md",
     "answer_file": "tkp/04-pembahasan.md",
@@ -13515,13 +13988,14 @@
       "C": 1,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-200",
     "source_id": "P5-TKP-20",
     "category": "TKP",
-    "subtopic": "Sosial Budaya",
+    "subtopic": "Pelayanan Publik",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-05.json",
     "question_file": "tkp/04-soal.md",
     "answer_file": "tkp/04-pembahasan.md",
@@ -13547,7 +14021,8 @@
       "C": 4,
       "D": 5,
       "E": 2
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-201",
@@ -13579,13 +14054,14 @@
       "C": 3,
       "D": 1,
       "E": 2
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-202",
     "source_id": "P5-TKP-22",
     "category": "TKP",
-    "subtopic": "Sosial Budaya",
+    "subtopic": "Pelayanan Publik",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-05.json",
     "question_file": "tkp/05-soal.md",
     "answer_file": "tkp/05-pembahasan.md",
@@ -13611,7 +14087,8 @@
       "C": 4,
       "D": 3,
       "E": 1
-    }
+    },
+    "source_subtopic": "Sosial Budaya"
   },
   {
     "id": "NET-TKP-203",
@@ -13643,7 +14120,8 @@
       "C": 2,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-204",
@@ -13675,7 +14153,8 @@
       "C": 1,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-205",
@@ -13707,7 +14186,8 @@
       "C": 4,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-206",
@@ -13739,7 +14219,8 @@
       "C": 1,
       "D": 4,
       "E": 5
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-207",
@@ -13771,7 +14252,8 @@
       "C": 1,
       "D": 2,
       "E": 4
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-208",
@@ -13803,7 +14285,8 @@
       "C": 1,
       "D": 2,
       "E": 3
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-209",
@@ -13835,7 +14318,8 @@
       "C": 3,
       "D": 2,
       "E": 4
-    }
+    },
+    "source_subtopic": "Teknologi Informasi"
   },
   {
     "id": "NET-TKP-210",
@@ -13867,7 +14351,8 @@
       "C": 4,
       "D": 5,
       "E": 3
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-211",
@@ -13899,7 +14384,8 @@
       "C": 2,
       "D": 5,
       "E": 3
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-212",
@@ -13931,7 +14417,8 @@
       "C": 5,
       "D": 3,
       "E": 1
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-213",
@@ -13963,7 +14450,8 @@
       "C": 2,
       "D": 3,
       "E": 4
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-214",
@@ -13995,7 +14483,8 @@
       "C": 2,
       "D": 3,
       "E": 5
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-215",
@@ -14027,7 +14516,8 @@
       "C": 5,
       "D": 3,
       "E": 1
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-216",
@@ -14059,7 +14549,8 @@
       "C": 5,
       "D": 3,
       "E": 2
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-217",
@@ -14091,13 +14582,14 @@
       "C": 2,
       "D": 4,
       "E": 3
-    }
+    },
+    "source_subtopic": "Profesionalisme"
   },
   {
     "id": "NET-TKP-218",
     "source_id": "P5-TKP-38",
     "category": "TKP",
-    "subtopic": "Anti Radikalisme",
+    "subtopic": "Sosial Budaya",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-05.json",
     "question_file": "tkp/05-soal.md",
     "answer_file": "tkp/05-pembahasan.md",
@@ -14123,7 +14615,8 @@
       "C": 4,
       "D": 1,
       "E": 3
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-219",
@@ -14155,7 +14648,8 @@
       "C": 3,
       "D": 1,
       "E": 2
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-220",
@@ -14187,7 +14681,8 @@
       "C": 4,
       "D": 1,
       "E": 3
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-221",
@@ -14219,7 +14714,8 @@
       "C": 5,
       "D": 4,
       "E": 2
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-222",
@@ -14251,13 +14747,14 @@
       "C": 3,
       "D": 1,
       "E": 4
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-223",
     "source_id": "P5-TKP-43",
     "category": "TKP",
-    "subtopic": "Anti Radikalisme",
+    "subtopic": "Sosial Budaya",
     "source_url": "https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-05.json",
     "question_file": "tkp/05-soal.md",
     "answer_file": "tkp/05-pembahasan.md",
@@ -14283,7 +14780,8 @@
       "C": 3,
       "D": 5,
       "E": 4
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-224",
@@ -14315,7 +14813,8 @@
       "C": 1,
       "D": 2,
       "E": 4
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   },
   {
     "id": "NET-TKP-225",
@@ -14347,6 +14846,7 @@
       "C": 1,
       "D": 5,
       "E": 3
-    }
+    },
+    "source_subtopic": "Anti Radikalisme"
   }
 ]

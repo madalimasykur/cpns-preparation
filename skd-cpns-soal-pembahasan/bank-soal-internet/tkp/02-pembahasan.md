@@ -2,15 +2,23 @@
 
 [Soal](02-soal.md) · [Daftar kategori](README.md)
 
-Pembahasan berasal dari sumber dengan penyempurnaan yang dicatat. Bobot TKP adalah bobot latihan pihak ketiga/editorial, bukan bobot resmi BKN.
+Bobot TKP adalah penilaian latihan pihak ketiga/editorial, bukan bobot resmi BKN.
 
 ## Kunci ringkas
 
-NET-TKP-051: B · NET-TKP-052: C · NET-TKP-053: A · NET-TKP-054: E · NET-TKP-055: E · NET-TKP-056: A · NET-TKP-057: E · NET-TKP-058: E · NET-TKP-059: C · NET-TKP-060: E · NET-TKP-061: A · NET-TKP-062: B · NET-TKP-063: B · NET-TKP-064: D · NET-TKP-065: E · NET-TKP-066: A · NET-TKP-067: C · NET-TKP-068: D · NET-TKP-069: D · NET-TKP-070: B · NET-TKP-071: C · NET-TKP-072: A · NET-TKP-073: B · NET-TKP-074: D · NET-TKP-075: A · NET-TKP-076: A · NET-TKP-077: A · NET-TKP-078: E · NET-TKP-079: B · NET-TKP-080: D · NET-TKP-081: D · NET-TKP-082: D · NET-TKP-083: A · NET-TKP-084: E · NET-TKP-085: D · NET-TKP-086: D · NET-TKP-087: B · NET-TKP-088: E · NET-TKP-089: C · NET-TKP-090: A · NET-TKP-091: B · NET-TKP-092: B · NET-TKP-093: E · NET-TKP-094: A · NET-TKP-095: C · NET-TKP-096: E · NET-TKP-097: B · NET-TKP-098: D · NET-TKP-099: C · NET-TKP-100: A
+NET-TKP-051: B · NET-TKP-052: C · NET-TKP-053: A · NET-TKP-054: E · NET-TKP-055: E · NET-TKP-056: A · NET-TKP-057: E · NET-TKP-058: E · NET-TKP-059: C · NET-TKP-060: E
+
+NET-TKP-061: A · NET-TKP-062: B · NET-TKP-063: B · NET-TKP-064: D · NET-TKP-065: E · NET-TKP-066: A · NET-TKP-067: C · NET-TKP-068: D · NET-TKP-069: D · NET-TKP-070: B
+
+NET-TKP-071: C · NET-TKP-072: A · NET-TKP-073: B · NET-TKP-074: D · NET-TKP-075: A · NET-TKP-076: A · NET-TKP-077: A · NET-TKP-078: E · NET-TKP-079: B · NET-TKP-080: D
+
+NET-TKP-081: D · NET-TKP-082: D · NET-TKP-083: A · NET-TKP-084: E · NET-TKP-085: D · NET-TKP-086: D · NET-TKP-087: B · NET-TKP-088: E · NET-TKP-089: C · NET-TKP-090: A
+
+NET-TKP-091: B · NET-TKP-092: B · NET-TKP-093: E · NET-TKP-094: A · NET-TKP-095: C · NET-TKP-096: E · NET-TKP-097: B · NET-TKP-098: D · NET-TKP-099: C · NET-TKP-100: A
 
 ## NET-TKP-051 — pilihan terbaik B
 
-**Submateri sumber:** Pelayanan Publik. **ID sumber:** P2-TKP-06.
+**Materi:** Pelayanan Publik. **Submateri sumber:** Pelayanan Publik. **ID sumber:** P2-TKP-06.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -26,7 +34,7 @@ Komunikasi terbuka mengenai kendala dan perkiraan waktu menurunkan ketegangan an
 
 ## NET-TKP-052 — pilihan terbaik C
 
-**Submateri sumber:** Pelayanan Publik. **ID sumber:** P2-TKP-07.
+**Materi:** Pelayanan Publik. **Submateri sumber:** Pelayanan Publik. **ID sumber:** P2-TKP-07.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -42,7 +50,7 @@ Kesalahan warga di sini bersumber dari kelalaian instansi. Membantu memperbaiki 
 
 ## NET-TKP-053 — pilihan terbaik A
 
-**Submateri sumber:** Pelayanan Publik. **ID sumber:** P2-TKP-08.
+**Materi:** Pelayanan Publik. **Submateri sumber:** Pelayanan Publik. **ID sumber:** P2-TKP-08.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -58,7 +66,7 @@ Petugas pengaduan wajib netral, termasuk ketika laporan menyangkut unitnya sendi
 
 ## NET-TKP-054 — pilihan terbaik E
 
-**Submateri sumber:** Jejaring Kerja. **ID sumber:** P2-TKP-09.
+**Materi:** Jejaring Kerja. **Submateri sumber:** Jejaring Kerja. **ID sumber:** P2-TKP-09.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -74,7 +82,7 @@ Perdebatan yang memanas di depan tim merusak suasana kerja. Memindahkan pembahas
 
 ## NET-TKP-055 — pilihan terbaik E
 
-**Submateri sumber:** Jejaring Kerja. **ID sumber:** P2-TKP-10.
+**Materi:** Jejaring Kerja. **Submateri sumber:** Jejaring Kerja. **ID sumber:** P2-TKP-10.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -90,7 +98,7 @@ Diam belum tentu berarti tidak punya gagasan. Membuka ruang khusus dan menggali 
 
 ## NET-TKP-056 — pilihan terbaik A
 
-**Submateri sumber:** Jejaring Kerja. **ID sumber:** P2-TKP-11.
+**Materi:** Jejaring Kerja. **Submateri sumber:** Jejaring Kerja. **ID sumber:** P2-TKP-11.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -106,7 +114,7 @@ Kerja sama baru paling cepat terbangun dari tujuan bersama yang konkret. Mengung
 
 ## NET-TKP-057 — pilihan terbaik E
 
-**Submateri sumber:** Jejaring Kerja. **ID sumber:** P2-TKP-12.
+**Materi:** Jejaring Kerja. **Submateri sumber:** Jejaring Kerja. **ID sumber:** P2-TKP-12.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -122,7 +130,7 @@ Kredibilitas dibangun dari kejujuran tentang batas kemampuan, bukan dari janji m
 
 ## NET-TKP-058 — pilihan terbaik E
 
-**Submateri sumber:** Jejaring Kerja. **ID sumber:** P2-TKP-13.
+**Materi:** Jejaring Kerja. **Submateri sumber:** Jejaring Kerja. **ID sumber:** P2-TKP-13.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -138,7 +146,7 @@ Batas yang disampaikan terbuka menjaga hubungan sekaligus melindungi pekerjaan A
 
 ## NET-TKP-059 — pilihan terbaik C
 
-**Submateri sumber:** Jejaring Kerja. **ID sumber:** P2-TKP-14.
+**Materi:** Jejaring Kerja. **Submateri sumber:** Jejaring Kerja. **ID sumber:** P2-TKP-14.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -154,7 +162,7 @@ Masalah aliran informasi diselesaikan dengan kanal bersama dan rekaman keputusan
 
 ## NET-TKP-060 — pilihan terbaik E
 
-**Submateri sumber:** Jejaring Kerja. **ID sumber:** P2-TKP-15.
+**Materi:** Jejaring Kerja. **Submateri sumber:** Jejaring Kerja. **ID sumber:** P2-TKP-15.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -170,7 +178,7 @@ Penilaian yang berguna bersifat objektif, berimbang, dan berbasis contoh nyata. 
 
 ## NET-TKP-061 — pilihan terbaik A
 
-**Submateri sumber:** Sosial Budaya. **ID sumber:** P2-TKP-16.
+**Materi:** Sosial Budaya. **Submateri sumber:** Sosial Budaya. **ID sumber:** P2-TKP-16.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -186,7 +194,7 @@ Legitimasi sosial menentukan keberhasilan program di lapangan. Melibatkan tokoh 
 
 ## NET-TKP-062 — pilihan terbaik B
 
-**Submateri sumber:** Sosial Budaya. **ID sumber:** P2-TKP-17.
+**Materi:** Sosial Budaya. **Submateri sumber:** Sosial Budaya. **ID sumber:** P2-TKP-17.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -202,7 +210,7 @@ Perubahan perilaku berhasil bila dilakukan dari dalam budaya itu sendiri. Melara
 
 ## NET-TKP-063 — pilihan terbaik B
 
-**Submateri sumber:** Sosial Budaya. **ID sumber:** P2-TKP-18.
+**Materi:** Sosial Budaya. **Submateri sumber:** Sosial Budaya. **ID sumber:** P2-TKP-18.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -218,7 +226,7 @@ Jawaban terbaik menyelesaikan kebutuhan saat itu sekaligus mencegah pengulangan 
 
 ## NET-TKP-064 — pilihan terbaik D
 
-**Submateri sumber:** Sosial Budaya. **ID sumber:** P2-TKP-19.
+**Materi:** Sosial Budaya. **Submateri sumber:** Sosial Budaya. **ID sumber:** P2-TKP-19.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -234,7 +242,7 @@ Komunikasi publik yang baik menyederhanakan cara penyampaian tanpa menyederhanak
 
 ## NET-TKP-065 — pilihan terbaik E
 
-**Submateri sumber:** Sosial Budaya. **ID sumber:** P2-TKP-20.
+**Materi:** Sosial Budaya. **Submateri sumber:** Sosial Budaya. **ID sumber:** P2-TKP-20.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -250,7 +258,7 @@ Inisiatif merangkul jauh lebih membantu daripada menunggu. Menanyakan alasan men
 
 ## NET-TKP-066 — pilihan terbaik A
 
-**Submateri sumber:** Sosial Budaya. **ID sumber:** P2-TKP-21.
+**Materi:** Sosial Budaya. **Submateri sumber:** Sosial Budaya. **ID sumber:** P2-TKP-21.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -266,7 +274,7 @@ Konflik yang bergeser ke identitas kelompok harus segera dikembalikan ke pokok m
 
 ## NET-TKP-067 — pilihan terbaik C
 
-**Submateri sumber:** Sosial Budaya. **ID sumber:** P2-TKP-22.
+**Materi:** Sosial Budaya. **Submateri sumber:** Sosial Budaya. **ID sumber:** P2-TKP-22.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -282,7 +290,7 @@ Kecurigaan diredakan dengan legitimasi lokal dan keterbukaan tujuan. Mendatangka
 
 ## NET-TKP-068 — pilihan terbaik D
 
-**Submateri sumber:** Teknologi Informasi. **ID sumber:** P2-TKP-23.
+**Materi:** Teknologi Informasi. **Submateri sumber:** Teknologi Informasi. **ID sumber:** P2-TKP-23.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -298,7 +306,7 @@ Digitalisasi tanpa penataan hanya memindahkan kekacauan ke bentuk digital. Pemet
 
 ## NET-TKP-069 — pilihan terbaik D
 
-**Submateri sumber:** Teknologi Informasi. **ID sumber:** P2-TKP-24.
+**Materi:** Teknologi Informasi. **Submateri sumber:** Teknologi Informasi. **ID sumber:** P2-TKP-24.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -314,7 +322,7 @@ Penggunaan kata sandi yang sama lintas akun membuat satu kebocoran merembet ke s
 
 ## NET-TKP-070 — pilihan terbaik B
 
-**Submateri sumber:** Teknologi Informasi. **ID sumber:** P2-TKP-25.
+**Materi:** Teknologi Informasi. **Submateri sumber:** Teknologi Informasi. **ID sumber:** P2-TKP-25.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -330,7 +338,7 @@ Penyajian data yang baik memudahkan keputusan tanpa menyembunyikan apa pun. Meny
 
 ## NET-TKP-071 — pilihan terbaik C
 
-**Submateri sumber:** Teknologi Informasi. **ID sumber:** P2-TKP-26.
+**Materi:** Teknologi Informasi. **Submateri sumber:** Teknologi Informasi. **ID sumber:** P2-TKP-26.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -346,7 +354,7 @@ Permintaan data rekening lewat tautan tidak resmi adalah pola penipuan yang umum
 
 ## NET-TKP-072 — pilihan terbaik A
 
-**Submateri sumber:** Teknologi Informasi. **ID sumber:** P2-TKP-27.
+**Materi:** Teknologi Informasi. **Submateri sumber:** Teknologi Informasi. **ID sumber:** P2-TKP-27.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -362,7 +370,7 @@ Data pribadi wajib dilindungi termasuk dari kelalaian internal. Mengamankan lalu
 
 ## NET-TKP-073 — pilihan terbaik B
 
-**Submateri sumber:** Teknologi Informasi. **ID sumber:** P2-TKP-28.
+**Materi:** Teknologi Informasi. **Submateri sumber:** Teknologi Informasi. **ID sumber:** P2-TKP-28.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -378,7 +386,7 @@ Gangguan awal pada sistem baru adalah hal lazim. Yang menentukan adalah kualitas
 
 ## NET-TKP-074 — pilihan terbaik D
 
-**Submateri sumber:** Teknologi Informasi. **ID sumber:** P2-TKP-29.
+**Materi:** Teknologi Informasi. **Submateri sumber:** Teknologi Informasi. **ID sumber:** P2-TKP-29.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -394,7 +402,7 @@ Pekerjaan berulang adalah kandidat terbaik untuk diotomatisasi. Templat dan rumu
 
 ## NET-TKP-075 — pilihan terbaik A
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-30.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-30.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -410,7 +418,7 @@ Menyampaikan keberatan dengan perhitungan yang jelas dan usulan solusi jauh lebi
 
 ## NET-TKP-076 — pilihan terbaik A
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-31.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-31.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -426,7 +434,7 @@ Ketidaksesuaian dengan peraturan adalah risiko organisasi, bukan urusan pribadi.
 
 ## NET-TKP-077 — pilihan terbaik A
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-32.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-32.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -442,7 +450,7 @@ Kesempatan belajar sebaiknya dimanfaatkan penuh dengan persiapan. Menolak karena
 
 ## NET-TKP-078 — pilihan terbaik E
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-33.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-33.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -458,7 +466,7 @@ Situasi mendesak diselesaikan dengan koordinasi, bukan dengan menunggu, memaksak
 
 ## NET-TKP-079 — pilihan terbaik B
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-34.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-34.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -474,7 +482,7 @@ Menjaga ketenangan di depan umum lalu mengklarifikasi secara pribadi menyelesaik
 
 ## NET-TKP-080 — pilihan terbaik D
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-35.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-35.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -490,7 +498,7 @@ Perbandingan menjadi berguna bila diubah menjadi pembelajaran. Menambah jam kerj
 
 ## NET-TKP-081 — pilihan terbaik D
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-36.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-36.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -506,7 +514,7 @@ Kejujuran atas keterbatasan data lebih berharga daripada laporan yang tampak len
 
 ## NET-TKP-082 — pilihan terbaik D
 
-**Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-37.
+**Materi:** Profesionalisme. **Submateri sumber:** Profesionalisme. **ID sumber:** P2-TKP-37.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -522,7 +530,7 @@ Penerimaan atas kepemimpinan tumbuh dari bukti kinerja dan pelibatan, bukan dari
 
 ## NET-TKP-083 — pilihan terbaik A
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-38.
+**Materi:** Anti Radikalisme. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-38.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -538,7 +546,7 @@ Kebebasan berpendapat tidak mencakup upaya meniadakan dasar negara. Menolak seka
 
 ## NET-TKP-084 — pilihan terbaik E
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-39.
+**Materi:** Sosial Budaya. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-39.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -554,7 +562,7 @@ Penarikan diri belum tentu berarti radikalisasi, tetapi isolasi memang memperbes
 
 ## NET-TKP-085 — pilihan terbaik D
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-40.
+**Materi:** Anti Radikalisme. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-40.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -570,7 +578,7 @@ Pernyataan yang menolak hak kelompok tertentu bertentangan dengan konstitusi dan
 
 ## NET-TKP-086 — pilihan terbaik D
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-41.
+**Materi:** Anti Radikalisme. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-41.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -586,7 +594,7 @@ Temuan semacam ini perlu ditangani melalui jalur resmi agar dapat ditindaklanjut
 
 ## NET-TKP-087 — pilihan terbaik B
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-42.
+**Materi:** Anti Radikalisme. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-42.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -602,7 +610,7 @@ Menolak dengan tegas tetap perlu disertai upaya menjaga hubungan, karena jalur d
 
 ## NET-TKP-088 — pilihan terbaik E
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-43.
+**Materi:** Anti Radikalisme. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-43.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -618,7 +626,7 @@ Ruang perjumpaan lintas latar belakang dan diskusi yang sehat adalah penangkal t
 
 ## NET-TKP-089 — pilihan terbaik C
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-44.
+**Materi:** Profesionalisme. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-44.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -634,7 +642,7 @@ Netralitas ASN berlaku juga di ruang privat yang bersifat kolektif. Menjelaskan 
 
 ## NET-TKP-090 — pilihan terbaik A
 
-**Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-45.
+**Materi:** Anti Radikalisme. **Submateri sumber:** Anti Radikalisme. **ID sumber:** P2-TKP-45.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -650,7 +658,7 @@ Pendekatan dialogis yang menjelaskan fungsi perlindungan hukum lebih mungkin dit
 
 ## NET-TKP-091 — pilihan terbaik B
 
-**Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-01.
+**Materi:** Pelayanan Publik. **Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-01.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -666,7 +674,7 @@ Masalahnya bersifat sistemik, sehingga solusinya juga harus sistemik. Membakukan
 
 ## NET-TKP-092 — pilihan terbaik B
 
-**Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-02.
+**Materi:** Pelayanan Publik. **Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-02.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -682,7 +690,7 @@ Menolak permintaan yang melanggar aturan harus tetap disertai penjelasan dan alt
 
 ## NET-TKP-093 — pilihan terbaik E
 
-**Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-03.
+**Materi:** Pelayanan Publik. **Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-03.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -698,7 +706,7 @@ Situasi mendadak diselesaikan lewat koordinasi cepat, bukan dengan mengorbankan 
 
 ## NET-TKP-094 — pilihan terbaik A
 
-**Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-04.
+**Materi:** Pelayanan Publik. **Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-04.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -714,7 +722,7 @@ Nilai sebuah keluhan terletak pada isinya, bukan pada identitas pelapor. Keluhan
 
 ## NET-TKP-095 — pilihan terbaik C
 
-**Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-05.
+**Materi:** Pelayanan Publik. **Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-05.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -730,7 +738,7 @@ Profesionalisme berarti kualitas layanan tidak dipengaruhi perasaan pribadi. Mel
 
 ## NET-TKP-096 — pilihan terbaik E
 
-**Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-06.
+**Materi:** Pelayanan Publik. **Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-06.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -746,7 +754,7 @@ Survei tanpa tindak lanjut justru menurunkan kepercayaan warga. Mengubah data me
 
 ## NET-TKP-097 — pilihan terbaik B
 
-**Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-07.
+**Materi:** Pelayanan Publik. **Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-07.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -762,7 +770,7 @@ Keluwesan yang tetap menjaga mutu adalah inti pelayanan publik yang baik. Melaya
 
 ## NET-TKP-098 — pilihan terbaik D
 
-**Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-08.
+**Materi:** Pelayanan Publik. **Submateri sumber:** Pelayanan Publik. **ID sumber:** P3-TKP-08.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -778,7 +786,7 @@ Mengingatkan sekaligus mengusulkan perbaikan tata ruang menyelesaikan akar masal
 
 ## NET-TKP-099 — pilihan terbaik C
 
-**Submateri sumber:** Jejaring Kerja. **ID sumber:** P3-TKP-09.
+**Materi:** Jejaring Kerja. **Submateri sumber:** Jejaring Kerja. **ID sumber:** P3-TKP-09.
 
 | Opsi | Bobot latihan |
 |---|---:|
@@ -794,7 +802,7 @@ Perbedaan gaya kerja dapat menjadi kekuatan bila diatur lewat kesepakatan tongga
 
 ## NET-TKP-100 — pilihan terbaik A
 
-**Submateri sumber:** Jejaring Kerja. **ID sumber:** P3-TKP-10.
+**Materi:** Jejaring Kerja. **Submateri sumber:** Jejaring Kerja. **ID sumber:** P3-TKP-10.
 
 | Opsi | Bobot latihan |
 |---|---:|

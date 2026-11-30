@@ -49,7 +49,7 @@ Di tiap baris, kolom ketiga memuat jumlah unsur kolom pertama dan kedua. Baris t
 - **Irisan:** hanya unsur yang terdapat di kedua gambar dipertahankan.
 - **Selisih simetris/XOR:** unsur yang terdapat tepat di salah satu gambar dipertahankan, sedangkan yang sama dihapus.
 
-Contoh dengan posisi titik: A mempunyai titik kiri dan tengah; B tengah dan kanan. Gabungan menghasilkan kiri-tengah-kanan, irisan menghasilkan tengah, XOR menghasilkan kiri-kanan. Jangan memilih operasi sebelum memeriksa baris/kolom lengkap.
+Contoh dengan simbol geometri: A mempunyai segitiga di kiri dan belah ketupat di tengah; B mempunyai belah ketupat di tengah dan persegi di kanan. Gabungan menghasilkan ketiganya, irisan mempertahankan belah ketupat, dan XOR mempertahankan segitiga serta persegi. Jangan memilih operasi sebelum memeriksa baris/kolom lengkap.
 
 ## Langkah penyelesaian
 
@@ -59,6 +59,6 @@ Contoh dengan posisi titik: A mempunyai titik kiri dan tengah; B tengah dan kana
 4. Jika tidak cukup, tambahkan aturan kedua untuk atribut lain.
 5. Eliminasi opsi yang melanggar salah satu atribut.
 
-Latihan pada paket menggunakan simbol dan kisi teks agar dapat langsung dibaca di Markdown. Ini melatih logika visual dasar, tetapi tidak sepenuhnya menggantikan latihan gambar kompleks, arsiran, dan bentuk bertumpuk. Gunakan font monospace untuk kisi; arah panah dan posisi unsur lebih penting daripada gaya karakter.
+Paket latihan gambar menggunakan simbol geometri bervariasi, kisi, pilihan SVG, serta transkripsi teks agar dapat dipelajari dari preview Markdown maupun pembaca layar. Simbol meliputi bentuk penuh/outline, poligon, tanda, dan panah. Latihan ini masih berfokus pada pola posisi dan operasi; bentuk bertumpuk, arsiran kompleks, dan perubahan beberapa atribut sekaligus dapat ditambahkan sebagai tingkat lanjut.
 
 [Daftar isi](README.md) · [Soal TIU](../skd-cpns-soal-pembahasan/03-soal-tiu.md)

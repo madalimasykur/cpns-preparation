@@ -49,3 +49,10 @@ Rumus pokok: persen = bagian/total ×100%; rata-rata = total/banyak data; jarak 
 Aturan ingatan penting: syarat perlu bukan syarat cukup; korelasi bukan bukti sebab tunggal; adil tidak selalu identik; cepat tidak membenarkan pelanggaran; ambang batas bukan jaminan maju tahap berikutnya.
 
 [Daftar isi](README.md) · [Latihan dan pembahasan](../skd-cpns-soal-pembahasan/README.md)
+
+## Pengulangan sejarah dan ketatanegaraan
+
+- [ ] Dapat membedakan fungsi DPR/DPD, MA/MK/KY, BPK, Presiden dan MPR; lihat [bab 14](14-twk-lembaga-negara.md).
+- [ ] Dapat mengurutkan pembentukan bangsa, Proklamasi, RIS/NKRI, dan perubahan konstitusi; lihat [bab 15](15-twk-sejarah-indonesia.md).
+- [ ] Dapat menghubungkan presiden dengan periode dan mekanisme pergantiannya; lihat [bab 16](16-twk-presiden-dan-pemerintahan.md).
+- [ ] Menguasai hierarki aturan, HAM, identitas nasional, asas pemilu, dan penerapan nilai; lihat [bab 17](17-twk-rangkuman-prioritas.md).

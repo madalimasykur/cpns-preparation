@@ -23,6 +23,10 @@ Materi **TWK** terpisah pada bab 03–06, **TIU** pada bab 07–09, dan **TKP** 
 | 11 | [TKP: TIK, profesionalisme, anti radikalisme](11-tkp-tik-profesionalisme-antiradikalisme.md) | Adaptasi, akuntabilitas, toleransi |
 | 12 | [Strategi dan jadwal belajar](12-strategi-dan-rencana-belajar.md) | Program delapan minggu dan evaluasi |
 | 13 | [Ringkasan dan daftar penguasaan](13-ringkasan-dan-checklist.md) | Mengulang konsep dan memantau kemajuan |
+| 14 | [Lembaga negara dan hubungan kewenangan](14-twk-lembaga-negara.md) | Nama, fungsi, pasal, sejarah lembaga, dan pembeda MA/MK/KY serta DPR/DPD |
+| 15 | [Sejarah Indonesia dari masa ke masa](15-twk-sejarah-indonesia.md) | Pergerakan nasional, pendirian negara, diplomasi, dan konstitusi |
+| 16 | [Presiden dan perkembangan pemerintahan](16-twk-presiden-dan-pemerintahan.md) | Urutan presiden/wapres dan konteks pergantian pemerintahan |
+| 17 | [Topik TWK penting dan pengulangan](17-twk-rangkuman-prioritas.md) | Pancasila, hierarki aturan, hak/kewajiban, identitas, pemilu, dan bela negara |
 
 ## Cara menggunakan
 
@@ -33,3 +37,9 @@ Materi **TWK** terpisah pada bab 03–06, **TIU** pada bab 07–09, dan **TKP** 
 5. Pantau pengumuman instansi yang dituju untuk tata tertib, lokasi, jadwal, dan perubahan ketentuan.
 
 [Direktori utama](../README.md) · [Folder soal](../skd-cpns-soal-pembahasan/README.md)
+
+## Peraturan dan penilaian
+
+Baca [indeks regulasi](../peraturan-cpns/README.md), [tahapan dan tata tertib](../peraturan-cpns/02-tahapan-dan-tata-tertib.md), [perhitungan nilai dan kelulusan](../peraturan-cpns/03-perhitungan-nilai.md), serta [kisi-kisi resmi beserta tahun acuannya](../peraturan-cpns/04-kisi-kisi.md).
+
+Pendalaman TWK: baca bab 14–17 setelah bab 03–05. [Katalog PDF UUD/sejarah dan versi PDF ringkasan lokal](dokumen-belajar/README.md) tersedia sebagai pendamping.

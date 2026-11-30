@@ -2,35 +2,39 @@
 
 [Soal](01-soal.md) · [Daftar kategori](README.md)
 
-Pembahasan berasal dari sumber dengan penyempurnaan yang dicatat. Bobot TKP adalah bobot latihan pihak ketiga/editorial, bukan bobot resmi BKN.
+Satu jawaban benar; benar 5, salah/kosong 0. Pembahasan mengacu pada opsi lokal yang ditampilkan.
 
 ## Kunci ringkas
 
-NET-TIU-001: C · NET-TIU-002: E · NET-TIU-003: D · NET-TIU-004: D · NET-TIU-005: A · NET-TIU-006: D · NET-TIU-007: D · NET-TIU-008: E · NET-TIU-009: C · NET-TIU-010: E · NET-TIU-011: A · NET-TIU-012: E · NET-TIU-013: D · NET-TIU-014: C · NET-TIU-015: B · NET-TIU-016: C · NET-TIU-017: E · NET-TIU-018: E · NET-TIU-019: C · NET-TIU-020: B · NET-TIU-021: B · NET-TIU-022: B · NET-TIU-023: A · NET-TIU-024: B · NET-TIU-025: D · NET-TIU-026: B · NET-TIU-027: B · NET-TIU-028: D · NET-TIU-029: E · NET-TIU-030: D · NET-TIU-031: A · NET-TIU-032: C · NET-TIU-033: A · NET-TIU-034: D · NET-TIU-035: D · NET-TIU-036: C · NET-TIU-037: B · NET-TIU-038: B · NET-TIU-039: D · NET-TIU-040: A · NET-TIU-041: C · NET-TIU-042: B · NET-TIU-043: B · NET-TIU-044: E · NET-TIU-045: D · NET-TIU-046: C · NET-TIU-047: E · NET-TIU-048: A · NET-TIU-049: E · NET-TIU-050: C
+NET-TIU-001: C · NET-TIU-002: E · NET-TIU-003: D · NET-TIU-004: D · NET-TIU-005: A · NET-TIU-006: D · NET-TIU-007: D · NET-TIU-008: E · NET-TIU-009: C · NET-TIU-010: E
+
+NET-TIU-011: A · NET-TIU-012: E · NET-TIU-013: D · NET-TIU-014: C · NET-TIU-015: B · NET-TIU-016: C · NET-TIU-017: E · NET-TIU-018: E · NET-TIU-019: C · NET-TIU-020: B
+
+NET-TIU-021: B · NET-TIU-022: B · NET-TIU-023: A · NET-TIU-024: B · NET-TIU-025: D · NET-TIU-026: B · NET-TIU-027: B · NET-TIU-028: D · NET-TIU-029: E · NET-TIU-030: D
+
+NET-TIU-031: A · NET-TIU-032: C · NET-TIU-033: A · NET-TIU-034: D · NET-TIU-035: D · NET-TIU-036: C · NET-TIU-037: B · NET-TIU-038: B · NET-TIU-039: D · NET-TIU-040: A
+
+NET-TIU-041: C · NET-TIU-042: B · NET-TIU-043: B · NET-TIU-044: E · NET-TIU-045: D · NET-TIU-046: C · NET-TIU-047: E · NET-TIU-048: A · NET-TIU-049: E · NET-TIU-050: C
 
 ## NET-TIU-001 — C
 
-**Submateri sumber:** Analogi. **ID sumber:** P1-TIU-01.
+**Materi:** Analogi. **Submateri sumber:** Analogi. **ID sumber:** P1-TIU-01.
 
 Hubungannya adalah profesi dengan alat kerja utamanya. Stetoskop adalah alat yang digunakan dokter, sebagaimana cangkul adalah alat yang digunakan petani. Sawah adalah tempat, padi adalah hasil.
-
-**Catatan editorial:** Latihan analogi verbal pendukung. Pada kisi-kisi 2026, daftar verbal secara eksplisit adalah silogisme, induktif, dan analitis.
 
 [Sumber daring](https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-01.json) · [Kembali ke soal](01-soal.md#net-tiu-001)
 
 ## NET-TIU-002 — E
 
-**Submateri sumber:** Analogi. **ID sumber:** P1-TIU-02.
+**Materi:** Analogi. **Submateri sumber:** Analogi. **ID sumber:** P1-TIU-02.
 
 Polanya adalah kondisi dengan tindakan yang menghilangkannya. Rasa haus diatasi dengan minum, rasa lelah diatasi dengan istirahat. Tidur hanyalah salah satu bentuk istirahat, sehingga cakupannya lebih sempit.
-
-**Catatan editorial:** Latihan analogi verbal pendukung. Pada kisi-kisi 2026, daftar verbal secara eksplisit adalah silogisme, induktif, dan analitis.
 
 [Sumber daring](https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-01.json) · [Kembali ke soal](01-soal.md#net-tiu-002)
 
 ## NET-TIU-003 — D
 
-**Submateri sumber:** Silogisme. **ID sumber:** P1-TIU-06.
+**Materi:** Silogisme. **Submateri sumber:** Silogisme. **ID sumber:** P1-TIU-06.
 
 Jika semua yang disiplin datang tepat waktu, maka siapa pun yang tidak tepat waktu pasti tidak disiplin. Karena yang tidak tepat waktu hanya sebagian, kesimpulannya sebagian pegawai tidak disiplin. Pilihan E keliru karena membalik pernyataan umum.
 
@@ -38,7 +42,7 @@ Jika semua yang disiplin datang tepat waktu, maka siapa pun yang tidak tepat wak
 
 ## NET-TIU-004 — D
 
-**Submateri sumber:** Silogisme. **ID sumber:** P1-TIU-07.
+**Materi:** Silogisme. **Submateri sumber:** Silogisme. **ID sumber:** P1-TIU-07.
 
 Semua dokumen rahasia ada di brankas, sehingga dokumen yang tidak di brankas pasti tidak rahasia. Karena hal itu berlaku pada sebagian dokumen ruang arsip, kesimpulannya sebagian dokumen di ruang arsip tidak rahasia.
 
@@ -46,7 +50,7 @@ Semua dokumen rahasia ada di brankas, sehingga dokumen yang tidak di brankas pas
 
 ## NET-TIU-005 — A
 
-**Submateri sumber:** Silogisme. **ID sumber:** P1-TIU-08.
+**Materi:** Silogisme. **Submateri sumber:** Silogisme. **ID sumber:** P1-TIU-08.
 
 Ini adalah penalaran modus tollens: jika p maka q, dan q tidak terjadi, maka p juga tidak terjadi. Karena lapangan tidak basah, hujan pasti tidak turun. Alasan lapangan kering di pilihan B adalah informasi tambahan yang tidak diberikan.
 
@@ -54,7 +58,7 @@ Ini adalah penalaran modus tollens: jika p maka q, dan q tidak terjadi, maka p j
 
 ## NET-TIU-006 — D
 
-**Submateri sumber:** Silogisme. **ID sumber:** P1-TIU-09.
+**Materi:** Silogisme. **Submateri sumber:** Silogisme. **ID sumber:** P1-TIU-09.
 
 Dari premis hanya diketahui bahwa mengikuti apel adalah kewajiban ASN. Rudi yang tidak apel bisa berarti dia bukan ASN, atau dia ASN yang tidak menjalankan kewajibannya. Menyimpulkan salah satu saja secara pasti adalah kesimpulan berlebihan.
 
@@ -62,17 +66,15 @@ Dari premis hanya diketahui bahwa mengikuti apel adalah kewajiban ASN. Rudi yang
 
 ## NET-TIU-007 — D
 
-**Submateri sumber:** Analitis. **ID sumber:** P1-TIU-11.
+**Materi:** Analitis. **Submateri sumber:** Analitis. **ID sumber:** P1-TIU-11.
 
 Q paling bawah, P berada di atas R, R tepat di atas S, dan T bukan paling atas. Q, R, S, dan T tidak dapat menjadi puncak; maka P pasti paling atas. Posisi T tidak tunggal: dari bawah Q–T–S–R–P maupun Q–S–R–T–P memenuhi syarat. Pembahasan sumber yang menetapkan T selalu posisi kedua terlalu kuat.
-
-**Catatan editorial:** Ada penyempurnaan editorial pada pertanyaan atau pembahasan; lihat catatan kurasi.
 
 [Sumber daring](https://github.com/RokiFauziErenJaegar/jalurasn/blob/73b0d96e392402030b158bb1200ce1fc87c7c194/src/data/soal/paket-01.json) · [Kembali ke soal](01-soal.md#net-tiu-007)
 
 ## NET-TIU-008 — E
 
-**Submateri sumber:** Analitis. **ID sumber:** P1-TIU-12.
+**Materi:** Analitis. **Submateri sumber:** Analitis. **ID sumber:** P1-TIU-12.
 
 Dedi mengisi Kamis, sehingga Senin sampai Rabu untuk Andi, Budi, dan Cici. Karena Budi tepat sehari sebelum Cici, pasangan Budi-Cici menempati Senin-Selasa atau Selasa-Rabu. Andi tidak boleh Senin, jadi Budi Senin, Cici Selasa, dan Andi Rabu.
 
@@ -80,7 +82,7 @@ Dedi mengisi Kamis, sehingga Senin sampai Rabu untuk Andi, Budi, dan Cici. Karen
 
 ## NET-TIU-009 — C
 
-**Submateri sumber:** Analitis. **ID sumber:** P1-TIU-13.
+**Materi:** Analitis. **Submateri sumber:** Analitis. **ID sumber:** P1-TIU-13.
 
 Urutan dari yang paling tebal: Sosiologi, Sejarah, Geografi, Ekonomi. Karena Ekonomi lebih tipis daripada Geografi yang sudah berada di bawah Sejarah, Ekonomi menjadi yang paling tipis.
 
@@ -88,7 +90,7 @@ Urutan dari yang paling tebal: Sosiologi, Sejarah, Geografi, Ekonomi. Karena Eko
 
 ## NET-TIU-010 — E
 
-**Submateri sumber:** Analitis. **ID sumber:** P1-TIU-14.
+**Materi:** Analitis. **Submateri sumber:** Analitis. **ID sumber:** P1-TIU-14.
 
 Oki menempati sesi 13.00, sehingga Nina dan Putri mengisi 08.00 dan 10.00. Nina tidak boleh sesi pertama (08.00) dan Putri tidak boleh 10.00, sehingga Putri di 08.00 dan Nina di 10.00.
 
@@ -96,7 +98,7 @@ Oki menempati sesi 13.00, sehingga Nina dan Putri mengisi 08.00 dan 10.00. Nina 
 
 ## NET-TIU-011 — A
 
-**Submateri sumber:** Deret Angka. **ID sumber:** P1-TIU-15.
+**Materi:** Deret Angka. **Submateri sumber:** Deret Angka. **ID sumber:** P1-TIU-15.
 
 Setiap suku dikalikan 2 dari suku sebelumnya. Setelah 48, suku berikutnya adalah 48 x 2 = 96.
 
@@ -104,7 +106,7 @@ Setiap suku dikalikan 2 dari suku sebelumnya. Setelah 48, suku berikutnya adalah
 
 ## NET-TIU-012 — E
 
-**Submateri sumber:** Deret Angka. **ID sumber:** P1-TIU-16.
+**Materi:** Deret Angka. **Submateri sumber:** Deret Angka. **ID sumber:** P1-TIU-16.
 
 Selisih antarsuku bertambah dua: +3, +5, +7, +9, sehingga selisih berikutnya +11. Maka 26 + 11 = 37. Pola ini juga setara dengan n kuadrat ditambah 1.
 
@@ -112,7 +114,7 @@ Selisih antarsuku bertambah dua: +3, +5, +7, +9, sehingga selisih berikutnya +11
 
 ## NET-TIU-013 — D
 
-**Submateri sumber:** Deret Angka. **ID sumber:** P1-TIU-17.
+**Materi:** Deret Angka. **Submateri sumber:** Deret Angka. **ID sumber:** P1-TIU-17.
 
 Deret ini adalah bilangan kuadrat: 1, 4, 9, 16, 25 berasal dari 1 sampai 5 dikuadratkan. Suku berikutnya adalah 6 dikuadratkan yaitu 36.
 
@@ -120,7 +122,7 @@ Deret ini adalah bilangan kuadrat: 1, 4, 9, 16, 25 berasal dari 1 sampai 5 dikua
 
 ## NET-TIU-014 — C
 
-**Submateri sumber:** Deret Angka. **ID sumber:** P1-TIU-18.
+**Materi:** Deret Angka. **Submateri sumber:** Deret Angka. **ID sumber:** P1-TIU-18.
 
 Selisihnya bertambah satu setiap langkah: +2, +3, +4, +5, sehingga selisih berikutnya +6. Maka 19 + 6 = 25.
 
@@ -128,7 +130,7 @@ Selisihnya bertambah satu setiap langkah: +2, +3, +4, +5, sehingga selisih berik
 
 ## NET-TIU-015 — B
 
-**Submateri sumber:** Deret Angka. **ID sumber:** P1-TIU-19.
+**Materi:** Deret Angka. **Submateri sumber:** Deret Angka. **ID sumber:** P1-TIU-19.
 
 Pengurangannya mengecil satu demi satu: -8, -7, -6, -5, sehingga berikutnya -4. Maka 74 - 4 = 70.
 
@@ -136,7 +138,7 @@ Pengurangannya mengecil satu demi satu: -8, -7, -6, -5, sehingga berikutnya -4. 
 
 ## NET-TIU-016 — C
 
-**Submateri sumber:** Berhitung. **ID sumber:** P1-TIU-20.
+**Materi:** Berhitung. **Submateri sumber:** Berhitung. **ID sumber:** P1-TIU-20.
 
 45% dari 320 dihitung sebagai 0,45 x 320. Cara cepat: 10% = 32, maka 40% = 128, dan 5% = 16, sehingga totalnya 128 + 16 = 144.
 
@@ -144,7 +146,7 @@ Pengurangannya mengecil satu demi satu: -8, -7, -6, -5, sehingga berikutnya -4. 
 
 ## NET-TIU-017 — E
 
-**Submateri sumber:** Berhitung. **ID sumber:** P1-TIU-21.
+**Materi:** Berhitung. **Submateri sumber:** Berhitung. **ID sumber:** P1-TIU-21.
 
 Samakan penyebutnya menjadi 20: 3/4 = 15/20 dan 2/5 = 8/20. Jumlahnya 23/20 = 1,15.
 
@@ -152,7 +154,7 @@ Samakan penyebutnya menjadi 20: 3/4 = 15/20 dan 2/5 = 8/20. Jumlahnya 23/20 = 1,
 
 ## NET-TIU-018 — E
 
-**Submateri sumber:** Berhitung. **ID sumber:** P1-TIU-22.
+**Materi:** Berhitung. **Submateri sumber:** Berhitung. **ID sumber:** P1-TIU-22.
 
 2 pangkat 5 = 32 dan 3 pangkat 2 = 9, sehingga 32 x 9 = 288. Dibagi 6 hasilnya 48.
 
@@ -160,7 +162,7 @@ Samakan penyebutnya menjadi 20: 3/4 = 15/20 dan 2/5 = 8/20. Jumlahnya 23/20 = 1,
 
 ## NET-TIU-019 — C
 
-**Submateri sumber:** Berhitung. **ID sumber:** P1-TIU-23.
+**Materi:** Berhitung. **Submateri sumber:** Berhitung. **ID sumber:** P1-TIU-23.
 
 Perhatikan angka satuannya 4, sehingga akarnya berakhiran 2 atau 8. Karena 40 kuadrat = 1.600 dan 45 kuadrat = 2.025, jawabannya berada di antaranya, yaitu 42 (42 x 42 = 1.764).
 
@@ -168,7 +170,7 @@ Perhatikan angka satuannya 4, sehingga akarnya berakhiran 2 atau 8. Karena 40 ku
 
 ## NET-TIU-020 — B
 
-**Submateri sumber:** Berhitung. **ID sumber:** P1-TIU-24.
+**Materi:** Berhitung. **Submateri sumber:** Berhitung. **ID sumber:** P1-TIU-24.
 
 0,25 sama dengan seperempat, sehingga 480 dibagi 4 hasilnya 120.
 
@@ -176,7 +178,7 @@ Perhatikan angka satuannya 4, sehingga akarnya berakhiran 2 atau 8. Karena 40 ku
 
 ## NET-TIU-021 — B
 
-**Submateri sumber:** Soal Cerita. **ID sumber:** P1-TIU-25.
+**Materi:** Soal Cerita. **Submateri sumber:** Soal Cerita. **ID sumber:** P1-TIU-25.
 
 Diskon bertingkat dihitung berurutan, bukan dijumlahkan. Setelah diskon 20%: 250.000 x 0,8 = 200.000. Setelah potongan 10%: 200.000 x 0,9 = 180.000. Jika keliru menjumlahkan menjadi 30%, hasilnya 175.000 (pengecoh D).
 
@@ -184,7 +186,7 @@ Diskon bertingkat dihitung berurutan, bukan dijumlahkan. Setelah diskon 20%: 250
 
 ## NET-TIU-022 — B
 
-**Submateri sumber:** Soal Cerita. **ID sumber:** P1-TIU-26.
+**Materi:** Soal Cerita. **Submateri sumber:** Soal Cerita. **ID sumber:** P1-TIU-26.
 
 Ubah waktu menjadi 2,5 jam. Kecepatan rata-rata = jarak dibagi waktu = 180 : 2,5 = 72 km/jam.
 
@@ -192,7 +194,7 @@ Ubah waktu menjadi 2,5 jam. Kecepatan rata-rata = jarak dibagi waktu = 180 : 2,5
 
 ## NET-TIU-023 — A
 
-**Submateri sumber:** Soal Cerita. **ID sumber:** P1-TIU-27.
+**Materi:** Soal Cerita. **Submateri sumber:** Soal Cerita. **ID sumber:** P1-TIU-27.
 
 Ini perbandingan berbalik nilai. Total beban kerja = 6 x 12 = 72 orang-hari. Dengan 9 orang, waktunya 72 : 9 = 8 hari.
 
@@ -200,7 +202,7 @@ Ini perbandingan berbalik nilai. Total beban kerja = 6 x 12 = 72 orang-hari. Den
 
 ## NET-TIU-024 — B
 
-**Submateri sumber:** Soal Cerita. **ID sumber:** P1-TIU-28.
+**Materi:** Soal Cerita. **Submateri sumber:** Soal Cerita. **ID sumber:** P1-TIU-28.
 
 Jumlah nilai lima siswa = 5 x 72 = 360. Setelah ditambah 84 menjadi 444, lalu dibagi 6 hasilnya 74.
 
@@ -208,7 +210,7 @@ Jumlah nilai lima siswa = 5 x 72 = 360. Setelah ditambah 84 menjadi 444, lalu di
 
 ## NET-TIU-025 — D
 
-**Submateri sumber:** Soal Cerita. **ID sumber:** P1-TIU-29.
+**Materi:** Soal Cerita. **Submateri sumber:** Soal Cerita. **ID sumber:** P1-TIU-29.
 
 Selisih perbandingan adalah 5 - 3 = 2 bagian yang bernilai Rp40.000, sehingga 1 bagian = Rp20.000. Jumlah keduanya 3 + 5 = 8 bagian = 8 x 20.000 = Rp160.000.
 
@@ -216,7 +218,7 @@ Selisih perbandingan adalah 5 - 3 = 2 bagian yang bernilai Rp40.000, sehingga 1 
 
 ## NET-TIU-026 — B
 
-**Submateri sumber:** Perbandingan Kuantitatif. **ID sumber:** P1-TIU-30.
+**Materi:** Perbandingan Kuantitatif. **Submateri sumber:** Perbandingan Kuantitatif. **ID sumber:** P1-TIU-30.
 
 P = 0,25 x 80 = 20 dan Q = 100 : 5 = 20. Keduanya bernilai sama.
 
@@ -224,7 +226,7 @@ P = 0,25 x 80 = 20 dan Q = 100 : 5 = 20. Keduanya bernilai sama.
 
 ## NET-TIU-027 — B
 
-**Submateri sumber:** Perbandingan Kuantitatif. **ID sumber:** P1-TIU-31.
+**Materi:** Perbandingan Kuantitatif. **Submateri sumber:** Perbandingan Kuantitatif. **ID sumber:** P1-TIU-31.
 
 P = 3 x 3 x 3 x 3 = 81 dan Q = 4 x 4 x 4 = 64. Karena 81 lebih besar daripada 64, maka P lebih besar daripada Q.
 
@@ -232,7 +234,7 @@ P = 3 x 3 x 3 x 3 = 81 dan Q = 4 x 4 x 4 = 64. Karena 81 lebih besar daripada 64
 
 ## NET-TIU-028 — D
 
-**Submateri sumber:** Perbandingan Kuantitatif. **ID sumber:** P1-TIU-32.
+**Materi:** Perbandingan Kuantitatif. **Submateri sumber:** Perbandingan Kuantitatif. **ID sumber:** P1-TIU-32.
 
 P = (4 + 6 + 8 + 10) : 4 = 28 : 4 = 7. Data Q sudah terurut sehingga mediannya nilai tengah, yaitu 9. Karena 7 lebih kecil daripada 9, P lebih kecil daripada Q.
 
@@ -240,7 +242,7 @@ P = (4 + 6 + 8 + 10) : 4 = 28 : 4 = 7. Data Q sudah terurut sehingga mediannya n
 
 ## NET-TIU-029 — E
 
-**Submateri sumber:** Figural Serial. **ID sumber:** P1-TIU-33.
+**Materi:** Figural Serial. **Submateri sumber:** Figural Serial. **ID sumber:** P1-TIU-33.
 
 Setiap langkah menambah satu lingkaran hitam, sementara lingkaran putih di depan tetap satu. Setelah empat lingkaran hitam, berikutnya adalah lima, sehingga polanya menjadi satu putih diikuti lima hitam.
 
@@ -248,7 +250,7 @@ Setiap langkah menambah satu lingkaran hitam, sementara lingkaran putih di depan
 
 ## NET-TIU-030 — D
 
-**Submateri sumber:** Figural Analogi. **ID sumber:** P1-TIU-35.
+**Materi:** Figural Analogi. **Submateri sumber:** Figural Analogi. **ID sumber:** P1-TIU-35.
 
 Pada pasangan pertama, bagian yang terarsir berpindah dari sisi kiri ke sisi kanan pada bangun yang sama. Maka arsiran kotak sisi kiri harus berpindah ke sisi kanan, menghasilkan kotak dengan arsiran di kanan.
 
@@ -256,7 +258,7 @@ Pada pasangan pertama, bagian yang terarsir berpindah dari sisi kiri ke sisi kan
 
 ## NET-TIU-031 — A
 
-**Submateri sumber:** Silogisme. **ID sumber:** P2-TIU-06.
+**Materi:** Silogisme. **Submateri sumber:** Silogisme. **ID sumber:** P2-TIU-06.
 
 Karena tidak ada honorer yang memiliki NIP, maka pemilik NIP pasti bukan honorer. Menyimpulkan Rina pegawai tetap adalah kesimpulan berlebihan karena premis tidak menyebutkan status lainnya.
 
@@ -264,7 +266,7 @@ Karena tidak ada honorer yang memiliki NIP, maka pemilik NIP pasti bukan honorer
 
 ## NET-TIU-032 — C
 
-**Submateri sumber:** Silogisme. **ID sumber:** P2-TIU-07.
+**Materi:** Silogisme. **Submateri sumber:** Silogisme. **ID sumber:** P2-TIU-07.
 
 Ini adalah silogisme hipotetis: jika p maka q, dan jika q maka r, sehingga jika p maka r. Pilihan E dan B keliru karena membalik atau menegasikan implikasi tanpa dasar.
 
@@ -272,7 +274,7 @@ Ini adalah silogisme hipotetis: jika p maka q, dan jika q maka r, sehingga jika 
 
 ## NET-TIU-033 — A
 
-**Submateri sumber:** Silogisme. **ID sumber:** P2-TIU-08.
+**Materi:** Silogisme. **Submateri sumber:** Silogisme. **ID sumber:** P2-TIU-08.
 
 Premis kedua tidak memastikan berkas kecamatan A itu berasal dari kelompok yang lengkap atau tidak, karena berkas bisa diproses karena sebab lain. Kesimpulan yang aman hanya bersifat kemungkinan.
 
@@ -280,7 +282,7 @@ Premis kedua tidak memastikan berkas kecamatan A itu berasal dari kelompok yang 
 
 ## NET-TIU-034 — D
 
-**Submateri sumber:** Analitis. **ID sumber:** P2-TIU-10.
+**Materi:** Analitis. **Submateri sumber:** Analitis. **ID sumber:** P2-TIU-10.
 
 Dari premis diperoleh D lebih dekat daripada C, C lebih dekat daripada B, dan E paling jauh. Maka urutannya D, C, B, E.
 
@@ -288,7 +290,7 @@ Dari premis diperoleh D lebih dekat daripada C, C lebih dekat daripada B, dan E 
 
 ## NET-TIU-035 — D
 
-**Submateri sumber:** Analitis. **ID sumber:** P2-TIU-11.
+**Materi:** Analitis. **Submateri sumber:** Analitis. **ID sumber:** P2-TIU-11.
 
 Aset menempati Rabu dan Hibah menempati Kamis, sehingga Senin dan Selasa untuk Pajak dan Izin. Karena Pajak harus lebih dahulu, Pajak jatuh pada Senin dan Izin pada Selasa.
 
@@ -296,7 +298,7 @@ Aset menempati Rabu dan Hibah menempati Kamis, sehingga Senin dan Selasa untuk P
 
 ## NET-TIU-036 — C
 
-**Submateri sumber:** Analitis. **ID sumber:** P2-TIU-12.
+**Materi:** Analitis. **Submateri sumber:** Analitis. **ID sumber:** P2-TIU-12.
 
 Urutan dari yang tertinggi: Dodi, Ali, Bima, Eka, Citra. Dodi paling tinggi karena melampaui Ali, sehingga posisi kedua ditempati Ali.
 
@@ -304,7 +306,7 @@ Urutan dari yang tertinggi: Dodi, Ali, Bima, Eka, Citra. Dodi paling tinggi kare
 
 ## NET-TIU-037 — B
 
-**Submateri sumber:** Deret Angka. **ID sumber:** P2-TIU-13.
+**Materi:** Deret Angka. **Submateri sumber:** Deret Angka. **ID sumber:** P2-TIU-13.
 
 Polanya adalah dikalikan 2 lalu ditambah 1: 4 x 2 + 1 = 9, 9 x 2 + 1 = 19, dan seterusnya. Maka 79 x 2 + 1 = 159.
 
@@ -312,7 +314,7 @@ Polanya adalah dikalikan 2 lalu ditambah 1: 4 x 2 + 1 = 9, 9 x 2 + 1 = 19, dan s
 
 ## NET-TIU-038 — B
 
-**Submateri sumber:** Deret Angka. **ID sumber:** P2-TIU-14.
+**Materi:** Deret Angka. **Submateri sumber:** Deret Angka. **ID sumber:** P2-TIU-14.
 
 Setiap suku merupakan jumlah dua suku sebelumnya (pola Fibonacci). Maka 13 + 21 = 34.
 
@@ -320,7 +322,7 @@ Setiap suku merupakan jumlah dua suku sebelumnya (pola Fibonacci). Maka 13 + 21 
 
 ## NET-TIU-039 — D
 
-**Submateri sumber:** Deret Angka. **ID sumber:** P2-TIU-15.
+**Materi:** Deret Angka. **Submateri sumber:** Deret Angka. **ID sumber:** P2-TIU-15.
 
 Pola berselang-seling: dikalikan 2 lalu dikurangi 2. Dari 28 dikurangi 2 menjadi 26, lalu 26 dikalikan 2 menjadi 52.
 
@@ -328,7 +330,7 @@ Pola berselang-seling: dikalikan 2 lalu dikurangi 2. Dari 28 dikurangi 2 menjadi
 
 ## NET-TIU-040 — A
 
-**Submateri sumber:** Deret Angka. **ID sumber:** P2-TIU-16.
+**Materi:** Deret Angka. **Submateri sumber:** Deret Angka. **ID sumber:** P2-TIU-16.
 
 Deret ini adalah bilangan kubik: 1, 2, 3, dan 4 dipangkatkan tiga. Suku berikutnya adalah 5 pangkat 3 yaitu 125.
 
@@ -336,7 +338,7 @@ Deret ini adalah bilangan kubik: 1, 2, 3, dan 4 dipangkatkan tiga. Suku berikutn
 
 ## NET-TIU-041 — C
 
-**Submateri sumber:** Deret Angka. **ID sumber:** P2-TIU-17.
+**Materi:** Deret Angka. **Submateri sumber:** Deret Angka. **ID sumber:** P2-TIU-17.
 
 Loncatan huruf bertambah satu setiap langkah: A ke C melompat 2, C ke F melompat 3, F ke J melompat 4, J ke O melompat 5, sehingga berikutnya melompat 6 dari O menjadi U.
 
@@ -344,7 +346,7 @@ Loncatan huruf bertambah satu setiap langkah: A ke C melompat 2, C ke F melompat
 
 ## NET-TIU-042 — B
 
-**Submateri sumber:** Berhitung. **ID sumber:** P2-TIU-18.
+**Materi:** Berhitung. **Submateri sumber:** Berhitung. **ID sumber:** P2-TIU-18.
 
 15% dari 240 adalah 36, dan 25% dari 160 adalah 40. Jumlahnya 36 + 40 = 76.
 
@@ -352,7 +354,7 @@ Loncatan huruf bertambah satu setiap langkah: A ke C melompat 2, C ke F melompat
 
 ## NET-TIU-043 — B
 
-**Submateri sumber:** Berhitung. **ID sumber:** P2-TIU-19.
+**Materi:** Berhitung. **Submateri sumber:** Berhitung. **ID sumber:** P2-TIU-19.
 
 0,4 dikali 0,25 sama dengan 0,1. Kemudian 0,1 dibagi 0,05 sama dengan 2.
 
@@ -360,7 +362,7 @@ Loncatan huruf bertambah satu setiap langkah: A ke C melompat 2, C ke F melompat
 
 ## NET-TIU-044 — E
 
-**Submateri sumber:** Berhitung. **ID sumber:** P2-TIU-20.
+**Materi:** Berhitung. **Submateri sumber:** Berhitung. **ID sumber:** P2-TIU-20.
 
 Dari 3x + 7 = 25 diperoleh 3x = 18 sehingga x = 6. Maka 5x - 4 = 30 - 4 = 26.
 
@@ -368,7 +370,7 @@ Dari 3x + 7 = 25 diperoleh 3x = 18 sehingga x = 6. Maka 5x - 4 = 30 - 4 = 26.
 
 ## NET-TIU-045 — D
 
-**Submateri sumber:** Berhitung. **ID sumber:** P2-TIU-21.
+**Materi:** Berhitung. **Submateri sumber:** Berhitung. **ID sumber:** P2-TIU-21.
 
 Samakan penyebut menjadi 24: 7/8 = 21/24 dan 1/3 = 8/24. Selisihnya 21/24 - 8/24 = 13/24.
 
@@ -376,7 +378,7 @@ Samakan penyebut menjadi 24: 7/8 = 21/24 dan 1/3 = 8/24. Selisihnya 21/24 - 8/24
 
 ## NET-TIU-046 — C
 
-**Submateri sumber:** Berhitung. **ID sumber:** P2-TIU-22.
+**Materi:** Berhitung. **Submateri sumber:** Berhitung. **ID sumber:** P2-TIU-22.
 
 Akar 225 adalah 15 dan akar 144 adalah 12. Jumlahnya 15 + 12 = 27.
 
@@ -384,7 +386,7 @@ Akar 225 adalah 15 dan akar 144 adalah 12. Jumlahnya 15 + 12 = 27.
 
 ## NET-TIU-047 — E
 
-**Submateri sumber:** Soal Cerita. **ID sumber:** P2-TIU-23.
+**Materi:** Soal Cerita. **Submateri sumber:** Soal Cerita. **ID sumber:** P2-TIU-23.
 
 Harga sebelum potongan adalah 45 x 6.000.000 = 270.000.000. Potongan 12% berarti membayar 88%, yaitu 270.000.000 x 0,88 = 237.600.000.
 
@@ -392,7 +394,7 @@ Harga sebelum potongan adalah 45 x 6.000.000 = 270.000.000. Potongan 12% berarti
 
 ## NET-TIU-048 — A
 
-**Submateri sumber:** Soal Cerita. **ID sumber:** P2-TIU-24.
+**Materi:** Soal Cerita. **Submateri sumber:** Soal Cerita. **ID sumber:** P2-TIU-24.
 
 Lama perjalanan dari 06.30 sampai 08.00 adalah 1,5 jam. Jarak = kecepatan x waktu = 40 x 1,5 = 60 km.
 
@@ -400,7 +402,7 @@ Lama perjalanan dari 06.30 sampai 08.00 adalah 1,5 jam. Jarak = kecepatan x wakt
 
 ## NET-TIU-049 — E
 
-**Submateri sumber:** Soal Cerita. **ID sumber:** P2-TIU-25.
+**Materi:** Soal Cerita. **Submateri sumber:** Soal Cerita. **ID sumber:** P2-TIU-25.
 
 Jumlah perbandingan adalah 7 + 5 = 12 bagian untuk 144 orang, sehingga 1 bagian bernilai 12 orang. Pegawai perempuan sebanyak 5 bagian yaitu 5 x 12 = 60 orang.
 
@@ -408,7 +410,7 @@ Jumlah perbandingan adalah 7 + 5 = 12 bagian untuk 144 orang, sehingga 1 bagian 
 
 ## NET-TIU-050 — C
 
-**Submateri sumber:** Soal Cerita. **ID sumber:** P2-TIU-26.
+**Materi:** Soal Cerita. **Submateri sumber:** Soal Cerita. **ID sumber:** P2-TIU-26.
 
 Dalam sehari A menyelesaikan 1/10 bagian dan B menyelesaikan 1/15 bagian. Bersama-sama mereka menyelesaikan 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6 bagian per hari, sehingga selesai dalam 6 hari.
 

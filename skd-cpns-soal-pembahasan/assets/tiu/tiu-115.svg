@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350" role="img" aria-labelledby="title desc">
+<title id="title">TIU-115: Serial figural</title>
+<desc id="desc">Kisi 3 kali 3 dengan simbol triangle. Pola soal di atas dan pilihan A sampai E di bawah; transkripsi ada pada halaman soal.</desc>
+<rect width="800" height="100%" fill="white"/>
+<g font-family="sans-serif" fill="#172033">
+<text x="90" y="35" text-anchor="middle" font-size="16">1</text>
+<rect x="45" y="45" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M75,45v90 M45,75h90" stroke="#c7cdd6" fill="none"/>
+<path d="M105,45v90 M45,105h90" stroke="#c7cdd6" fill="none"/>
+<polygon points="60.0,50.0 68.7,65.0 51.3,65.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="60.0,80.0 68.7,95.0 51.3,95.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="90.0,110.0 98.7,125.0 81.3,125.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="240" y="35" text-anchor="middle" font-size="16">2</text>
+<rect x="195" y="45" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M225,45v90 M195,75h90" stroke="#c7cdd6" fill="none"/>
+<path d="M255,45v90 M195,105h90" stroke="#c7cdd6" fill="none"/>
+<polygon points="240.0,50.0 248.7,65.0 231.3,65.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="240.0,80.0 248.7,95.0 231.3,95.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="270.0,110.0 278.7,125.0 261.3,125.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="390" y="35" text-anchor="middle" font-size="16">3</text>
+<rect x="345" y="45" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M375,45v90 M345,75h90" stroke="#c7cdd6" fill="none"/>
+<path d="M405,45v90 M345,105h90" stroke="#c7cdd6" fill="none"/>
+<polygon points="420.0,50.0 428.7,65.0 411.3,65.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="420.0,80.0 428.7,95.0 411.3,95.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="360.0,110.0 368.7,125.0 351.3,125.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="540" y="35" text-anchor="middle" font-size="16">4</text>
+<rect x="495" y="45" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M525,45v90 M495,75h90" stroke="#c7cdd6" fill="none"/>
+<path d="M555,45v90 M495,105h90" stroke="#c7cdd6" fill="none"/>
+<polygon points="510.0,50.0 518.7,65.0 501.3,65.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="510.0,80.0 518.7,95.0 501.3,95.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="540.0,110.0 548.7,125.0 531.3,125.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="690" y="35" text-anchor="middle" font-size="16">5</text>
+<rect x="645" y="45" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M675,45v90 M645,75h90" stroke="#c7cdd6" fill="none"/>
+<path d="M705,45v90 M645,105h90" stroke="#c7cdd6" fill="none"/>
+<text x="690" y="106" text-anchor="middle" font-size="45">?</text>
+<text x="30" y="195" font-size="17">Pilihan jawaban</text>
+<text x="90" y="220" text-anchor="middle" font-size="16">A</text>
+<rect x="45" y="230" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M75,230v90 M45,260h90" stroke="#c7cdd6" fill="none"/>
+<path d="M105,230v90 M45,290h90" stroke="#c7cdd6" fill="none"/>
+<polygon points="90.0,235.0 98.7,250.0 81.3,250.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="90.0,265.0 98.7,280.0 81.3,280.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="60.0,295.0 68.7,310.0 51.3,310.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="240" y="220" text-anchor="middle" font-size="16">B</text>
+<rect x="195" y="230" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M225,230v90 M195,260h90" stroke="#c7cdd6" fill="none"/>
+<path d="M255,230v90 M195,290h90" stroke="#c7cdd6" fill="none"/>
+<polygon points="240.0,265.0 248.7,280.0 231.3,280.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="270.0,265.0 278.7,280.0 261.3,280.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="210.0,295.0 218.7,310.0 201.3,310.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="390" y="220" text-anchor="middle" font-size="16">C</text>
+<rect x="345" y="230" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M375,230v90 M345,260h90" stroke="#c7cdd6" fill="none"/>
+<path d="M405,230v90 M345,290h90" stroke="#c7cdd6" fill="none"/>
+<polygon points="390.0,235.0 398.7,250.0 381.3,250.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="390.0,265.0 398.7,280.0 381.3,280.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="420.0,295.0 428.7,310.0 411.3,310.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="540" y="220" text-anchor="middle" font-size="16">D</text>
+<rect x="495" y="230" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M525,230v90 M495,260h90" stroke="#c7cdd6" fill="none"/>
+<path d="M555,230v90 M495,290h90" stroke="#c7cdd6" fill="none"/>
+<polygon points="510.0,235.0 518.7,250.0 501.3,250.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="570.0,235.0 578.7,250.0 561.3,250.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="510.0,265.0 518.7,280.0 501.3,280.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="570.0,265.0 578.7,280.0 561.3,280.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="510.0,295.0 518.7,310.0 501.3,310.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="540.0,295.0 548.7,310.0 531.3,310.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<text x="690" y="220" text-anchor="middle" font-size="16">E</text>
+<rect x="645" y="230" width="90" height="90" fill="#fafafa" stroke="#526075" stroke-width="2"/>
+<path d="M675,230v90 M645,260h90" stroke="#c7cdd6" fill="none"/>
+<path d="M705,230v90 M645,290h90" stroke="#c7cdd6" fill="none"/>
+<polygon points="720.0,235.0 728.7,250.0 711.3,250.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="720.0,265.0 728.7,280.0 711.3,280.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+<polygon points="660.0,295.0 668.7,310.0 651.3,310.0" fill="#172033" stroke="#172033" stroke-width="2"/>
+</g>
+</svg>

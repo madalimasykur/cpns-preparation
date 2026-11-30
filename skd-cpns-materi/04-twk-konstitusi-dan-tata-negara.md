@@ -49,6 +49,8 @@ Bedakan “setiap orang”, “warga negara”, dan “penduduk”. Ketiganya ti
 
 ## Latihan aktif
 
-Buat tabel sendiri berisi MPR, Presiden, DPR, DPD, BPK, MA, MK, dan KY. Isi fungsi pokok, batas kewenangan, dan nomor pasal. Cocokkan dengan naskah, lalu jelaskan perbedaan tiga pasangan: DPR–DPD, MA–MK, dan pemeriksaan BPK–pengawasan DPR. Materi rinci lembaga harus dibaca di sumber; tabel indeks di atas sengaja bukan daftar seluruh kewenangan.
+Buat tabel sendiri berisi MPR, Presiden, DPR, DPD, BPK, MA, MK, dan KY. Isi fungsi pokok, batas kewenangan, dan nomor pasal. Cocokkan dengan naskah, lalu jelaskan perbedaan tiga pasangan: DPR–DPD, MA–MK, dan pemeriksaan BPK–pengawasan DPR. Gunakan [tabel rinci lembaga negara, tugas, fungsi, sejarah, dan pasalnya](14-twk-lembaga-negara.md), kemudian cocokkan kembali dengan naskah UUD.
 
 [Daftar isi](README.md) · [Soal TWK](../skd-cpns-soal-pembahasan/01-soal-twk.md)
+
+Naskah resmi dan panduan pembacaan pasal tersedia pada [dokumen belajar UUD 1945](dokumen-belajar/README.md).
