@@ -47,10 +47,6 @@ PDF tidak disimpan di Git. Gunakan [indeks dokumen PDF](PDF-DOKUMEN.md) untuk me
 
 Lihat [CREDITS.md](CREDITS.md) untuk asal bank soal, penulis/penerbit PDF, sumber pemerintah, referensi teknis, serta penjelasan atribusi dan lisensi pihak ketiga.
 
-## Metadata GitHub
-
-Teks siap-pakai untuk kolom About dan daftar topic repo tersedia di [GITHUB-METADATA.md](GITHUB-METADATA.md). Metadata ini perlu dimasukkan melalui pengaturan repository di GitHub.
-
 ## Lisensi
 
 Karya orisinal dalam repositori ini menggunakan **[MIT License](LICENSE)**, Copyright (c) 2026 Ahmad Ali Masykur.
